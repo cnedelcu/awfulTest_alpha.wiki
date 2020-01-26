@@ -52,6 +52,7 @@ and same thing as:
 
 ![you get](https://i.imgur.com/QA6gPq4.png)
 
+same thing as:
 ```
 .header {
     grid-column-start: 1; <--! first column line -->
