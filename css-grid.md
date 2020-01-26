@@ -1,9 +1,16 @@
+_CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system. You work with Grid Layout by applying CSS rules both to a parent element (which becomes the Grid Container) and to that element's children (which become Grid Items)._
+
 **example from scrimba:**
 
+```
+.container {
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr; <--! 3 columns, fr for responsivness -->
+    grid-template-rows: 50px 50px;
+   grid-gap: 3px;
+}
+```
 
-`.container {`
-    `display: grid;`
-    `grid-template-columns: 1fr 1fr 1fr; <--! 3 columns, fr for responsivness -->`
-    `grid-template-rows: 50px 50px;`
-    `grid-gap: 3px;`
-`}`
+![you get:](https://i.imgur.com/ZGNhB2y.png)
+
+
