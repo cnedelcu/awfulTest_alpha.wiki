@@ -133,5 +133,30 @@ or the better solution:
 
 ![the result](https://i.imgur.com/qc7NqRz.png)
 
+or the better solution:
+
+```
+.container {
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: 40px 200px 40px;
+}
+
+.header {
+    grid-column: 1 / -1;
+}
+
+.menu {}
+
+.content {
+    grid-column: 2 / -1;
+}
+
+.footer {
+    grid-column: 1 / -1;
+}
+```
+
 
 
