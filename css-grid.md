@@ -49,6 +49,8 @@ and same thing as:
     grid-column-end: 3;     <--! 2 columns and 3 column lines, one separates the first and last -->
 }
 ```
+
+![](https://imgur.com/a/2aL0Jn9)
 --------
 ```
 .header {
