@@ -281,6 +281,8 @@ layout area:
 ![](https://i.imgur.com/zsd1rmj.png)
 
 
+or:
+
 .container {
     height: 100%;
     display: grid;
