@@ -109,3 +109,29 @@ or the better solution:
     grid-column: 1 / -1; <--! start at first column line and targets the last column line -->
 }
 ```
+-----
+```
+.container {
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 40px 200px 40px;
+}
+
+.header {
+    grid-column: 1 / -1;
+}
+
+.menu {}
+
+.content {}
+
+.footer {
+    grid-column: 1 / -1;
+}
+```
+
+![the result](https://i.imgur.com/qc7NqRz.png)
+
+
+
