@@ -31,7 +31,7 @@ and same thing as:
 .container {
     display: grid;
     grid-template: repeat(2, 50px) / repeat(3, 1fr);   <--! shorthand method; starts with rows, ends with collumns -->`
-    grid-gap: 3px;`
+    grid-gap: 3px;
 }
 ```
 
