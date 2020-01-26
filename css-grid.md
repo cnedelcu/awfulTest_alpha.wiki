@@ -282,7 +282,7 @@ layout area:
 
 
 or:
-
+```
 .container {
     height: 100%;
     display: grid;
@@ -310,18 +310,21 @@ or:
 .footer {
     grid-area: f;
 }
+```
 
 ![](https://i.imgur.com/z0AGRZe.png)
 
 ------
 advanced responsive:
 
+```
 .container {
     display: grid;
     grid-gap: 5px;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     grid-template-rows: repeat(2, 100px);
 }
+```
 
 ![](https://i.imgur.com/HK1Y1kU.png)
 
