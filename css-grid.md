@@ -25,8 +25,8 @@ same thing as:
 }
 ```
 
+same thing as:
 
-    same thing as:
 
 ```
 .container {
