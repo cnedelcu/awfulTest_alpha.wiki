@@ -60,7 +60,7 @@ same thing as:
 }
 ```
 
-and same thing:
+and same thing as:
 
 ```
 .header {
