@@ -183,3 +183,4 @@ similar layout:
     grid-column: 1 / -1;
 }
 ```
+![](https://i.imgur.com/j0b4TIw.png)
