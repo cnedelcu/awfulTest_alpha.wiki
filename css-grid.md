@@ -106,6 +106,6 @@ or the better solution:
 
 ```
 .footer {
-    grid-column: 1 / -1; <--! start at frst column line and targets the last column line -->
+    grid-column: 1 / -1; <--! start at first column line and targets the last column line -->
 }
 ```
