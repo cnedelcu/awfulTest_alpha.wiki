@@ -50,7 +50,7 @@ and same thing as:
 }
 ```
 
-![you get](https://imgur.com/a/2aL0Jn9)
+![you get](https://i.imgur.com/QA6gPq4.png)
 --------
 ```
 .header {
