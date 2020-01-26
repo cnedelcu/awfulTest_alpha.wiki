@@ -139,7 +139,7 @@ or the better solution:
 .container {
     display: grid;
     grid-gap: 3px;
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: repeat(12, 1fr);  <--! for more flexibility -->
     grid-template-rows: 40px 200px 40px;
 }
 
@@ -150,6 +150,32 @@ or the better solution:
 .menu {}
 
 .content {
+    grid-column: 2 / -1;  <--! repair the layout -->
+}
+
+.footer {
+    grid-column: 1 / -1;
+}
+```
+similar layout:
+
+```
+.container {
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: 40px 200px 40px;
+}
+
+.header {
+    grid-column: 2 / -1;
+}
+
+.menu {
+    grid-row: 1 / 3;
+}
+
+.content {
     grid-column: 2 / -1;
 }
 
@@ -157,6 +183,3 @@ or the better solution:
     grid-column: 1 / -1;
 }
 ```
-
-
-
