@@ -38,7 +38,7 @@ and same thing as:
 ------
 ```
 .container {
-    display: grid;`
+    display: grid;
     grid-gap: 3px;
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: 40px 200px 40px;
