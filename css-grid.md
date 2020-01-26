@@ -25,14 +25,12 @@ same thing as:
 }
 ```
 
-same thing as:
-
+and same thing as:
 
 ```
 .container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); <--! same thing, first parameter is the no. of collumns, second the value height, weight -->
-    grid-template-rows: repeat(2, 50px);
-    grid-gap: 3px;
+    grid-template: repeat(2, 50px) / repeat(3, 1fr);   <--! shorthand method; starts with rows, ends with collumns -->`
+    grid-gap: 3px;`
 }
 ```
