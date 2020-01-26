@@ -93,6 +93,15 @@ and same thing:
 ```
 ![you get](https://i.imgur.com/rhm0dXa.png)
 
+
+or 
+
+```
+.footer {
+    grid-column: 1 / 3;
+}
+```
+
 or the better solution: 
 
 ```
