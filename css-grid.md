@@ -70,7 +70,7 @@ and same thing:
 
 ```
 .footer {
-    grid-column: 1 / span 2; <--! star at first column line and span across 2 columns -->
+    grid-column: 1 / span 2; <--! start at first column line and span across 2 columns -->
 }
 ```
 
@@ -78,6 +78,6 @@ and same thing:
 
 ```
 .footer {
-    grid-column: 1 / -1; <--! star at frst column line and targets the last column line -->
+    grid-column: 1 / -1; <--! start at frst column line and targets the last column line -->
 }
 ```
