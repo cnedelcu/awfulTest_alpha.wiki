@@ -72,12 +72,28 @@ and same thing:
 ------
 
 ```
+.container {
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 40px 200px 40px;
+}
+
+.header {
+    grid-column: 1 / 3;
+}
+
+.menu {}
+
+.content {}
+
 .footer {
-    grid-column: 1 / span 2; <--! start at first column line and span across 2 columns -->
+    grid-column: 1 / span 2;
 }
 ```
+![you get](https://i.imgur.com/rhm0dXa.png)
 
---------
+or the better solution: 
 
 ```
 .footer {
