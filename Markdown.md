@@ -27,8 +27,40 @@ To **bold** text, add two asterisks or underscores before and after a word or ph
 
 To emphasize text with ***bold and italics*** at the same time, add three asterisks or underscores before and after a word or phrase:***
 
+Any word wrapped with two tildes (like ~~this~~) will appear crossed out.
+
 Blockquote: add a > in front of a paragraph
 >quote
 
+To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
+* First item
+* Second item
+* Third item
+  * Indented item
+  * Indented item
+* Fourth item
+
+add Images: 
+
+![](https://i.imgur.com/3J06ifl.png)
+
+***
+o create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves.
+***
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column 
+
+
+Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization.
+
+
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
+
+have an emoji: :heart:
 
 
