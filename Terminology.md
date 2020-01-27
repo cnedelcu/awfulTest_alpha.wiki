@@ -1,4 +1,4 @@
-## _Summary:_
+## Summary:
 * <a href="#one">the difference between **parameter** and **arguments**</a>
 * <a href="#two">DRY</a>
 
