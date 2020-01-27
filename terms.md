@@ -1,5 +1,5 @@
 
-Difference between **parameter** and **arguments**
+the difference between **parameter** and **arguments**
 
 ```
 public void MyMethod(string myParam) { }
