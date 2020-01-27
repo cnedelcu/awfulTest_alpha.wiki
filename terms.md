@@ -2,11 +2,11 @@
 Difference between **parameter** and **arguments**
 
 ```
-public void MyMethod(string **myParam**) { }
+public void MyMethod(string myParam) { }
 
 ...
 
-string myArg1 = "this is my **argument**";
+string myArg1 = "this is my argument";
 myClass.MyMethod(myArg1);
 ```
 
