@@ -1,6 +1,7 @@
 ## Summary:
 * <a href="#one">the difference between **parameter** and **arguments**</a>
 * <a href="#two">DRY and WET</a>
+* <a href="#three">CRUD</a>
 * <a href="#four">Rest</a>
 
 ***
@@ -37,7 +38,7 @@ Disadvantage (The bad)
 Over-dried code may not be easier to read because you will have to many logical callings to follow
 You may need to think a lot when you’re implementing DRY code, especially if you’re not that familiar with them.
 ***
-### **CRUD stands for Create, Read, Update and Delete.** Which are the basic operations that a simple web app would be designed to achieve. 
+<h3 id="three">CRUD stands for Create, Read, Update and Delete.** Which are the basic operations that a simple web app would be designed to achieve. </h3>
 CRUD operations are often used with SQL.
 Most applications have some form of CRUD functionality. In fact, every programmer has had to deal with CRUD at some point. Not to mention, a CRUD application is one that utilizes forms to retrieve and return data from a database.
 CREATE procedures: Performs the INSERT statement to create a new record.
