@@ -1,7 +1,7 @@
 ## Summary:
 * <a href="#one">the difference between **parameter** and **arguments**</a>
-* <a href="#two">DRY</a>
-* <a href="#three">DRY</a>
+* <a href="#two">DRY and WET</a>
+* <a href="#three">CRUD</a>
 
 ***
 
