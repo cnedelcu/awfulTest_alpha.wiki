@@ -9,7 +9,14 @@ _Syntax guide:_
 
 **Fenced Code Blocks:** use three backticks (```) on the lines before and after the code block.
 
-Many Markdown processors support syntax highlighting for **fenced code blocks**. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```json
+Many Markdown processors support syntax highlighting for **fenced code blocks**. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```html
+
+```html
+<html>
+  <head>
+    <title>HI</title>
+  </head>
+```
 
 #### Headings: 
 To create a heading, add number signs (#) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three, use three number signs
