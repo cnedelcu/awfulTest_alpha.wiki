@@ -1,5 +1,5 @@
 
-the difference between **parameter** and **arguments**
+### the difference between **parameter** and **arguments**
 
 _A parameter is a variable in a method definition. When a method is called, the arguments are the data you pass into the method's parameters._
 
@@ -12,7 +12,7 @@ string myArg1 = "this is my argument";
 myClass.MyMethod(myArg1);
 ```
 ***
-**Don't repeat yourself (DRY, or sometimes do not repeat yourself)** is a principle of software development aimed at reducing repetition of software patterns, replacing it with abstractions or using data normalization to avoid redundancy
+### **Don't repeat yourself (DRY, or sometimes do not repeat yourself)** is a principle of software development aimed at reducing repetition of software patterns, replacing it with abstractions or using data normalization to avoid redundancy
 
 The DRY principle is stated as "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system"
 
