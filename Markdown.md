@@ -11,7 +11,8 @@ _Syntax guide:_
 
 Many Markdown processors support syntax highlighting for **fenced code blocks**. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```json
 
-**Headings:** To create a heading, add number signs (#) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three, use three number signs
+#### Headings: 
+To create a heading, add number signs (#) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three, use three number signs
 
 To *italicize* text, add one asterisk or underscore before and after a word or phrase: *
 
