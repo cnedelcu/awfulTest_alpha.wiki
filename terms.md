@@ -1,7 +1,7 @@
 <a href="#one">the difference between **parameter** and **arguments**</a>
 
 <h3 id="one">
-the difference between parameter** and arguments**
+the difference between parameter and arguments
 </h3>
 
 _A parameter is a variable in a method definition. When a method is called, the arguments are the data you pass into the method's parameters._
