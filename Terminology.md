@@ -4,7 +4,7 @@
 
 ***
 
-<h3 id="two">
+<h3 id="one">
 the difference between parameter and arguments
 </h3>
 
@@ -56,7 +56,7 @@ If an execution plan is not available, then the SQL Server will create a new exe
 
 Furthermore, using CRUD operations helps to prevent SQL injection attacks. By utilizing stored procedures instead of string concatenation to build dynamic queries from user input data for all SQL Statements means that everything placed into a parameter gets quoted.
 ***
-### **REST is acronym for REpresentational State Transfer.** It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation.
+<h3 id="three">REST is acronym for REpresentational State Transfer. It is architectural style for distributed hypermedia systems and was first presented by Roy Fielding in 2000 in his famous dissertation. </h3>
 
 Like any other architectural style, REST also does have it’s own 6 guiding constraints which must be satisfied if an interface needs to be referred as RESTful. These principles are listed below.
 
