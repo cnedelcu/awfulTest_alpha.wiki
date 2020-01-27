@@ -1,5 +1,5 @@
 ## Summary:
-* <a href="#one">the difference between **parameter** and **arguments**</a>
+* <a href="#one">What's the difference between parameter and arguments</a>
 * <a href="#two">DRY and WET</a>
 * <a href="#three">CRUD</a>
 * <a href="#four">Rest</a>
