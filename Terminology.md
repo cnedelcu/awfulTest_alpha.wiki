@@ -1,8 +1,8 @@
 ## Summary:
 * <a href="#one">What's the difference between parameter and arguments</a>
-* <a href="#two">DRY code and WET code</a>
-* <a href="#three">CRUD</a>
-* <a href="#four">Rest</a>
+* <a href="#two">DRY (do not repeat yourself) code and WET code</a>
+* <a href="#three">CRUD stands for Create, Read, Update and Delete.</a>
+* <a href="#four">Rest (REpresentational State Transfer)</a>
 
 ***
 
@@ -109,3 +109,7 @@ In simplest words, in the REST architectural style, data and functionality are c
 Resources are decoupled from their representation so that their content can be accessed in a variety of formats, such as HTML, XML, plain text, PDF, JPEG, JSON, and others. Metadata about the resource is available and used, for example, to control caching, detect transmission errors, negotiate the appropriate representation format, and perform authentication or access control. And most importantly, every interaction with a resource is stateless.
 
 All these principles help RESTful applications to be simple, lightweight, and fast.
+
+***
+
+API
