@@ -33,6 +33,9 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
 
 * Any word wrapped with two tildes (like ~~this~~) will appear crossed out
 
+\* Escaping Characters
+To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
+
 * Blockquote: add a > in front of a paragraph
 >quote
 
@@ -81,9 +84,6 @@ Typing an @ symbol, followed by a username, will notify that person to come and 
 
 To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
 
-\* Escaping Characters
-To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
-
 * To create a link, enclose the link text in brackets (e.g., [wikipedia]) and then follow it immediately with the URL in parentheses
 
 ![](https://i.imgur.com/w7khmv9.png) 
@@ -99,7 +99,7 @@ References:
 
 [help github tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
 
-[basic syntax basic-syntax](https://www.basic-syntax/basic-syntax/#headings)
+[basic syntax basic-syntax](https://www.markdownguide.org/basic-syntax)
 
 have an emoji: :heart:
 
