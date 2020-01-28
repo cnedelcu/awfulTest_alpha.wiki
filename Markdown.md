@@ -67,6 +67,7 @@ rendered Output:
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+
 * task Lists:
 
 ![](https://i.imgur.com/S7sdzTD.png)
@@ -78,7 +79,10 @@ rendered Output:
 * notify users
 Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization
 
+To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
 
+\* Escaping Characters
+To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
 
 * To create a link, enclose the link text in brackets (e.g., [wikipedia]) and then follow it immediately with the URL in parentheses
 
@@ -94,6 +98,8 @@ References:
 
 
 [help github tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
+
+[basic syntax basic-syntax](https://www.basic-syntax/basic-syntax/#headings)
 
 have an emoji: :heart:
 
