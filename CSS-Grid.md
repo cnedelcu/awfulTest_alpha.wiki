@@ -174,6 +174,8 @@ html, body {
 ```
 
 ------
+* positioning
+
 ```css
 .container {
     display: grid;
@@ -196,17 +198,9 @@ html, body {
 
 ![you get](https://i.imgur.com/QA6gPq4.png)
 
-same thing as:
-```
-.header {
-    grid-column-start: 1; <--! first column line -->
-    grid-column-end: 3;   <--! third column line -->
-}
-```
+or
 
-and same thing as:
-
-```
+```css
 .header {
     grid-column: 1 / 3;
 }
@@ -231,7 +225,7 @@ and same thing as:
 ```
 ------
 
-```
+```css
 .container {
     display: grid;
     grid-gap: 3px;
@@ -256,7 +250,7 @@ and same thing as:
 
 or 
 
-```
+```css
 .footer {
     grid-column: 1 / 3;
 }
@@ -264,14 +258,14 @@ or
 
 or the better solution: 
 
-```
+```css
 .footer {
     grid-column: 1 / -1; <--! start at first column line and targets the last column line -->
 }
 ```
 
 -----
-```
+```css
 .container {
     display: grid;
     grid-gap: 3px;
@@ -294,9 +288,9 @@ or the better solution:
 
 ![the result](https://i.imgur.com/qc7NqRz.png)
 
-or the better solution:
+or the best solution:
 
-```
+```css
 .container {
     display: grid;
     grid-gap: 3px;
