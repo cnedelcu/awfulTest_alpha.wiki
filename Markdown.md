@@ -101,6 +101,8 @@ References:
 
 [basic syntax basic-syntax](https://www.markdownguide.org/basic-syntax)
 
+[emoji github](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+
 have an emoji: :heart:
 
 
