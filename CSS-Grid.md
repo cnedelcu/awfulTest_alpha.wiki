@@ -1,6 +1,6 @@
 _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system. You work with Grid Layout by applying CSS rules both to a parent element (which becomes the Grid Container) and to that element's children (which become Grid Items)._
 
-*  HTML code without CSS:
+*  HTML code without CSS Grid:
 ```html
 <html>
     <head>
@@ -20,11 +20,43 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
     </body>
 </html>
 ```
+(basic.css)
+```css
+.container > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    color: #ffeead;
+}
+
+html, body {
+  background-color: #ffeead;
+  margin: 10px;
+}
+
+.container > div:nth-child(1n) {
+  background-color: #96ceb4;	
+}
+
+.container > div:nth-child(3n) {
+  background-color: #88d8b0;
+}
+
+.container > div:nth-child(2n) {
+      background-color: #ff6f69;
+}
+
+.container > div:nth-child(4n) {
+      background-color: #ffcc5c;
+}
+```
+
 
 ![](https://i.imgur.com/cztYbWT.png)
 
 
-* witch CSS:
+* with CSS Grid for 3 columns and 2 raws:
 ```HTML
 <html>
     <head>
@@ -32,8 +64,9 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
         <style>
             .container {
                 display: grid;
-                grid-template-columns: 100px auto 100px;
-                grid-template-rows: 50px 50px;
+                grid-template-columns: 100px auto 100px; <--! 3 columns, auto for responsivness -->
+                grid-template-rows: 50px 50px; <--! 2 raws -->
+                grid-gap: 3px;
             }
         </style>
     </head>
@@ -50,7 +83,39 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 </html>
 ```
 
-![](https://i.imgur.com/DBvsDot.png)
+![](https://i.imgur.com/W3LzxpL.png)
+
+ with CSS Grid for 2 columns and 3 raws:
+
+```HTML
+<html>
+    <head>
+        <link rel="stylesheet" href="basic.css">
+        <style>
+            .container {
+                display: grid;
+                grid-template-columns: 100px auto;  <--! 2 columns, auto for responsivness -->
+                grid-template-rows: 50px 50px 200px; <--! 2 raws -->
+                grid-gap: 3px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+        </div>
+    </body>
+</html>
+```
+![](https://i.imgur.com/qCpOioA.png)
+
+
+***
 
 ```
 .container {
@@ -64,12 +129,15 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 ![you get:](https://i.imgur.com/ZGNhB2y.png)
 
 
+
+***
+
 same thing using fraction units:
 
 ```
 .container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); <--! first parameter is the no. of collumns, second the value of the height, weight -->
+    grid-template-columns: repeat(3, 1fr); <--! first parameter is the no. of columns, second the value of the height, weight -->
     grid-template-rows: repeat(2, 50px);
     grid-gap: 3px;
 }
@@ -80,7 +148,7 @@ and same thing as:
 ```
 .container {
     display: grid;
-    grid-template: repeat(2, 50px) / repeat(3, 1fr);   <--! shorthand method; starts with rows, ends with collumns -->`
+    grid-template: repeat(2, 50px) / repeat(3, 1fr);   <--! shorthand method; starts with rows, ends with columns -->`
     grid-gap: 3px;
 }
 ```
