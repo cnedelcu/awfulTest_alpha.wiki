@@ -4,9 +4,9 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 ```
 .container {
-    display: grid;
+   display: grid;
    grid-template-columns: 1fr 1fr 1fr; <--! 3 columns, fr for responsivness -->
-    grid-template-rows: 50px 50px;
+   grid-template-rows: 50px 50px;
    grid-gap: 3px;
 }
 ```
