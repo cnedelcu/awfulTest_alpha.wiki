@@ -7,7 +7,7 @@
 
 ## _Syntax guide:_
 
-* **Fenced Code Blocks:** use three backticks (```) on the lines before and after the code block.
+* **Fenced Code Blocks:** use three backticks (```) on the lines before and after the code block
 
 * Many Markdown processors support syntax highlighting for **fenced code blocks**. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```html
 
@@ -21,7 +21,7 @@
 * #### Headings: 
 To create a heading, add number signs (#) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three, use three number signs
 ***
-* create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves.
+* create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves
 ***
 
 * To *italicize* text, add one asterisk or underscore before and after a word or phrase: *
@@ -30,7 +30,7 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
 
 * To emphasize text with ***bold and italics*** at the same time, add three asterisks or underscores before and after a word or phrase:***
 
-* Any word wrapped with two tildes (like ~~this~~) will appear crossed out.
+* Any word wrapped with two tildes (like ~~this~~) will appear crossed out
 
 * Blockquote: add a > in front of a paragraph
 >quote
@@ -54,7 +54,7 @@ Add Images:
 * Tables.
 
 
-You can create tables with pipes | and hyphens -. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.
+You can create tables with pipes | and hyphens -. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render
 
 
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
@@ -63,7 +63,7 @@ You can create tables with pipes | and hyphens -. Hyphens are used to create eac
 - [ ] this is an incomplete item
 
 * notify users
-Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization.
+Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization
 
 have an emoji: :heart:
 
