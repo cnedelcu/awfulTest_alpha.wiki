@@ -20,6 +20,9 @@
 
 * #### Headings: 
 To create a heading, add number signs (#) in front of a word or phrase. The number of number signs you use should correspond to the heading level. For example, to create a heading level three, use three number signs
+***
+* create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves.
+***
 
 * To *italicize* text, add one asterisk or underscore before and after a word or phrase: *
 
@@ -32,7 +35,10 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
 * Blockquote: add a > in front of a paragraph
 >quote
 
-* To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. Indent one or more items to create a nested list.
+To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. 
+
+Indent one or more items to create a nested list.
+
 * First item
 * Second item
 * Third item
@@ -40,17 +46,15 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
   * Indented item
 * Fourth item
 
-* add Images: 
+Add Images: 
 
 ![](https://i.imgur.com/3J06ifl.png)
 
-***
-o create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves.
-***
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column 
+
+* Tables.
+
+
+You can create tables with pipes | and hyphens -. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.
 
 
 Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization.
