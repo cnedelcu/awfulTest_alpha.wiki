@@ -115,12 +115,25 @@ html, body {
 ![](https://i.imgur.com/qCpOioA.png)
 
 
-***
 
+* index.css:
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: 100px auto 100px; <--! auto is responsive -->
+    grid-template-rows: 50px 50px;
+    grid-gap: 3px;
+}
 ```
+
+![](https://i.imgur.com/ZIrx13y.png)
+
+* CSS grid with fractions
+```css
 .container {
    display: grid;
-   grid-template-columns: 1fr 1fr 1fr; <--! 3 columns, fr for responsivness -->
+   grid-template-columns: 1fr 1fr 1fr; <--! 3 columns, fr-fractions units for responsivness -->
    grid-template-rows: 50px 50px;
    grid-gap: 3px;
 }
@@ -128,24 +141,31 @@ html, body {
 
 ![you get:](https://i.imgur.com/ZGNhB2y.png)
 
-
-
-***
-
-same thing using fraction units:
-
-```
+```css
 .container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); <--! first parameter is the no. of columns, second the value of the height, weight -->
+    grid-template-columns: 1fr 2fr 1fr; <--! second columns is twice as big as 1 fraction -->
+    grid-template-rows: 50px 50px;
+    grid-gap: 3px;
+}
+```
+
+![](https://i.imgur.com/GM3gKJg.png)
+
+* same thing using repeat:
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); <--! first parameter is the no. of columns, second the value -->
     grid-template-rows: repeat(2, 50px);
     grid-gap: 3px;
 }
 ```
 
-and same thing as:
+* and the same thing using the shorthand method:
 
-```
+```css
 .container {
     display: grid;
     grid-template: repeat(2, 50px) / repeat(3, 1fr);   <--! shorthand method; starts with rows, ends with columns -->`
