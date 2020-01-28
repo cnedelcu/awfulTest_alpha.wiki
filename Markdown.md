@@ -2,7 +2,7 @@
 ##  **Markdown** is another way to style text on the web 
 * You control the display of the document 
 * Formatting  words as bold or italic, adding images, and creating lists
-* Mostly, Markdown is just regular text with a few non-alphabetic characters like # or *.
+* Mostly, Markdown is just regular text with a few non-alphabetic characters like # or *
 * You can use Markdownon github for Gists, comments in Issues and Pull Requests, md or .markdown extension files
 
 ## _Syntax guide:_
@@ -67,9 +67,9 @@ rendered Output:
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+* task Lists:
 
-
-
+![](https://i.imgur.com/S7sdzTD.png)
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
@@ -78,6 +78,21 @@ rendered Output:
 * notify users
 Typing an @ symbol, followed by a username, will notify that person to come and view the comment. This is called an “@mention”, because you’re mentioning the individual. You can also @mention teams within an organization
 
-have an emoji: :heart:
 
+
+* To create a link, enclose the link text in brackets (e.g., [wikipedia]) and then follow it immediately with the URL in parentheses
+
+![](https://i.imgur.com/w7khmv9.png) 
+
+Output: [wikipedia](https://www.wikipedia.org/)
+
+References:
+
+
+[guides github mastering markdown](https://guides.github.com/features/mastering-markdown/)
+
+
+[help github tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
+
+have an emoji: :heart:
 
