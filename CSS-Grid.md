@@ -174,7 +174,7 @@ html, body {
 ```
 
 ------
-```
+```css
 .container {
     display: grid;
     grid-gap: 3px;
@@ -184,8 +184,14 @@ html, body {
 
 .header {
     grid-column-start: 1;
-    grid-column-end: 3;     <--! 2 columns and 3 column lines, one separates the first and last -->
+    grid-column-end: 3;   <--! 2 columns and 3 column lines, one separates the first and last -->
 }
+
+.menu {}
+
+.content {}
+
+.footer {}
 ```
 
 ![you get](https://i.imgur.com/QA6gPq4.png)
@@ -206,7 +212,23 @@ and same thing as:
 }
 
 ```
-
+(index.html)
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="basic.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">HEADER</div>
+            <div class="menu">MENU</div>
+            <div class="content">CONTENT</div>
+            <div class="footer">FOOTER</div>
+        </div>
+    </body>
+</html>
+```
 ------
 
 ```
@@ -247,6 +269,7 @@ or the better solution:
     grid-column: 1 / -1; <--! start at first column line and targets the last column line -->
 }
 ```
+
 -----
 ```
 .container {
