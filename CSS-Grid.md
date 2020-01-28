@@ -14,7 +14,7 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 ![you get:](https://i.imgur.com/ZGNhB2y.png)
 
 
-same thing as:
+same thing using fraction units:
 
 ```
 .container {
