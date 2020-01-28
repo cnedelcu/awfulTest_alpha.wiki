@@ -19,7 +19,7 @@ same thing as:
 ```
 .container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); <--! same thing, first parameter is the no. of collumns, second the value height, weight -->
+    grid-template-columns: repeat(3, 1fr); <--! first parameter is the no. of collumns, second the value of the height, weight -->
     grid-template-rows: repeat(2, 50px);
     grid-gap: 3px;
 }
