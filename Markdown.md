@@ -87,7 +87,6 @@ Typing an @ symbol, followed by a username, will notify that person to come and 
 Output: [wikipedia](https://www.wikipedia.org/)
 
 ***
-***
 References:
 
 
