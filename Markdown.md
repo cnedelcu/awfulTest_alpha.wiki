@@ -7,9 +7,9 @@
 
 ## _Syntax guide:_
 
-* **Fenced Code Blocks:** use three backticks (```) on the lines before and after the code block
+* Fenced Code Blocks: use three backticks (```) on the lines before and after the code block
 
-* Many Markdown processors support syntax highlighting for **fenced code blocks**. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```html
+* Many Markdown processors support syntax highlighting for fenced code blocks. This feature allows you to add color highlighting for whatever language your code was written in. To add syntax highlighting, specify a language next to the backticks before the fenced code block. ex: ```html
 
 ```html
 <html>
@@ -23,6 +23,7 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
 ***
 * create a horizontal rule, use three or more asterisks (***), dashes (---), or underscores (___) on a line by themselves
 ***
+* to `highlight text` use  ` before and after a word or phrase
 
 * To *italicize* text, add one asterisk or underscore before and after a word or phrase: *
 
@@ -35,9 +36,9 @@ To create a heading, add number signs (#) in front of a word or phrase. The numb
 * Blockquote: add a > in front of a paragraph
 >quote
 
-To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items. 
+To create an unordered list, add dashes (-), asterisks (*), or plus signs (+) in front of line items 
 
-Indent one or more items to create a nested list.
+Indent one or more items to create a nested list
 
 * First item
 * Second item
@@ -51,10 +52,22 @@ Add Images:
 ![](https://i.imgur.com/3J06ifl.png)
 
 
-* Tables.
+* Tables:
 
 
 You can create tables with pipes | and hyphens -. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render
+
+markdown:                                                      
+![](https://i.imgur.com/azn103p.png)
+
+rendered Output:
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 
 
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
