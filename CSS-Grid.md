@@ -519,6 +519,7 @@ implicit rows:
 
 ![](https://i.imgur.com/HK1Y1kU.png)
 
+-----
 
 photo gallery
 ```html
@@ -575,3 +576,37 @@ photo gallery
 ```
 
 ![](https://i.imgur.com/9H0HK3S.png)
+
+-----
+Named lines
+
+```css
+
+
+.container {
+    height: 100%; 
+    display: grid;
+    grid-gap: 3px;
+    grid-template-columns: [main-start] 1fr [content-start] 5fr [content-end main-end];
+    grid-template-rows: [main-start] 40px [content-start] auto [content-end] 40px [main-end]; 
+}
+
+.header {
+    grid-column: main;
+}
+
+.menu {}
+
+.content {
+    grid-area: content;
+}
+
+.footer {
+    grid-column: main;
+}
+
+![](https://i.imgur.com/epiOUBi.png)
+
+
+
+```
