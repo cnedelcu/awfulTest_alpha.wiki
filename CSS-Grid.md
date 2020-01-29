@@ -312,9 +312,9 @@ or the best solution:
     grid-column: 1 / -1;
 }
 ```
-similar layout:
+a similar layout:
 
-```
+```css
 .container {
     display: grid;
     grid-gap: 3px;
@@ -323,11 +323,11 @@ similar layout:
 }
 
 .header {
-    grid-column: 2 / -1;
+    grid-column: 2 / -1; <--! changed -->
 }
 
 .menu {
-    grid-row: 1 / 3;
+    grid-row: 1 / 3; <--! starts from the first to the third-row lines of four row lines -->
 }
 
 .content {
@@ -344,13 +344,13 @@ similar layout:
 
 responsive height:
 
-```
+```css
 .container {
-    height: 100%;
+    height: 100%;  <--! responsive -->
     display: grid;
     grid-gap: 3px;
     grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: 40px auto 40px;
+    grid-template-rows: 40px auto 40px;     <--! responsive -->
 }
 
 .header {
@@ -367,10 +367,9 @@ responsive height:
     grid-column: 1 / -1;
 }
 ```
+template area:
 
-layout area:
-
-```
+```css
 .container {
     height: 100%;
     display: grid;
@@ -403,7 +402,7 @@ layout area:
 ![](https://i.imgur.com/ZWpuvfT.png)
 
 -----
-```
+```css
 .container {
     height: 100%;
     display: grid;
@@ -411,7 +410,7 @@ layout area:
     grid-template-columns: repeat(12, 1fr);
     grid-template-rows: 40px auto 40px;
     grid-template-areas: 
-        "m h h h h h h h h h h h"
+        "m h h h h h h h h h h h" <--! changed -->
         "m c c c c c c c c c c c"
         "f f f f f f f f f f f f";
 }
