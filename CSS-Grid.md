@@ -3,7 +3,7 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#1">HTML code without CSS Grid:</a>
 
-<a href="#2">(basic.css)</a>
+<a href="#2">(basic.css) for the tutorial</a>
 
 <h3 id="1">
 HTML code without CSS Grid:
