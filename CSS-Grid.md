@@ -5,6 +5,13 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#2">(basic.css) for the tutorial</a>
 
+<a href="#3">with CSS Grid for 3 columns and 2 raws</a>
+
+<a href="#4">with CSS Grid for 2 columns and 3 raws</a>
+
+<a href="#5">index.css with auto responsive</a>
+
+
 <h3 id="1">
 HTML code without CSS Grid:
 </h3>
@@ -28,7 +35,7 @@ HTML code without CSS Grid:
     </body>
 </html>
 ```
-<h3 id="1">
+<h3 id="2">
 (basic.css)
 </h3>
 
@@ -66,8 +73,10 @@ html, body {
 
 ![](https://i.imgur.com/cztYbWT.png)
 
+<h3 id="3">
+with CSS Grid for 3 columns and 2 raws:
+</h3>
 
-* with CSS Grid for 3 columns and 2 raws:
 ```HTML
 <html>
     <head>
@@ -96,7 +105,9 @@ html, body {
 
 ![](https://i.imgur.com/W3LzxpL.png)
 
- with CSS Grid for 2 columns and 3 raws:
+<h3 id="4"> 
+with CSS Grid for 2 columns and 3 raws:
+</h3>
 
 ```HTML
 <html>
@@ -127,7 +138,9 @@ html, body {
 
 
 
-* index.css:
+<h3 id="5"> 
+index.css:
+</h3>
 
 ```css
 .container {
