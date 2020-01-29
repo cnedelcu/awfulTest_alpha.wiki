@@ -27,7 +27,10 @@ HTML code without CSS Grid:
     </body>
 </html>
 ```
+<h3 id="1">
 (basic.css)
+</h3>
+
 ```css
 .container > div {
     display: flex;
