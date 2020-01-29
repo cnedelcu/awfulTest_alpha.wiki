@@ -610,7 +610,7 @@ Named lines
 ![](https://i.imgur.com/epiOUBi.png)
 -----
 
-
+```css
 .container {
     border: 1px solid black;
     height: 100%;
@@ -620,9 +620,9 @@ Named lines
     grid-template-rows: repeat(2, 100px);
     justify-content: end;               <--! also star, center-->
 }
-
+```
 ![](https://i.imgur.com/cAJHDJp.png)
-
+```css
 .container {
     border: 1px solid black;
     height: 100%;
@@ -633,5 +633,5 @@ Named lines
     justify-content: center;
     align-content: end;
 }
-
+```
 ![](https://i.imgur.com/GL0ihvE.png)
