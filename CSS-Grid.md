@@ -11,6 +11,8 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#5">index.css with auto responsive</a>
 
+<a href="#6">CSS grid with fractions</a>
+
 
 <h3 id="1">
 HTML code without CSS Grid:
@@ -139,7 +141,7 @@ with CSS Grid for 2 columns and 3 raws:
 
 
 <h3 id="5"> 
-index.css:
+index.css with auto responsive:
 </h3>
 
 ```css
@@ -153,7 +155,10 @@ index.css:
 
 ![](https://i.imgur.com/ZIrx13y.png)
 
-* CSS grid with fractions
+<h3 id="6">
+ CSS grid with fractions
+</h3>
+
 ```css
 .container {
    display: grid;
