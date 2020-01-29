@@ -605,8 +605,33 @@ Named lines
     grid-column: main;
 }
 
-![](https://i.imgur.com/epiOUBi.png)
-
-
-
 ```
+
+![](https://i.imgur.com/epiOUBi.png)
+-----
+
+
+.container {
+    border: 1px solid black;
+    height: 100%;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    justify-content: end;               <--! also star, center-->
+}
+
+![](https://i.imgur.com/cAJHDJp.png)
+
+.container {
+    border: 1px solid black;
+    height: 100%;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    justify-content: center;
+    align-content: end;
+}
+
+![](https://i.imgur.com/GL0ihvE.png)
