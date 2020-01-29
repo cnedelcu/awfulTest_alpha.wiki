@@ -3,13 +3,13 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#1">HTML code without CSS Grid:</a>
 
-<a href="#2">(basic.css) for the tutorial</a>
 
-<a href="#3">with CSS Grid for 3 columns and 2 raws</a>
 
-<a href="#4">with CSS Grid for 2 columns and 3 raws</a>
+<a href="#3">with CSS Grid for 3 columns and 2 rows</a>
 
-<a href="#5">index.css with auto responsive</a>
+<a href="#4">with CSS Grid for 2 columns and 3 rows</a>
+
+<a href="#5">CSS Grid with auto responsive</a>
 
 <a href="#6">CSS grid with fractions</a>
 
@@ -39,9 +39,6 @@ HTML code without CSS Grid:
     </body>
 </html>
 ```
-
-***
-
 
 <h3 id="2">
 (basic.css)
@@ -86,7 +83,7 @@ html, body {
 
 
 <h3 id="3">
-with CSS Grid for 3 columns and 2 raws:
+with CSS Grid for 3 columns and 2 rows:
 </h3>
 
 ```HTML
@@ -97,7 +94,7 @@ with CSS Grid for 3 columns and 2 raws:
             .container {
                 display: grid;
                 grid-template-columns: 100px auto 100px; <--! 3 columns, auto for responsivness -->
-                grid-template-rows: 50px 50px; <--! 2 raws -->
+                grid-template-rows: 50px 50px; <--! 2 rows -->
                 grid-gap: 3px;
             }
         </style>
@@ -120,7 +117,7 @@ with CSS Grid for 3 columns and 2 raws:
 ***
 
 <h3 id="4"> 
-with CSS Grid for 2 columns and 3 raws:
+with CSS Grid for 2 columns and 3 rows:
 </h3>
 
 ```HTML
@@ -131,7 +128,7 @@ with CSS Grid for 2 columns and 3 raws:
             .container {
                 display: grid;
                 grid-template-columns: 100px auto;  <--! 2 columns, auto for responsivness -->
-                grid-template-rows: 50px 50px 200px; <--! 2 raws -->
+                grid-template-rows: 50px 50px 200px; <--! 2 rows -->
                 grid-gap: 3px;
             }
         </style>
@@ -477,7 +474,7 @@ template area:
 
 
 or:
-```
+```css
 .container {
     height: 100%;
     display: grid;
@@ -510,22 +507,21 @@ or:
 ![](https://i.imgur.com/z0AGRZe.png)
 
 ------
-advanced responsive:
-
-```
+implicit rows:
+```css
 .container {
     display: grid;
     grid-gap: 5px;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); <--! responsive -->
     grid-template-rows: repeat(2, 100px);
 }
 ```
 
 ![](https://i.imgur.com/HK1Y1kU.png)
 
---------
-photo layout:
-```
+
+photo gallery
+```html
 <html>
     <head>
         <link rel="stylesheet" href="index.css">
@@ -555,7 +551,7 @@ photo layout:
     </body>
 </html>
 ```
-```
+```css
 .container {
     display: grid;
     grid-gap: 5px;
