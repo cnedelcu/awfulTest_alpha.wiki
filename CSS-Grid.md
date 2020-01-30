@@ -13,6 +13,8 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#6">CSS grid with fractions</a>
 
+<a href="#7">using repeat</a>
+
 
 ***
 
@@ -192,7 +194,11 @@ index.css with auto responsive:
 
 ![](https://i.imgur.com/GM3gKJg.png)
 
-* using repeat:
+
+***
+
+<h3 id="7"> using repeat:</a>
+
 
 ```css
 .container {
