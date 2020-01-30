@@ -195,11 +195,11 @@ index.css with auto responsive:
 ![](https://i.imgur.com/GM3gKJg.png)
 
 
-***
+-----
 
 <h3 id="7">
- using repeat:
-</a>
+using repeat:
+</h>
 
 
 ```css
