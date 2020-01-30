@@ -149,6 +149,8 @@ with CSS Grid for 2 columns and 3 rows:
 
 
 
+***
+
 <h3 id="5"> 
 index.css with auto responsive:
 </h3>
@@ -190,7 +192,7 @@ index.css with auto responsive:
 
 ![](https://i.imgur.com/GM3gKJg.png)
 
-* same thing using repeat:
+* using repeat:
 
 ```css
 .container {
@@ -201,7 +203,7 @@ index.css with auto responsive:
 }
 ```
 
-* and the same thing using the shorthand method:
+* shorthand method:
 
 ```css
 .container {
@@ -261,7 +263,7 @@ or
     </body>
 </html>
 ```
-------
+
 
 ```css
 .container {
@@ -302,7 +304,7 @@ or the better solution:
 }
 ```
 
------
+
 ```css
 .container {
     display: grid;
@@ -350,6 +352,10 @@ or the best solution:
     grid-column: 1 / -1;
 }
 ```
+
+
+***
+
 a similar layout:
 
 ```css
