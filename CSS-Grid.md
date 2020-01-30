@@ -199,7 +199,7 @@ index.css with auto responsive:
 
 <h3 id="7">
 using repeat:
-</h>
+</h3>
 
 
 ```css
