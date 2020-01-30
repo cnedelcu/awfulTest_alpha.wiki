@@ -601,9 +601,8 @@ photo gallery
 <h3 id="13">
 Named lines
 </h3>
+
 ```css
-
-
 .container {
     height: 100%; 
     display: grid;
@@ -629,7 +628,7 @@ Named lines
 ```
 
 ![](https://i.imgur.com/epiOUBi.png)
------
+
 
 ```css
 .container {
