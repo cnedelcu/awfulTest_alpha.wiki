@@ -599,7 +599,7 @@ photo gallery
 
 -----
 <h3 id="13">
-Named lines
+named lines
 </h3>
 
 ```css
@@ -655,3 +655,5 @@ Named lines
 }
 ```
 ![](https://i.imgur.com/GL0ihvE.png)
+
+made with :heart:
