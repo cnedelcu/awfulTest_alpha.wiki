@@ -100,7 +100,7 @@ Elements
 </html>
 ```
 
-![link to the css](https://i.imgur.com/ACsmGDM.png)
+[link to the index.css](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
 
 
 
