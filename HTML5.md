@@ -100,7 +100,9 @@ Elements
 </html>
 ```
 
-![](https://i.imgur.com/ACsmGDM.png)
+![link to the css](https://i.imgur.com/ACsmGDM.png)
+
+
 
 ```html
 <!DOCTYPE html>
