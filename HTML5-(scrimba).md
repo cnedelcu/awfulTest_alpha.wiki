@@ -12,6 +12,7 @@
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.6/css/all.css"
     </head>
     <body>
+        <!-- random comment-->
         <h1 id="h1">Hello World!</h1>   
         <script src="index.js"></script>
     </body>
@@ -245,3 +246,190 @@ lists (and navbar)
 ```
 
 ![](https://i.imgur.com/Cz31DBw.png)
+
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="index.css">
+    </head>
+    <body id="home" class="open-left">
+        <div id="offcanvas-left" class="hide">
+            <ul>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+            </ul>
+        </div>
+        <div class="togglebar">
+            <!-- adds the class of hide to .offcanvas.left -->
+            <div class="toggle" onclick="toggleLeft()">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+        <div class="center">
+            <header>
+                <nav>
+                    <ul>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                    </ul>
+                </nav>
+            </header>
+            <section>
+                <main>
+                    <article>
+                        <figure class="hero">
+                            <img src="https://picsum.photos/1200/440/?image=201" alt="A laptop with a mouse on a desk and a pair of glasses."/>
+                            <figcaption>
+                                Learning HTML
+                            </figcaption>
+                        </figure>
+                        <h1>This is the most important heading!</h1>
+                        <h6>This is the least important heading!</h6>
+                    </article>
+                </main>
+                <footer>
+                </footer>
+            </section>          
+        </div>
+        <script type="text/javascript" src="index.js"></script>
+    </body>
+</html>
+```
+
+![](https://i.imgur.com/3MJ7Nlx.png)
+
+-----
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="index.css">
+    </head>
+    <body id="home" class="open-left">
+        <div id="offcanvas-left" class="hide">
+            <ul>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+            </ul>
+        </div>
+        <div class="togglebar">
+            <!-- adds the class of hide to .offcanvas.left -->
+            <div class="toggle" onclick="toggleLeft()">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+        <div class="center">
+            <header>
+                <nav>
+                    <ul>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                    </ul>
+                </nav>
+            </header>
+            <section>
+                <main>
+                    <article>
+                        <figure class="hero">
+                            <img src="https://picsum.photos/1200/440/?image=201" alt="A laptop with a mouse on a desk and a pair of glasses."/>
+                            <figcaption>
+                                <h1>Learning HTML</h1>
+                            </figcaption>
+                        </figure>
+                        <h2 style="font-size: 2em">WHAT IS HTML?</h2>
+                        <hr>
+                        <p>
+                            <b>Hypertext Markup Language (HTML)</b> is the standard markup language for creating web pages and web applications. With <i>Cascading Style Sheets (CSS)</i> and <em>JavaScript</em>, it forms a triad of <strong>cornerstone technologies</strong> for the World Wide Web. Web browsers receive <mark>HTML documents</mark> from a web server or from local storage and render them into multimedia web pages. <a href="#">HTML describes</a> the structure of a web page semantically and originally included cues for the appearance of the document.
+                        </p>
+                    </article>
+                </main>
+                <footer>
+                </footer>
+            </section>          
+        </div>
+        <script type="text/javascript" src="index.js"></script>
+    </body>
+</html>
+```
+
+![](https://i.imgur.com/TJftCrx.png)
+
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="index.css">
+    </head>
+    <body id="home" class="open-left">
+        <div id="offcanvas-left" class="hide">
+            <ul>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+                <li><a href="#" >Item 1 </a></li>
+            </ul>
+        </div>
+        <div class="togglebar">
+            <!-- adds the class of hide to .offcanvas.left -->
+            <div class="toggle" onclick="toggleLeft()">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+        <div class="center">
+            <header>
+                <nav>
+                    <ul>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                        <li><a href="#" >Item 1 </a></li>
+                    </ul>
+                </nav>
+            </header>
+            <section>
+                <main>
+                    <article>
+                        <figure class="hero">
+                            <img src="https://picsum.photos/1200/440/?image=201" alt="A laptop with a mouse on a desk and a pair of glasses."/>
+                            <figcaption>
+                                <h1>Learning HTML</h1>
+                            </figcaption>
+                        </figure>
+                        <h2 style="font-size: 2em">WHAT IS HTML?</h2>
+                        <hr>
+                        <p>
+                            <b>Hypertext Markup Language (HTML)</b> is the standard markup language for creating web pages and web applications. With <i>Cascading Style Sheets (CSS)</i> and <em>JavaScript</em>, it forms a triad of <strong>cornerstone technologies</strong> for the World Wide Web. 
+                            
+                            <br><br>
+                            Web browsers receive <mark>HTML documents</mark> from a web server or from local storage and render them into multimedia web pages. <a href="#">HTML describes</a> the structure of a web page semantically and originally included cues for the appearance of the document.
+                        </p>
+                        
+                    </article>
+                </main>
+                <footer>
+                </footer>
+            </section>          
+        </div>
+        <script type="text/javascript" src="index.js"></script>
+    </body>
+</html>
+```
+
+![](https://i.imgur.com/tdAj10V.png)
+```html
+
+
+                        <blockquote cite="http://twitter.com">
+                            "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it." - Patrick McKenzie
+                        </blockquote>
+```
+![](https://i.imgur.com/AsVDKzB.png)
