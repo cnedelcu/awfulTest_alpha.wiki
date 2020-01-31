@@ -1,4 +1,4 @@
-html default template
+### html default template with Hello World
 ```html 
 
 <!DOCTYPE html>
@@ -18,7 +18,7 @@ html default template
 </html>
 ```
 
-Elements
+### Elements
 
 ```html
 
@@ -65,6 +65,8 @@ Elements
 
 ![](https://i.imgur.com/02vUkWM.png)
 
+### with css
+
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -102,7 +104,9 @@ Elements
 
 [link to the index.css](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
 
+![](https://i.imgur.com/8db7Trm.png)
 
+### embeded video
 
 ```html
 <!DOCTYPE html>
@@ -142,7 +146,7 @@ Elements
 ```
 
 ![](https://i.imgur.com/oJ9mPb7.png)
-
+advanced video
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
