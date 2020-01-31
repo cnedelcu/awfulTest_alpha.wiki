@@ -433,3 +433,17 @@ lists (and navbar)
                         </blockquote>
 ```
 ![](https://i.imgur.com/AsVDKzB.png)
+
+```html
+<pre>
+                            /* css */
+                            html,body {
+                                padding: 0;
+                                height: 100%;
+                                margin: 0px;
+                                overflow: hidden;
+                            }
+                        </pre>
+```
+
+![](https://i.imgur.com/Gb4uJhX.png?1)
