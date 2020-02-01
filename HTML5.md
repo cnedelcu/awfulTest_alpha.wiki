@@ -1,25 +1,28 @@
 ### html default template with Hello World
 ```html 
 
-<!DOCTYPE html>
+<!DOCTYPE html> <!--declaration is not an HTML tag; it is an instruction to the web browser about what version of HTML the page is written in-->
 <html>
-    <head>
-        <title>Learning HTML</title>
-        <meta charset="UTF-8">
-        <meta name="desctiption" content="My first HTML website">
-        <meta name="viewport" content="width=device-width, intial-scale=1.0">
-        <link rel="stylesheet" href="index.css">
-        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.6/css/all.css"
+    <head>  <!--element is a container for metadata (data about data) and is placed between the <html> tag and the <body> tag -->
+        <title>Learning HTML</title> <!-- page title -->
+        <meta charset="UTF-8"> <!-- Character Encoding -->
+        <meta name="desctiption" content="My first HTML website"> <!-- summarizes your web page. Search engines typically show the Meta description in search results below your Title tag. --> 
+        <meta name="viewport" content="width=device-width, intial-scale=1.0"> <!-- Responsive Web Design viewport -->
+        <link rel="stylesheet" href="index.css"> <!-- Link to an external style sheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.6/css/all.css"> <!-- Link to an external style sheet -->
     </head>
-    <body>
+    <body> <!-- The <body> element contains all the contents of an HTML document, such as text, hyperlinks, images, tables, lists, etc. -->
         <!-- random comment-->
         <h1 id="h1">Hello World!</h1>   
-        <script src="index.js"></script>
+        <script src="index.js"></script> <!--Point to an external JavaScript file-->
     </body>
-</html>
+</html> 
 ```
 
 ### HTML 5 Elements
+<header, <nav>, <section>, <article>, <section>, <footer>, <main> and classic <div> from HTML
+
+more HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.asp)
 
 ```html
 
@@ -35,7 +38,7 @@
     <body>
         <header>
             <nav>
-                Navi
+                Navigation bar
             </nav>
         </header>
         <section>
@@ -459,6 +462,9 @@ more text formatting
 
 ![](https://i.imgur.com/Gb4uJhX.png?1)
 
+#### Superscript and subscript
+You will occasionally need to use superscript and subscript when marking up items like dates, chemical formulae, and mathematical equations so they have the correct meaning. The <sup> and <sub> elements handle this job.
+
 ### tables
 ```html
 <!DOCTYPE html>
@@ -666,6 +672,14 @@ more text formatting
                         <li><a href="next.html"> Next Page </a></li>
                     </ul>
 ```
+```html
+<p>I'm creating a link to
+<a href="https://www.mozilla.org/en-US/"
+   title="The best place to find more information about Mozilla's
+          mission and how to contribute">the Mozilla homepage</a>.
+</p>
+```
+
 ### forms and inputs
 ```html
 <section>
@@ -683,3 +697,7 @@ more text formatting
 ***
 
 Source: [Scrimba HTML 5](https://scrimba.com/p/pZaVfV/cQr3mfM)
+
+[w3school](https://www.w3schools.com/html/)
+
+[mdn](https://developer.mozilla.org/en-US/docs/Learn/HTML)
