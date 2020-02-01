@@ -8,7 +8,9 @@
         <meta charset="UTF-8"> <!-- Character Encoding -->
         <meta name="desctiption" content="My first HTML website"> <!-- summarizes your web page. Search engines typically show the Meta description in search results below your Title tag. --> 
         <meta name="viewport" content="width=device-width, intial-scale=1.0"> <!-- Responsive Web Design viewport -->
-        <link rel="stylesheet" href="index.css"> <!-- Link to an external style sheet -->
+        <meta name="tutorial" content="HTML, CSS, XML, JavaScript"> <!-- Define keywords for search engines -->
+        <link rel="stylesheet" href="index.css"> <!-- Link to an external style sheet --> 
+        <meta name="author" content="John Doe"> <!-- Define the author of a page -->
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.6/css/all.css"> <!-- Link to an external style sheet -->
     </head>
     <body> <!-- The <body> element contains all the contents of an HTML document, such as text, hyperlinks, images, tables, lists, etc. -->
