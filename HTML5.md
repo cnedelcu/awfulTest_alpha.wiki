@@ -421,7 +421,7 @@ You will occasionally need to use superscript and subscript when marking up item
 </p>
 
 ```
-#### Link to an element with a specified id within the page 
+#### link to an element with a specified id within the page 
 
 ```
 <a href="#1">chapter 2</a> 
