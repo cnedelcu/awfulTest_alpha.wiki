@@ -413,15 +413,21 @@ You will occasionally need to use superscript and subscript when marking up item
 ```
 #### add title to link
 ```html
-...
+
 <p>I'm creating a link to
 <a href="https://www.mozilla.org/en-US/"
    title="The best place to find more information about Mozilla's
           mission and how to contribute">the Mozilla homepage</a>.
 </p>
+
+```
+Link to an element with a specified id within the page 
+
+```
+<a href="#1">chapter 2</a> 
+
 ...
-```
-```
+
 <a href="#1">chapter 2</a> 
 
 ```
@@ -440,6 +446,8 @@ You will occasionally need to use superscript and subscript when marking up item
 ...
 ```
 ![](https://i.imgur.com/2aoKhWB.png)
+
+
 
 ***
 
