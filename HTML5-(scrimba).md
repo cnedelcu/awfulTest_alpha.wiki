@@ -657,7 +657,7 @@ more text formatting
 ```
 ![](https://i.imgur.com/iCOPk9y.png)
 
-### forms and inputs
+### links
 ```html
   <ul>
                         <li><a href="#top"> Top </a></li>
@@ -666,7 +666,7 @@ more text formatting
                         <li><a href="next.html"> Next Page </a></li>
                     </ul>
 ```
-
+### forms and inputs
 ```html
 <section>
                         <form action="/action_page.php">
