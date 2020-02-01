@@ -644,4 +644,26 @@ table elements
                             </tbody>
     </table>
 ```
+![](https://i.imgur.com/iCOPk9y.png)
 
+```html
+  <ul>
+                        <li><a href="#top"> Top </a></li>
+                        <li><a href="#quote"> Quote </a></li>
+                        <li><a href="#contact"> Contact Us </a></li>
+                        <li><a href="next.html"> Next Page </a></li>
+                    </ul>
+```
+
+```html
+<section>
+                        <form action="/action_page.php">
+                            <legend><b>Contact Us</b></legend>
+                            <input type="text" name="fullname" placeholder="Full name">
+                            <input type="text" name="email" placeholder="Email">
+                            <textarea name="msg" placeholder="Write message here"></textarea>
+                            <input type="submit" value="Submit">
+                        </form>
+</section>
+```
+![](https://i.imgur.com/2aoKhWB.png)
