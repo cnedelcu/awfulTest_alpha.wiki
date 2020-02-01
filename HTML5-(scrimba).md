@@ -19,7 +19,7 @@
 </html>
 ```
 
-### Elements
+### HTML 5 Elements
 
 ```html
 
@@ -66,7 +66,7 @@
 
 ![](https://i.imgur.com/02vUkWM.png)
 
-### with css
+### with a css file
 
 ```html
 <!DOCTYPE html>
@@ -148,7 +148,7 @@
 
 ![](https://i.imgur.com/oJ9mPb7.png)
 
-advanced video
+### advanced video
 
 ```html
 <!DOCTYPE html>
@@ -193,7 +193,7 @@ advanced video
     </body>
 </html>
 ```
-lists (and navbar)
+### lists (and menu)
 ```css
 <!DOCTYPE html>
 <html lang="en-US">
@@ -248,6 +248,8 @@ lists (and navbar)
 ```
 
 ![](https://i.imgur.com/Cz31DBw.png)
+
+### headings
 
 ```html
 <!DOCTYPE html>
@@ -305,7 +307,9 @@ lists (and navbar)
 
 ![](https://i.imgur.com/3MJ7Nlx.png)
 
------
+
+### HTML paragraphs and text formatting
+
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -365,6 +369,7 @@ lists (and navbar)
 
 ![](https://i.imgur.com/TJftCrx.png)
 
+more text formatting
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -427,6 +432,8 @@ lists (and navbar)
 ```
 
 ![](https://i.imgur.com/tdAj10V.png)
+
+#### blockquote
 ```html
 
 
@@ -435,6 +442,8 @@ lists (and navbar)
                         </blockquote>
 ```
 ![](https://i.imgur.com/AsVDKzB.png)
+
+#### code format
 
 ```html
 <pre>
@@ -450,7 +459,7 @@ lists (and navbar)
 
 ![](https://i.imgur.com/Gb4uJhX.png?1)
 
-----
+### tables
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -539,6 +548,7 @@ lists (and navbar)
 
 ![](https://i.imgur.com/R2ZgaZd.png)
 
+#### Spanning  Columns
 ```html
 <table class="styled">
                             <tr>
@@ -563,7 +573,7 @@ lists (and navbar)
 ```
 ![](https://i.imgur.com/ElCStj1.png)
 
-
+#### rowspan
 ```html
    <table class="styled">
                             <tr>
@@ -589,7 +599,7 @@ lists (and navbar)
 
 ![](https://i.imgur.com/o2OIvhe.png)
 
-table elements
+### table elements
 ```html
 <table class="styled">
                             <thead>
@@ -615,6 +625,7 @@ table elements
                             </tfoot>
 </table>
 ```
+#### col style
 ```html
 <table class="styled">
                             <thead>
@@ -646,6 +657,7 @@ table elements
 ```
 ![](https://i.imgur.com/iCOPk9y.png)
 
+### forms and inputs
 ```html
   <ul>
                         <li><a href="#top"> Top </a></li>
