@@ -679,3 +679,7 @@ more text formatting
 </section>
 ```
 ![](https://i.imgur.com/2aoKhWB.png)
+
+***
+
+Source: [Scrimba HTML 5](https://scrimba.com/p/pZaVfV/cQr3mfM)
