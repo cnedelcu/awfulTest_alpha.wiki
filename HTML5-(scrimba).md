@@ -64,7 +64,7 @@
 </html>
 ```
 
-![](https://i.imgur.com/02vUkWM.png)
+![](https://i.imgur.com/b7OHPnh.png)
 
 ### with a css file
 
