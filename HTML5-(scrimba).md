@@ -105,7 +105,7 @@
 
 [link to the index.css](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
 
-![](https://i.imgur.com/8db7Trm.png)
+![](https://i.imgur.com/6xwQ8VW.png)
 
 ### embeded video
 
@@ -146,7 +146,7 @@
 </html>
 ```
 
-![](https://i.imgur.com/oJ9mPb7.png)
+![](https://i.imgur.com/fPUE8l5.png)
 
 ### advanced video
 
@@ -247,7 +247,7 @@
 </html>
 ```
 
-![](https://i.imgur.com/Cz31DBw.png)
+![](https://i.imgur.com/TdOG1Sr.png)
 
 ### headings
 
@@ -305,7 +305,7 @@
 </html>
 ```
 
-![](https://i.imgur.com/3MJ7Nlx.png)
+![](https://i.imgur.com/vURJ4St.png)
 
 
 ### HTML paragraphs and text formatting
@@ -367,7 +367,7 @@
 </html>
 ```
 
-![](https://i.imgur.com/TJftCrx.png)
+![](https://i.imgur.com/FVR81EA.png)
 
 more text formatting
 ```html
@@ -431,7 +431,7 @@ more text formatting
 </html>
 ```
 
-![](https://i.imgur.com/tdAj10V.png)
+![](https://i.imgur.com/FoH4jEm.png)
 
 #### blockquote
 ```html
