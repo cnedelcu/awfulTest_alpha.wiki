@@ -147,7 +147,9 @@
 ```
 
 ![](https://i.imgur.com/oJ9mPb7.png)
+
 advanced video
+
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -536,3 +538,110 @@ lists (and navbar)
 ```
 
 ![](https://i.imgur.com/R2ZgaZd.png)
+
+```html
+<table class="styled">
+                            <tr>
+                                <th colspan="3">Spanning 3 Columns</th>
+                            </tr>
+                            <tr>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+                            <tr>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+                            <tr>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+</table>
+```
+![](https://i.imgur.com/ElCStj1.png)
+
+
+```html
+   <table class="styled">
+                            <tr>
+                                <th colspan="3">Spanning 3 Columns</th>
+                            </tr>
+                            <tr>
+                                <td rowspan="3">Table Data</td>
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+                            <tr>
+                                <!-- rowspan -->
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+                            <tr>
+                                <!-- rowspan -->
+                                <td>Table Data</td>
+                                <td>Table Data</td>
+                            </tr>
+</table>
+```
+
+![](https://i.imgur.com/o2OIvhe.png)
+
+table elements
+```html
+<table class="styled">
+                            <thead>
+                                <tr>
+                                    <th>First Name</th>
+                                    <th>Last Name</th>
+                                    <th>Email</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>John</td>
+                                    <td>Doe</td>
+                                    <td>Johnny.doe@gmail.com</td>
+                                </tr>
+                                <tr>
+                                    <td>Jane</td>
+                                    <td>Doe</td>
+                                    <td>i_heart_johnny@gmail.com</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                            </tfoot>
+</table>
+```
+```html
+<table class="styled">
+                            <thead>
+                                <tr>
+                                    <th>First Name</th>
+                                    <th>Last Name</th>
+                                    <th>Email</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <colgroup>
+                                    <col style="background-color: #f4e767;">
+                                </colgroup>
+                                <colgroup>
+                                    <col style="background-color: blueviolet;">
+                                </colgroup>
+                                <tr>
+                                    <td>John</td>
+                                    <td>Doe</td>
+                                    <td>Johnny.doe@gmail.com</td>
+                                </tr>
+                                <tr>
+                                    <td>Jane</td>
+                                    <td>Doe</td>
+                                    <td>i_heart_johnny@gmail.com</td>
+                                </tr>
+                            </tbody>
+    </table>
+```
+
