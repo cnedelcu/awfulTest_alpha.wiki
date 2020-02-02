@@ -135,9 +135,30 @@ ul.task + p {
 The general sibling selector is similar to the adjacent sibling selector (E1 + E2), but it is less strict. A general sibling selector is made up of two simple selectors separated by the tilde (∼) character. It can be written like: E1 ∼ E2, where E2 is the target of the selector.
 The selector h1 ∼ p in the example below will select all the \<p\> elements that preceded by the \<h1\> element, where all the elements share the same parent in the document tree.
 
-
+Grouping Selectors
+Often several selectors in a style sheet share the same style rules declarations. You can group them into a comma-separated list to minimize the code in your style sheet. It also prevents you from repeating the same style rules over and over again. 
 ***
 
+[CSS color](https://www.tutorialrepublic.com/css-tutorial/css-color.php)
+
+Colors in CSS most often specified in the following formats:
+
+a color name - like "red"
+a HEX value - like "#ff0000"
+an RGB value - like "rgb(255, 0, 0)"
+
+```css
+h1 {
+    color: red;
+}
+p {
+    color: #00ff00;
+}
+
+#color{
+    color: rgb(0, 255, 0);
+}
+```
 
 Box Model
 
