@@ -252,7 +252,7 @@ more HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.as
 ![](https://i.imgur.com/Gb4uJhX.png?1)
 
 #### Superscript and subscript
-You will occasionally need to use superscript and subscript when marking up items like dates, chemical formulae, and mathematical equations so they have the correct meaning. The <sup> and <sub> elements handle this job.
+You will occasionally need to use superscript and subscript when marking up items like dates, chemical formulae, and mathematical equations so they have the correct meaning. The \<sup\> and \<sub\> elements handle this job.
 
 ### tables
 ```html
