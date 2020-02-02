@@ -119,8 +119,7 @@ ul > li ol {
 }
 ```
 The adjacent sibling selectors can be used to select sibling elements (i.e. elements at the same level). This selector has the syntax like: E1 + E2, where E2 is the target of the selector.
-
-The selector h1 + p in the following example will select the <p> elements only if both the <h1> and <p> elements share the same parent in the document tree and <h1> is immediately precedes the <p> element. That means only those paragraphs that come immediately after each <h1> heading will have the associated style rules.
+The selector h1 + p in the following example will select the \<p\> elements only if both the \<h1\> and \<p\> elements share the same parent in the document tree and \<h1\> is immediately precedes the \<p\> element. That means only those paragraphs that come immediately after each \<h1\> heading will have the associated style rules.
 
 ```css
 h1 + p {
@@ -132,6 +131,13 @@ ul.task + p {
     text-indent: 30px;
 }
 ```
+
+The general sibling selector is similar to the adjacent sibling selector (E1 + E2), but it is less strict. A general sibling selector is made up of two simple selectors separated by the tilde (∼) character. It can be written like: E1 ∼ E2, where E2 is the target of the selector.
+The selector h1 ∼ p in the example below will select all the \<p\> elements that preceded by the \<h1\> element, where all the elements share the same parent in the document tree.
+
+
+***
+
 
 Box Model
 
