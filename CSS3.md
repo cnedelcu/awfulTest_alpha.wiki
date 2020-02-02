@@ -15,9 +15,9 @@ Classes, attributes and pseudo-classes - This category includes .classes, [attri
 
 Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
 
-[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
+[from css-tricks](https://css-tricks.com/specifics-on-css-specificity/)
 
-[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
+[pawelgrzybek - CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
 
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
