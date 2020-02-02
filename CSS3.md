@@ -85,6 +85,16 @@ Selectors
 A CSS rule have two main parts, a selector and one or more declarations.
 The selector specifies which element or elements in the HTML page the CSS rule applies to.
 
+The universal selector, denoted by an asterisk (*), matches every single element on the page.
+
+An element type selector matches all instance of the element in the document with the corresponding element type name.
+
+The id selector is used to define style rules for a single or unique element.The id selector is defined with a hash sign (#) immediately followed by the id value.
+
+The class selectors can be used to select any HTML element that has a class attribute. All the elements having that class will be formatted according to the defined rule.
+
+The class selector is defined with a period sign (.) immediately followed by the class value.
+
 HTML
 ```html
 <html>
