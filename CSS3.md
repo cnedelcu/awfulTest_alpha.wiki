@@ -255,8 +255,9 @@ https://www.tutorialrepublic.com/css-tutorial/css-alignment.php
 
 ***
 
-some advanced css3 tutorialrepublic!
+some advanced css3!
 
+https://www.w3schools.com/css/css3_variables.asp
 https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php
 https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php
 
