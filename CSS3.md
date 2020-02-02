@@ -3,6 +3,19 @@
 CSS describes how HTML elements are to be displayed
 
 Stylesheets cascade — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal specificity the one that comes last in the CSS is the one that will be used
+Every selector has its place in the specificity hierarchy. There are four categories which define the specificity level of a selector:
+
+Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
+
+IDs - An ID is a unique identifier for the page elements, such as #navbar.
+
+Classes, attributes and pseudo-classes - This category includes .classes, [attributes] and pseudo-classes such as :hover, :focus etc.
+
+Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
+
+[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
+
+[CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 ***
 **sources:**
