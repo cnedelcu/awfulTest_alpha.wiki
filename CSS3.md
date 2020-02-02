@@ -1,4 +1,4 @@
-CSS stands for Cascading Style Sheets
+[CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets
 
 CSS describes how HTML elements are to be displayed
 
