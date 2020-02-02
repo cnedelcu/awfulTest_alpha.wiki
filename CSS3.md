@@ -21,16 +21,16 @@ more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 ***
 
 
-Inline styles — Using the style attribute in the HTML start tag.
-Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. It can be attached to an element using the style attribute.
+Inline styles (not recommended) — Using the style attribute in the HTML start tag.
+Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
 
-Embedded styles — Using the \<style\> element in the head section of a document.
+Embedded styles (not recommended) — Using the \<style\> element in the head section of a document.
 Embedded or internal style sheets only affect the document they are embedded in.
 Embedded style sheets are defined in the \<head\> section of an HTML document using the <style> element. 
 
 External style sheets — Using the \<link\> element, pointing to an external CSS file.
 An external style sheet is ideal when the style is applied to many pages of the website.
-An external style sheet holds all the style rules in a separate document that you can link from any HTML file on your site. External style sheets are the most flexible because with an external style sheet, you can change the look of an entire website by changing just one file.
+An external style sheet holds all the style rules in a separate document that you can link from any HTML file on your site. 
 
 Importing External Style Sheets: @import rule is another way of loading an external style sheet. The @import statement instructs the browser to load an external style sheet and use its styles.
 
