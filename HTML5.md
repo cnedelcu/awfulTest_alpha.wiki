@@ -21,7 +21,7 @@ New graphic elements: [\<svg\>](https://www.w3schools.com/graphics/svg_intro.asp
 ***
 sources:
 
- write while you learn in [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
+ code onscreen while you learn from [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
 
  [w3school](https://www.w3schools.com/html/)
 
