@@ -9,9 +9,11 @@ sources:
 
 the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
 
-[css-tricks almanac](https://css-tricks.com/almanac/)
-
 [scrimba](https://scrimba.com/g/gintrotocss)
+
+more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
+
+
 
 
 ***
@@ -95,26 +97,41 @@ The class selectors can be used to select any HTML element that has a class attr
 
 The class selector is defined with a period sign (.) immediately followed by the class value.
 
-HTML
-```html
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <h1>CSS tutorial</h1>
-    </body>
-</html>
-```
-CSS
+You can use these selectors when you need to select an element that is the descendant of another element, for example, if you want to target only those anchors that are contained within an unordered list, rather than targeting all anchor elements.
 ```css
-h1 {
-    color: blue;
-    text-align: center;
-/* This is a CSS comment */
+ul.menu li a {
+    text-decoration: none;
+}
+h1 em {
+    color: green;
 }
 ```
+A child selector is used to select only those elements that are the direct children of some element.
 
+A child selector is made up of two or more selectors separated by a greater than symbol (>). You can use this selector, for instance, to select the first level of list elements inside a nested list that has more than one level.
+
+```css
+ul > li {
+    list-style: square;
+}
+ul > li ol {
+    list-style: none;
+}
+```
+The adjacent sibling selectors can be used to select sibling elements (i.e. elements at the same level). This selector has the syntax like: E1 + E2, where E2 is the target of the selector.
+
+The selector h1 + p in the following example will select the <p> elements only if both the <h1> and <p> elements share the same parent in the document tree and <h1> is immediately precedes the <p> element. That means only those paragraphs that come immediately after each <h1> heading will have the associated style rules.
+
+```css
+h1 + p {
+    color: blue;
+    font-size: 18px;
+}
+ul.task + p {
+    color: #f0f;
+    text-indent: 30px;
+}
+```
 
 Box Model
 
