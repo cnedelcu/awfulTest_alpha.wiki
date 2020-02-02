@@ -4,7 +4,8 @@ CSS describes how HTML elements are to be displayed
 
 ***
 
-Stylesheets **cascade** — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal **specificity** the one that comes last in the CSS is the one that will be used
+Stylesheets **cascade** — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal **specificity** the one that comes last in the CSS is the one that will be used.
+****
 Every selector has its place in the specificity hierarchy. There are four categories which define the specificity level of a selector:
 
 Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
@@ -254,7 +255,7 @@ The font sizes can be specified using viewport units such as vw or vh.
 
 Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
 ***
-css text
+[css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php)
 
 Text color is defined by the CSS color property
 
