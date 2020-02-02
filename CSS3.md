@@ -75,6 +75,12 @@ section {
 ![](https://i.imgur.com/hCSh5iF.png)
 
 ***
+Selectors
+
+A CSS rule have two main parts, a selector and one or more declarations.
+The selector specifies which element or elements in the HTML page the CSS rule applies to.
+
+HTML
 ```html
 <html>
     <head>
@@ -85,6 +91,17 @@ section {
     </body>
 </html>
 ```
+CSS
+```css
+h1 {
+    color: blue;
+    text-align: center;
+/* This is a CSS comment */
+}
+```
+
+
+Box Model
 
 ```css
 
