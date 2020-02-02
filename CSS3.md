@@ -254,8 +254,8 @@ This means that 1rem is equivalent to the font size of the html element, which i
 The font sizes can be specified using viewport units such as vw or vh.
 
 Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
-***
-[css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php)
+
+[CSS Text](https://www.tutorialrepublic.com/css-tutorial/css-text.php)
 
 Text color is defined by the CSS color property
 
