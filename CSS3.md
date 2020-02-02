@@ -82,7 +82,7 @@ section {
 ![](https://i.imgur.com/hCSh5iF.png)
 
 ***
-#### Selectors
+#### [Selectors](https://www.tutorialrepublic.com/css-tutorial/css-selectors.php)
 
 A CSS rule have two main parts, a selector and one or more declarations.
 The selector specifies which element or elements in the HTML page the CSS rule applies to.
@@ -222,8 +222,41 @@ The font sizes can be specified using viewport units such as vw or vh.
 
 Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
 
+continue with awesome materials from tutorialrepublic:
+
+[css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php)
+
+[css links](https://www.tutorialrepublic.com/css-tutorial/css-links.php)
+
+[css tables](https://www.tutorialrepublic.com/css-tutorial/css-tables.php)
 
 Box Model
+
+![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
+
+https://www.tutorialrepublic.com/css-tutorial/css-box-model.php
+
+https://www.tutorialrepublic.com/css-tutorial/css-margin.php
+
+https://www.tutorialrepublic.com/css-tutorial/css-padding.php
+
+https://www.tutorialrepublic.com/css-tutorial/css-border.php
+
+
+***
+some awesome advanced tutorials from tutorialrepublic!
+
+https://www.tutorialrepublic.com/css-tutorial/css-media-types.php
+
+https://www.tutorialrepublic.com/css-tutorial/css-display.php
+
+https://www.tutorialrepublic.com/css-tutorial/css-alignment.php
+
+***
+
+some advanced css3 tutorialrepublic!
+
+https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php
 
 ```css
 
