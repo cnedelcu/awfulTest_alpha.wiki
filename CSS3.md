@@ -18,11 +18,12 @@ Elements and pseudo-elements - This category includes element names and pseudo-e
 
 For example, if you set a color and font-family on an element, every element inside it will also be styled with that color and font, unless you've applied different color and font values directly to them.
 
-[from css-tricks](https://css-tricks.com/specifics-on-css-specificity/)
+[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
 
-[pawelgrzybek - CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
+[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
 
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
+
 
 
 
