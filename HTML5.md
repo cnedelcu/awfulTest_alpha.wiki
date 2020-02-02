@@ -7,9 +7,22 @@ _HTML elements are the building blocks of HTML pages_
 _HTML elements are represented by <> tags_
 
 ### html default template with Hello World
+
+***
+The most interesting new HTML5 elements are: 
+
+New semantic elements like <header>, <footer>, <article>, and <section>.
+
+New attributes of form elements like number, date, time, calendar, and range.
+
+New graphic elements: <svg> and <canvas>.
+
+New multimedia elements: <audio> and <video>.
+
+
 ```html 
 
-<!DOCTYPE html> <!--declaration is not an HTML tag; it is an instruction to the web browser about what version of HTML the page is written in-->
+<!DOCTYPE html> <!--HTML5 declaration is not an HTML tag; it is an instruction to the web browser about what version of HTML the page is written in-->
 <html>
     <head>  <!--element is a container for metadata (data about data) and is placed between the <html> tag and the <body> tag -->
         <title>Learning HTML</title> <!-- page title -->
