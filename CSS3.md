@@ -15,6 +15,8 @@ Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simpl
 
 [MDN CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
 
+[w3schools CSS](https://www.w3schools.com/css/css_intro.asp)
+
 code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
 more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
