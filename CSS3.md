@@ -2,6 +2,8 @@
 
 CSS describes how HTML elements are to be displayed
 
+Stylesheets cascade — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal specificity the one that comes last in the CSS is the one that will be used.
+
 ***
 **sources:**
 
@@ -10,6 +12,8 @@ CSS describes how HTML elements are to be displayed
 the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
 
 Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simplified
+
+[MDN CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
 
 code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
@@ -235,31 +239,31 @@ continue with awesome materials from tutorialrepublic:
 
 ![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
 
-https://www.tutorialrepublic.com/css-tutorial/css-box-model.php
+[box model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
 
-https://www.tutorialrepublic.com/css-tutorial/css-margin.php
+[](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
 
-https://www.tutorialrepublic.com/css-tutorial/css-padding.php
+[](https://www.tutorialrepublic.com/css-tutorial/css-padding.php)
 
-https://www.tutorialrepublic.com/css-tutorial/css-border.php
+[](https://www.tutorialrepublic.com/css-tutorial/css-border.php)
 
 
 ***
 some awesome advanced tutorials from tutorialrepublic!
 
-https://www.tutorialrepublic.com/css-tutorial/css-media-types.php
+[css media types](https://www.tutorialrepublic.com/css-tutorial/css-media-types.php)
 
-https://www.tutorialrepublic.com/css-tutorial/css-display.php
+[css display](https://www.tutorialrepublic.com/css-tutorial/css-display.php)
 
-https://www.tutorialrepublic.com/css-tutorial/css-alignment.php
+[css aligment](https://www.tutorialrepublic.com/css-tutorial/css-alignment.php)
 
 ***
 
 some advanced css3!
 
-https://www.w3schools.com/css/css3_variables.asp
-https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php
-https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php
+[variables](https://www.w3schools.com/css/css3_variables.asp)
+[gredients](https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php)
+[box sizing](https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php)
 
 ```css
 
