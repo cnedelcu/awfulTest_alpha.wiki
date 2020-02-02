@@ -191,6 +191,7 @@ body {
 }
 ```
 [CSS Fonts](https://www.tutorialrepublic.com/css-tutorial/css-fonts.php)
+
 Font Properties:font-family, font-style, font-weight, font-size, and font-variant
 Font Family:serif, sans-serif, monospace, cursive and fantasy
 
@@ -199,6 +200,28 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 ```
+The font-style property is used to set the font face style for the text content of an element.
+
+The font style can be normal, italic or oblique. The default value is normal.
+
+Setting the font size in pixel values (e.g. 14px, 16px, etc.) is a good choice when you need the pixel accuracy. Pixel is an absolute unit of measurement which specifies a fixed length.
+Defining the font sizes in pixel is not considered very accessible, because the user cannot change the font size from the browser settings.
+
+The em unit refers to the font size of the parent element. When defining the font-size property, 1em is equal to the size of the font that applies to the parent of the element.
+
+So, if you set a font-size of 20px on the body element, then 1em = 20px and 2em = 40px.
+
+However, if you haven't set the font size anywhere on the page, then it is the browser default, which is normally 16px. Therefore, by default 1em = 16px, and 2em = 32px.
+
+As you've observed in the above example the calculation of em values doesn't look straightforward. To simplify this, a popular technique is to set the font-size for the body element to 62.5% (that is 62.5% of the default 16px), which equates to 10px, or 0.625em.
+To make things even more simpler CSS3 has introduced rem unit (short for "root em") which is always relative to the font-size of the root element (html), regardless of where the element lies in the document (unlike em which is relative to parent element's font size).
+
+This means that 1rem is equivalent to the font size of the html element, which is 16px by default in most browsers. 
+
+The font sizes can be specified using viewport units such as vw or vh.
+
+Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
+
 
 Box Model
 
