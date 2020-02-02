@@ -190,6 +190,16 @@ body {
     background: #f0e68c url("images/smiley.png") no-repeat fixed 250px 25px;
 }
 ```
+[CSS Fonts](https://www.tutorialrepublic.com/css-tutorial/css-fonts.php)
+Font Properties:font-family, font-style, font-weight, font-size, and font-variant
+Font Family:serif, sans-serif, monospace, cursive and fantasy
+
+```css
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+```
+
 Box Model
 
 ```css
