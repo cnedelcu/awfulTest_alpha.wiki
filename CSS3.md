@@ -3,7 +3,7 @@
 CSS describes how HTML elements are to be displayed
 
 ***
-sources
+sources:
 
 [the CSS roadmap](https://medium.com/free-code-camp/follow-these-steps-to-become-a-css-superstar-837cd6cb9b1a)
 
