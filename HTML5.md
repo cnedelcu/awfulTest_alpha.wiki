@@ -17,6 +17,9 @@ New graphic elements: <svg> and <canvas>.
 
 New multimedia elements: <audio> and <video>.
 
+***
+
+
 ### HTML5 default template with Hello World
 ```html 
 
