@@ -162,7 +162,34 @@ p {
 
 [CSS Background](https://www.tutorialrepublic.com/css-tutorial/css-background.php)
 
+The background properties are background-color, background-image, background-repeat, background-attachment and background-position.
 
+```css
+
+body {
+    background-color: #f0e68c;
+}
+```
+
+Background Shorthand Property
+As you can see in the examples above, there are many properties to consider when dealing with the backgrounds. However, it is also possible to specify all these properties in one single property to shorten the code or avoid extra typing. This is called a shorthand property.
+
+The background property is a shorthand property for setting all the individual background properties, i.e., background-color, background-image, background-repeat, background-attachment and the background-position property at once.
+```css
+body {
+    background-color: #f0e68c;
+    background-image: url("images/smiley.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: 250px 25px;
+}
+```
+into this
+```css
+body {
+    background: #f0e68c url("images/smiley.png") no-repeat fixed 250px 25px;
+}
+```
 Box Model
 
 ```css
