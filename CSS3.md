@@ -38,6 +38,8 @@ Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simpl
 
 code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
+[good examples](http://learnlayout.com/)
+
 more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 
 
