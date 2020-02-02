@@ -1,12 +1,10 @@
-_HTML stands for Hyper Text Markup Language_
+_HTML stands for HyperText Markup Language_
 
 _HTML is the standard markup language for Web pages_
 
 _HTML elements are the building blocks of HTML pages_
 
 _HTML elements are represented by <> tags_
-
-### html default template with Hello World
 
 ***
 The most interesting new HTML5 elements are: 
@@ -19,7 +17,7 @@ New graphic elements: <svg> and <canvas>.
 
 New multimedia elements: <audio> and <video>.
 
-
+### HTML5 default template with Hello World
 ```html 
 
 <!DOCTYPE html> <!--HTML5 declaration is not an HTML tag; it is an instruction to the web browser about what version of HTML the page is written in-->
