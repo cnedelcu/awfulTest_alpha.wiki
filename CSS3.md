@@ -4,7 +4,29 @@ CSS describes how HTML elements are to be displayed
 
 ***
 
-external stylesheet
+
+[the CSS roadmap](https://medium.com/free-code-camp/follow-these-steps-to-become-a-css-superstar-837cd6cb9b1a)
+
+[tutorial css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
+
+***
+
+
+Inline styles — Using the style attribute in the HTML start tag.
+Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. It can be attached to an element using the style attribute.
+
+Embedded styles — Using the \<style\> element in the head section of a document.
+Embedded or internal style sheets only affect the document they are embedded in.
+Embedded style sheets are defined in the \<head\> section of an HTML document using the <style> element. 
+
+External style sheets — Using the \<link\> element, pointing to an external CSS file.
+An external style sheet is ideal when the style is applied to many pages of the website.
+An external style sheet holds all the style rules in a separate document that you can link from any HTML file on your site. External style sheets are the most flexible because with an external style sheet, you can change the look of an entire website by changing just one file.
+
+Importing External Style Sheets: @import rule is another way of loading an external style sheet. The @import statement instructs the browser to load an external style sheet and use its styles.
+
+***
+HTML file
 ```html
 <html>
     <head>
@@ -28,7 +50,7 @@ external stylesheet
     </body>
 </html>
 ```
-style.css
+style.css file
 
 ```css
 
@@ -48,6 +70,10 @@ section {
     padding: 0 25px;
 }
 ```
+* external stylesheet is recomended over Embedded styles and inline styles
+
+![](https://i.imgur.com/hCSh5iF.png)
+
 ***
 ```html
 <html>
@@ -55,8 +81,14 @@ section {
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>CSS Vocabulary</h1>
+        <h1>CSS tutorial</h1>
     </body>
 </html>
 ```
+
+```css
+
+
+```
+
 
