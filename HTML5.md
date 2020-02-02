@@ -4,14 +4,14 @@ _HTML is the standard markup language for Web pages_
 
 _HTML elements are the building blocks of HTML pages_
 
-_HTML elements are represented by <> tags_
+_[HTML elements are represented by <> tags](https://www.w3schools.com/html/html_elements.asp)_
 
 ***
 The most interesting new HTML5 elements are: 
 
-New semantic elements like \<header\>, \<footer\>, \<article\>, and \<section\>.
+[New semantic elements](https://www.w3schools.com/html/html5_new_elements.asp) like \<header\>, \<footer\>, \<article\>, and \<section\>.
 
-New multimedia elements: \<audio\> and \<video\>.
+New multimedia elements: [\<audio\> and \<video\>](https://www.w3schools.com/tags/ref_av_dom.asp).
 
 [New attributes of form elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) like number, date, time, calendar, and range. 
 
