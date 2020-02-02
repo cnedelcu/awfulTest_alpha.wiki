@@ -1,3 +1,11 @@
+_HTML stands for Hyper Text Markup Language_
+
+_HTML is the standard markup language for Web pages_
+
+_HTML elements are the building blocks of HTML pages_
+
+_HTML elements are represented by <> tags_
+
 ### html default template with Hello World
 ```html 
 
