@@ -13,9 +13,9 @@ New semantic elements like \<header\>, \<footer\>, \<article\>, and \<section\>.
 
 New multimedia elements: \<audio\> and \<video\>.
 
-New attributes of form elements like number, date, time, calendar, and range.
+[New attributes of form elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) like number, date, time, calendar, and range. 
 
-New graphic elements: \<svg\> and \<canvas\>.
+New graphic elements: [\<svg\>](https://www.w3schools.com/graphics/svg_intro.asp) and [\<canvas\>](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API).
 
 
 ***
