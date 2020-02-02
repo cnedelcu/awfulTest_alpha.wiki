@@ -48,3 +48,15 @@ section {
     padding: 0 25px;
 }
 ```
+***
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>CSS Vocabulary</h1>
+    </body>
+</html>
+```
+
