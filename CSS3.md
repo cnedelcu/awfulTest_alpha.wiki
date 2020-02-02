@@ -250,13 +250,7 @@ The font sizes can be specified using viewport units such as vw or vh.
 
 Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
 
-continue with awesome materials from tutorialrepublic:
-
-[css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php)
-
-[css links](https://www.tutorialrepublic.com/css-tutorial/css-links.php)
-
-[css tables](https://www.tutorialrepublic.com/css-tutorial/css-tables.php)
+continue with awesome materials from tutorialrepublic: [css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php) [css links](https://www.tutorialrepublic.com/css-tutorial/css-links.php) [css tables](https://www.tutorialrepublic.com/css-tutorial/css-tables.php)
 
 ### Box Model
 
