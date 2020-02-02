@@ -2,6 +2,8 @@
 
 CSS describes how HTML elements are to be displayed
 
+***
+
 Stylesheets cascade — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal specificity the one that comes last in the CSS is the one that will be used
 Every selector has its place in the specificity hierarchy. There are four categories which define the specificity level of a selector:
 
@@ -15,7 +17,7 @@ Elements and pseudo-elements - This category includes element names and pseudo-e
 
 [more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
 
-[CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
+[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 ***
 **sources:**
