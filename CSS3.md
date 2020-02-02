@@ -82,7 +82,7 @@ section {
 ![](https://i.imgur.com/hCSh5iF.png)
 
 ***
-Selectors
+#### Selectors
 
 A CSS rule have two main parts, a selector and one or more declarations.
 The selector specifies which element or elements in the HTML page the CSS rule applies to.
@@ -159,6 +159,9 @@ p {
     color: rgb(0, 255, 0);
 }
 ```
+
+[CSS Background](https://www.tutorialrepublic.com/css-tutorial/css-background.php)
+
 
 Box Model
 
