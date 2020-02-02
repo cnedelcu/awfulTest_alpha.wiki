@@ -3,7 +3,7 @@
 CSS describes how HTML elements are to be displayed
 
 Stylesheets **cascade** — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal **specificity** the one that comes last in the CSS is the one that will be used.
-****
+
 Every selector has its place in the specificity hierarchy. There are four categories which define the specificity level of a selector:
 
 Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
