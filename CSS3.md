@@ -249,8 +249,41 @@ This means that 1rem is equivalent to the font size of the html element, which i
 The font sizes can be specified using viewport units such as vw or vh.
 
 Viewport units refer to a percentage of the browser's viewport dimensions, where 1vw = 1% of viewport width, and 1vh = 1% of viewport height. Hence, if the viewport is 1600px wide, 1vw is 16px.
+***
+css text
 
-continue with awesome materials from tutorialrepublic: [css text](https://www.tutorialrepublic.com/css-tutorial/css-text.php) [css links](https://www.tutorialrepublic.com/css-tutorial/css-links.php) [css tables](https://www.tutorialrepublic.com/css-tutorial/css-tables.php)
+Text color is defined by the CSS color property
+
+The text-align property is used to set the horizontal alignment of a text
+
+Possible values for this property are: left, right, center, justify, and inherit
+
+The text-decoration property is used to set or remove decorations from text
+
+Possible values of this property are: none, underline, overline, line-through, blink and inherit
+
+The text-transform property is used to set the cases for a text.
+
+It can be used to set the element's text content into uppercase or lowercase letters, or capitalize the first letter of each word. Possible values for the text-transform property are: none, capitalize, uppercase, lowercase and inherit
+
+The text-indent property is used to set the indentation of the first line of text of an element. Possible values for the text-indent property are: percentage (%), length (specifying indent space) or inherit.
+
+The word-spacing property used to sets the spacing between the words.
+
+Word spacing can be affected by text justification. See the text-align property.
+When whitespace is preserved all space characters are affected by the word spacing. See the CSS white-space property.
+Possible values for the word-spacing property are: length (specifying the space to be inserted between words), normal and inherit.
+
+The letter-spacing property is used to set extra spacing between the characters of text.
+
+Possible values for this property are: length (specifying the extra space to be inserted between characters in addition to the default inter-character space), normal and inherit.
+
+The line-height property defines height (also called leading) of a line of text.
+Possible values for this property are: percentage (%), length, number, normal and inherit.
+
+A link has four different states — link, visited, active and hover. These four states of a link or hyperlink can be styled differently through CSS properties using the pseudo-classes of anchor element, depending on what state they are in
+
+The text-decoration CSS property is generally used to remove the default underlines from links
 
 ### Box Model
 
