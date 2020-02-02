@@ -9,7 +9,7 @@ sources:
 
 the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
 
-[scrimba](https://scrimba.com/g/gintrotocss)
+code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
 more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 
