@@ -9,13 +9,13 @@ _HTML elements are represented by <> tags_
 ***
 The most interesting new HTML5 elements are: 
 
-New semantic elements like <header>, <footer>, <article>, and <section>.
+New semantic elements like \<header\>, \<footer\>, \<article\>, and \<section\>.
 
 New attributes of form elements like number, date, time, calendar, and range.
 
-New graphic elements: <svg> and <canvas>.
+New graphic elements: \<svg\> and \<canvas\>.
 
-New multimedia elements: <audio> and <video>.
+New multimedia elements: \<audio\> and \<video\>.
 
 ***
 
@@ -44,9 +44,7 @@ New multimedia elements: <audio> and <video>.
 ```
 
 ### HTML 5 Elements
-header, nav, section, article, section, footer, main and classic \<div\> from HTML
-
-more HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.asp)
+more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.asp)
 
 ```html
 
