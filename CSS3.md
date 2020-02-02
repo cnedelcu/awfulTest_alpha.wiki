@@ -25,7 +25,6 @@ Inline styles (not recommended) — Using the style attribute in the HTML start 
 Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
 
 Embedded styles (not recommended) — Using the \<style\> element in the head section of a document.
-Embedded or internal style sheets only affect the document they are embedded in.
 Embedded style sheets are defined in the \<head\> section of an HTML document using the <style> element. 
 
 External style sheets — Using the \<link\> element, pointing to an external CSS file.
