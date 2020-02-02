@@ -9,7 +9,7 @@ CSS describes how HTML elements are to be displayed
 
 [tutorial republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
 
-[css-tricks almanac)(https://css-tricks.com/almanac/)
+[css-tricks almanac](https://css-tricks.com/almanac/)
 
 ***
 
