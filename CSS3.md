@@ -9,6 +9,8 @@ sources:
 
 the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
 
+Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simplified
+
 code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
 more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
@@ -257,6 +259,7 @@ https://www.tutorialrepublic.com/css-tutorial/css-alignment.php
 some advanced css3 tutorialrepublic!
 
 https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php
+https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php
 
 ```css
 
