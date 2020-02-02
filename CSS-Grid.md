@@ -10,7 +10,7 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 <a href="#9">responsive height</a> | <a href="#10">template area</a> | <a href="#11">implicit rows</a> | <a href="#12">photo gallery</a> | <a href="#13">named lines</a>
 ***
 
-Sources:
+**Sources:**
 
 write code and watch a tutorial on [scrimba](https://scrimba.com/g/gR8PTE)
 
