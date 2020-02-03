@@ -341,7 +341,7 @@ CSS:
 }
 ```
 
-![](https://i.imgur.com/dncqjnM.png)
+![](https://i.imgur.com/lxDD58Z.png)
 
 ### Box Model
 
