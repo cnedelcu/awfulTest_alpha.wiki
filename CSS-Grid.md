@@ -666,4 +666,28 @@ named lines
 ```
 ![](https://i.imgur.com/GL0ihvE.png)
 
+auto-fit vs auto- fill
+
+```css
+.container {
+    border: 1px solid black;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-rows: 100px 100px;
+}
+
+.container2 {
+    border: 1px solid black;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    grid-template-rows: 100px 100px;
+}
+```
+
+![](https://i.imgur.com/SSP4nOZ.png)
+
+made with :heart:
+
 made with :heart:
