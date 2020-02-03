@@ -389,6 +389,16 @@ The border-color property specify the color of a box's border. This is also a sh
 
 The border CSS property is a shorthand property for setting one or more of the individual border properties border-style, border-width and border-color in a single rule.
 
+
+***
+
+
+A modal is a dialog box/popup window that is displayed on top of the current page
+
+pseudo elements
+
+pseudoclasees
+
 [box model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
