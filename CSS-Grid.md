@@ -688,6 +688,5 @@ auto-fit vs auto- fill
 
 ![](https://i.imgur.com/SSP4nOZ.png)
 
-made with :heart:
 
 made with :heart:
