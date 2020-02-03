@@ -293,6 +293,42 @@ A link has four different states — link, visited, active and hover. These four
 
 The text-decoration CSS property is generally used to remove the default underlines from links
 
+inline elements & block level elements:
+
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="instructor.css">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <section id="inline">
+            <span>inline</span>
+            <a>inline</a>
+            <b>inline</b>
+            <em>inline</em>
+        </section>
+        <section id="block">
+            <div>block</div>
+            <nav>nav</nav>
+            <aside>main</aside>
+            <main>main</main>
+        </section>
+    </body>
+</html>
+```
+
+```css
+#inline * {
+    width: 200px;
+    height: 100px;
+}
+#block * {
+}
+```
+
+![](https://i.imgur.com/uelqjui.png)
+
 ### Box Model
 
 Many CSS properties take "length" values, such as width, margin, padding, font-size
