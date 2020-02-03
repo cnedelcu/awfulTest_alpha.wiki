@@ -330,6 +330,19 @@ CSS:
 
 ![](https://i.imgur.com/uelqjui.png)
 
+```css
+#inline * {
+    width: 200px;
+    height: 100px;
+}
+#block * {
+    width: 100px;
+    height: 100px;
+}
+```
+
+![](https://i.imgur.com/dncqjnM.png)
+
 ### Box Model
 
 Many CSS properties take "length" values, such as width, margin, padding, font-size
