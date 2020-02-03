@@ -7,7 +7,7 @@ _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-
 
 <a href="#5">CSS Grid with auto responsive</a> | <a href="#6">CSS grid with fractions</a> | <a href="#7">using repeat</a>| <a href="#8">positioning</a>
 
-<a href="#9">responsive height</a> | <a href="#10">template area</a> | <a href="#11">implicit rows</a> | <a href="#12">photo gallery</a> | <a href="#13">named lines</a>
+<a href="#9">responsive height</a> | <a href="#10">template area</a> | <a href="#11">implicit rows</a> | <a href="#12">photo gallery</a> | <a href="#13">named lines</a> | <a href="#14">justify-content and align-content</a>
 ***
 
 **Sources:**
@@ -638,6 +638,11 @@ named lines
 ```
 
 ![](https://i.imgur.com/epiOUBi.png)
+<h3 id="14">
+633	
+justify-content and align-content
+634	
+</h3>
 
 
 ```css
@@ -660,11 +665,12 @@ named lines
     grid-gap: 5px;
     grid-template-columns: repeat(3, 100px);
     grid-template-rows: repeat(2, 100px);
-    justify-content: center;
+    justify-content: center;  <--! also space-between, space-evenly, space-around-->space-between
     align-content: end;
 }
 ```
 ![](https://i.imgur.com/GL0ihvE.png)
+***
 
 auto-fit vs auto- fill
 
