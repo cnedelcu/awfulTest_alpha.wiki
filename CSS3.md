@@ -182,6 +182,11 @@ Colors in CSS most often specified in the following formats:
 a color name - like "red"
 a HEX value - like "#ff0000"
 an RGB value - like "rgb(255, 0, 0)"
+transparency - background-color: "rgba(255,0,0,.5)"
+
+ONLINE COLOR TOOLS: 
+    https://htmlcolorcodes.com/
+    https://coolors.co  
 
 ```css
 h1 {
@@ -344,8 +349,27 @@ CSS:
 ![](https://i.imgur.com/lxDD58Z.png)
 
 ### Box Model
+Every element that can be displayed is comprised of one or more rectangular boxes. CSS box model typically describes how these rectangular boxes are laid out on a web page.
 
-Many CSS properties take "length" values, such as width, margin, padding, font-size
+Usually when you set the width and height of an element using the CSS width and height properties, in reality you are only setting the width and height of the content area of an element.
+
+Total Width -properties: width + padding-left + padding-right + border-left + border-right + margin-left + margin-right
+Total Height -height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom.
+
+Many CSS properties take "length" values, such as width, margin, padding, font-size.
+
+The CSS margin properties allow you to set the margins around the sides of an element's box. The margins does not have a background-color, it is completely transparent.
+
+The margin property is a shorthand property to avoid setting margin of each side separately: margin-top, margin-right, margin-bottom and margin-left.
+
+```css
+h1 {
+    margin: 0 10px;
+}
+p {
+    margin: 25px 50px 75px 100px;
+}
+```
 
 ![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
 
