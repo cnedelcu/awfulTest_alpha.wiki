@@ -349,6 +349,9 @@ CSS:
 ![](https://i.imgur.com/lxDD58Z.png)
 
 ### Box Model
+
+![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
+
 Every element that can be displayed is comprised of one or more rectangular boxes. CSS box model typically describes how these rectangular boxes are laid out on a web page.
 
 Usually when you set the width and height of an element using the CSS width and height properties, in reality you are only setting the width and height of the content area of an element.
@@ -360,7 +363,9 @@ Many CSS properties take "length" values, such as width, margin, padding, font-s
 
 The CSS margin properties allow you to set the margins around the sides of an element's box. The margins does not have a background-color, it is completely transparent.
 
-The margin property is a shorthand property to avoid setting margin of each side separately: margin-top, margin-right, margin-bottom and margin-left.
+You can easily specify the different margins for the different sides of an element such as top, right, bottom or left side using the CSS individual margin property.
+
+The **margin** property is a **shorthand** property to avoid setting margin of each side separately: margin-top, margin-right, margin-bottom and margin-left:
 
 ```css
 h1 {
@@ -370,8 +375,19 @@ p {
     margin: 25px 50px 75px 100px;
 }
 ```
+The CSS padding properties allow you to set the padding area for an element that separates its border from its content. The padding is affected by the background-color of the box.
 
-![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
+You can easily specify the different paddings for the different sides of an element such as top, right, bottom or left side using the CSS individual padding property.
+
+The padding property is a shorthand property to avoid setting padding for each side of an element separately i.e. padding-top, padding-right, padding-bottom, padding-left.
+
+The CSS border properties allow you to define the border area of a box. The border can either be a predefined style like, solid line, double line, dotted line
+
+The border-style property may take one of the following values: none, hidden, dashed, dotted, double, groove, inset, outset, ridge and solid.
+
+The border-color property specify the color of a box's border. This is also a shorthand property for setting the color of all the four sides of an element's border.
+
+The border CSS property is a shorthand property for setting one or more of the individual border properties border-style, border-width and border-color in a single rule.
 
 [box model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
 
