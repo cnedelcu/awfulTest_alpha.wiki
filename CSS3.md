@@ -295,6 +295,8 @@ The text-decoration CSS property is generally used to remove the default underli
 
 ### Box Model
 
+Many CSS properties take "length" values, such as width, margin, padding, font-size
+
 ![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
 
 [box model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
