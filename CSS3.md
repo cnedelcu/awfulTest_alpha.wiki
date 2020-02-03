@@ -1,6 +1,6 @@
-[CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets
+[CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets.
 
-CSS describes how HTML elements are to be displayed
+CSS describes how HTML elements are to be displayed.
 
 Stylesheets **cascade** — at a very simple level this means that the order of CSS rules matter; when two rules apply that have equal **specificity** the one that comes last in the CSS is the one that will be used.
 
