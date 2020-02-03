@@ -295,6 +295,7 @@ The text-decoration CSS property is generally used to remove the default underli
 
 inline elements & block level elements:
 
+HTML:
 ```html
 <html>
     <head>
@@ -317,7 +318,7 @@ inline elements & block level elements:
     </body>
 </html>
 ```
-
+CSS:
 ```css
 #inline * {
     width: 200px;
