@@ -368,14 +368,14 @@ new CSS:
 
 Every element that can be displayed is comprised of one or more rectangular boxes. CSS box model typically describes how these rectangular boxes are laid out on a web page.
 
-Usually when you set the width and height of an element using the CSS width and height properties, in reality you are only setting the width and height of the content area of an element.
+Usually, when you set the width and height of an element using the CSS width and height properties, in reality, you are only setting the width and height of the content area of an element.
 
 **Total Width** -properties: width + padding-left + padding-right + border-left + border-right + margin-left + margin-right
 **Total Height** -height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom.
 
 Many **CSS properties** take "length" values, such as** width, margin, padding, font-size**.
 
-The **CSS margin** properties allow you to set the margins around the sides of an element's box. The margins does not have a background-color, it is completely transparent.
+The **CSS margin** properties allow you to set the margins around the sides of an element's box. The margins do not have a background-color, it is completely transparent.
 
 You can easily specify the different **margins** for the different sides of an element such as **top, right, bottom or left** side using the CSS individual margin property.
 
