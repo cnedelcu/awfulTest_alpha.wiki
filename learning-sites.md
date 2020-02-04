@@ -3,7 +3,7 @@
 [codepen](https://codepen.io/)
 
 
-[MERN Tutorial free code camp](www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
+[MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
 
 [codecademy](www.codecademy.com)
