@@ -455,7 +455,29 @@ p.article::first-letter {
 }
 ```
 
-pseudoclasees
+[CSS Pseudo-classes](https://www.tutorialrepublic.com/css-tutorial/css-pseudo-classes.php)
+
+A CSS pseudo-class selector matches components based on an additional condition and not necessarily defined by the document tree.
+
+The CSS pseudo-classes allow you to style the dynamic states of an element such as hover, active and focus state, as well as elements that are existing in the document tree but can't be targeted via the use of other selectors without adding any IDs or classes to them, for example, targeting the first or last child elements.
+
+A pseudo-class starts with a colon (:). Its syntax can be given with:
+
+```selector:pseudo-class { property: value; }```
+
+Using anchor pseudo-classes links can be displayed in different ways:
+
+```css
+a:hover {
+    color: red;
+}
+a:active {
+    color: gray;
+}
+a:focus {
+    color: yellow;
+}
+```
 
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
