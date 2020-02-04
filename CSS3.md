@@ -40,11 +40,6 @@ LINK: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-
 
 For example, if you set a color and font-family on an element, every element inside it will also be styled with that color and font, unless you've applied different color and font values directly to them.
 
-
-
-
-
-
 ***
 **sources:**
 
@@ -64,11 +59,8 @@ code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
 
 more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 
-
-
-
 ***
-
+CSS can either be attached as a separate document or embedded in the HTML document itself. There are three methods of including CSS in an HTML document:
 
 Inline styles (not recommended) — Using the style attribute in the HTML start tag.
 Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
