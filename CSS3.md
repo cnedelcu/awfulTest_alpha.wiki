@@ -339,6 +339,7 @@ CSS:
 
 ![](https://i.imgur.com/uelqjui.png)
 
+new CSS:
 ```css
 #inline * {
     width: 200px;
