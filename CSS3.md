@@ -12,11 +12,6 @@ when two rules apply that have equal **SPECIFICITY** the one that comes **last i
 
 Every selector has its place in the specificity hierarchy. 
 
-[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
-
-[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
-
-[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 There are four categories which define the specificity level of a selector:
 
@@ -33,6 +28,13 @@ To calculate the specificity of a style, we’ll start at 0 for each rank. We ca
 ![](https://i.imgur.com/oT2feb1.png) 
 
 LINK: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
+
+[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
+
+[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
+
+[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
+
 
 **INHERITANCE** also needs to be understood in this context — some CSS property values set on parent elements are inherited by their child elements, and some aren't.
 
