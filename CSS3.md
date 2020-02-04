@@ -528,7 +528,7 @@ some awesome advanced tutorials from tutorialrepublic!
 some advanced css3!
 
 [variables](https://www.w3schools.com/css/css3_variables.asp)
-[gredients](https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php)
+[gradients](https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php)
 [box sizing](https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php)
 
 ```css
