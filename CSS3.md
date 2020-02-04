@@ -507,10 +507,6 @@ a.red:link {    /* style rule */
 
 ***
 
-color picker 
-***
-
-
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-padding.php)
