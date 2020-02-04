@@ -21,7 +21,7 @@ There are four categories which define the specificity level of a selector:
 
 * Classes, attributes and pseudo-classes - This category includes .classes, [attributes] and pseudo-classes such as :hover, :focus etc.
 
-Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
+* Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
 
 To calculate the specificity of a style, we’ll start at 0 for each rank. We can then increment the rank based on the selectors used to target the element. Here’s how our starting point looks:
 
