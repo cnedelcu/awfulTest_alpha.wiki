@@ -1,4 +1,4 @@
-[CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets.
+****[CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets.
 
 CSS describes how HTML elements are to be displayed.
 
@@ -384,7 +384,7 @@ The CSS **padding** properties allow you to set the padding area for an element 
 
 You can easily specify the different **paddings** for the different sides of an element such as top, right, bottom or left side using the CSS individual padding property.
 
-The **padding** property is a shorthand property to avoid setting padding for each side of an element separately i.e. padding-top, padding-right, padding-bottom, padding-left.
+The **padding** property is a shorthand property to avoid setting padding for each side of an element separately i.e. **padding-top, padding-right, padding-bottom, padding-left**.
 
 The CSS **border** properties allow you to define the border area of a box. The border can either be a predefined style like, solid line, double line, dotted line
 
