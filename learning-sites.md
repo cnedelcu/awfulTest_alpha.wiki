@@ -6,7 +6,7 @@
 [MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
 
-[codecademy](www.codecademy.com)
+[codecademy](https://www.codecademy.com)
 
 
 [MIT Computer sceince](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
