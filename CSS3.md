@@ -528,12 +528,25 @@ some awesome advanced tutorials from tutorialrepublic!
 some advanced css3!
 
 [variables](https://www.w3schools.com/css/css3_variables.asp)
+
 [gradients](https://www.tutorialrepublic.com/css-tutorial/css3-gradients.php)
+
 [box sizing](https://www.tutorialrepublic.com/css-tutorial/css3-box-sizing.php)
 
-```css
+***
+
+https://www.w3schools.com/howto/howto_css_login_form.asp
+
+https://www.w3schools.com/css/css_positioning.asp
+
+https://www.w3schools.com/css/css_dropdowns.asp
+
+https://www.w3schools.com/howto/howto_css_dropdown.asp
+
+https://www.w3schools.com/howto/howto_css_animate_buttons.asp
+
+https://www.w3schools.com/howto/howto_css_parallax.asp
 
 
-```
 
 
