@@ -408,6 +408,7 @@ The **border CSS property** is a **shorthand property** for setting one or more 
 
 
 A **modal** is a dialog box/popup window that is displayed on top of the current page.
+
 example [Codepen](https://codepen.io/timothylong/pen/HhAer)
 
 pseudo elements
