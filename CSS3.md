@@ -62,13 +62,13 @@ more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 ***
 CSS can either be attached as a separate document or embedded in the HTML document itself. There are three methods of including CSS in an HTML document:
 
-Inline styles (not recommended) — Using the style attribute in the HTML start tag.
+**Inline styles** (not recommended) — Using the style attribute in the HTML start tag.
 Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
 
-Embedded styles (not recommended) — Using the \<style\> element in the head section of a document.
+**Embedded styles** (not recommended) — Using the \<style\> element in the head section of a document.
 Embedded style sheets are defined in the \<head\> section of an HTML document using the <style> element. 
 
-External style sheets — Using the \<link\> element, pointing to an external CSS file.
+**External style sheets** — Using the \<link\> element, pointing to an external CSS file.
 An external style sheet is ideal when the style is applied to many pages of the website.
 An external style sheet holds all the style rules in a separate document that you can link from any HTML file on your site. Importing External Style Sheets: @import rule is another way of loading an external style sheet. The @import statement instructs the browser to load an external style sheet and use its styles.
 
@@ -124,12 +124,12 @@ section {
 ***
 #### [Selectors](https://www.tutorialrepublic.com/css-tutorial/css-selectors.php)
 
-A CSS rule have two main parts, a selector and one or more declarations.
+**A CSS rule have two main parts, a selector and one or more declarations.**
 The selector specifies which element or elements in the HTML page the CSS rule applies to.
 
 The universal selector, denoted by an asterisk (*), matches every single element on the page.
 
-An element type selector matches all instance of the element in the document with the corresponding element type name.
+An element type selector matches all instances of the element in the document with the corresponding element type name.
 
 The id selector is used to define style rules for a single or unique element. The id selector is defined with a hash sign (#) immediately followed by the id value.
 
@@ -138,6 +138,7 @@ The class selectors can be used to select any HTML element that has a class attr
 The class selector is defined with a period sign (.) immediately followed by the class value.
 
 You can use these selectors when you need to select an element that is the descendant of another element, for example, if you want to target only those anchors that are contained within an unordered list, rather than targeting all anchor elements.
+
 ```css
 ul.menu li a {
     text-decoration: none;
