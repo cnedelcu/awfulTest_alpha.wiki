@@ -695,4 +695,7 @@ auto-fit vs auto- fill
 ![](https://i.imgur.com/SSP4nOZ.png)
 
 
+https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns
+
+
 made with :heart:
