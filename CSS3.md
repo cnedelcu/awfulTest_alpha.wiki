@@ -363,13 +363,13 @@ Usually when you set the width and height of an element using the CSS width and 
 **Total Width** -properties: width + padding-left + padding-right + border-left + border-right + margin-left + margin-right
 **Total Height** -height + padding-top + padding-bottom + border-top + border-bottom + margin-top + margin-bottom.
 
-Many CSS properties take "length" values, such as width, margin, padding, font-size.
+Many **CSS properties** take "length" values, such as** width, margin, padding, font-size**.
 
 The **CSS margin** properties allow you to set the margins around the sides of an element's box. The margins does not have a background-color, it is completely transparent.
 
-You can easily specify the different **margins** for the different sides of an element such as top, right, bottom or left side using the CSS individual margin property.
+You can easily specify the different **margins** for the different sides of an element such as **top, right, bottom or left** side using the CSS individual margin property.
 
-The **margin** property is a **shorthand** property to avoid setting margin of each side separately: margin-top, margin-right, margin-bottom and margin-left:
+The **margin** property is a **shorthand** property to avoid setting **margin** of each side separately: **margin-top, margin-right, margin-bottom and margin-left**:
 
 ```css
 h1 {
