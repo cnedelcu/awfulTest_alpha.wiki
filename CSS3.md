@@ -505,6 +505,12 @@ a.red:link {    /* style rule */
 <a class="red" href="#">Click me</a>    /* HTML code snippet */
 ```
 
+***
+
+color picker 
+***
+
+
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-padding.php)
