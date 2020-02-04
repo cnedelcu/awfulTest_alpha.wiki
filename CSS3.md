@@ -479,6 +479,31 @@ a:focus {
 }
 ```
 
+The :first-child pseudo-class matches an element that is the first child element of some other element.
+
+The :last-child pseudo-class matches an element that is the last child element of some other element.
+
+The CSS3 introduces a new :nth-child pseudo-class that allows you to target one or more specific children of a given parent element. The basic syntax of this selector can be given with :nth-child(N), where N is an argument, which can be a number, a keyword (even or odd), or an expression of the form xn+y where x and y are integers (e.g. 1n, 2n, 2n+1, …).
+
+```css
+table tr:nth-child(2n) td {
+    background: #eee;
+}
+```
+```
+The language pseudo-class :lang allows constructing selectors based on the language setting for specific tags. The :lang pseudo-class in the example below defines the quotation marks for <q> elements that are explicitly given a language value of no.
+```
+
+Pseudo-classes can be combined with CSS classes.
+
+The link with class="red", in the example below will be displayed in red.
+
+```css
+a.red:link {    /* style rule */
+    color: #ff0000;
+}
+<a class="red" href="#">Click me</a>    /* HTML code snippet */
+```
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
 
