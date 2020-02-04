@@ -411,10 +411,40 @@ A **modal** is a dialog box/popup window that is displayed on top of the current
 
 example [Codepen](https://codepen.io/timothylong/pen/HhAer)
 
-pseudo elements
+
+***
+
+
+[Pseudo-elements](https://www.tutorialrepublic.com/css-tutorial/css-pseudo-elements.php)
+
+The CSS pseudo-elements is a ways to style elements of the document that weren't explicitly defined by a position in the document tree.
+
+The CSS pseudo-elements allow you to style the elements or parts of the elements without adding any IDs or classes to them.
+
+It will be really helpful in the situations when you just want to style the first letter of a paragraph to create the drop cap effect or you want to insert some content before or after an element, etc. only through the style sheet.
+
+CSS3 introduced a new double-colon (::) syntax for pseudo-elements to distinguish between them and pseudo-classes. The new syntax of the pseudo-element can be given with:
+
+```
+selector:pseudo-class { property: value; }
+```
+
+The ::first-letter pseudo-element is used to add a special style to the first letter of the first line of a text.
+
+The ::before and ::after pseudo-elements can be used to insert generated content either before or after an element's content. The content CSS property is used in conjunction with these pseudo-elements, to insert the generated content.
+
+```css
+
+a:link {
+    color: blue;
+}
+a:visited {
+    text-decoration: none;
+}
+
+```
 
 pseudoclasees
-
 
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
