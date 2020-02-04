@@ -12,6 +12,12 @@ when two rules apply that have equal **SPECIFICITY** the one that comes **last i
 
 Every selector has its place in the specificity hierarchy. 
 
+[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
+
+[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
+
+[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
+
 There are four categories which define the specificity level of a selector:
 
 Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
@@ -22,15 +28,17 @@ Classes, attributes and pseudo-classes - This category includes .classes, [attri
 
 Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
 
+To calculate the specificity of a style, we’ll start at 0 for each rank. We can then increment the rank based on the selectors used to target the element. Here’s how our starting point looks:
+
+![](https://i.imgur.com/oT2feb1.png) 
+
+LINK: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
+
 **INHERITANCE** also needs to be understood in this context — some CSS property values set on parent elements are inherited by their child elements, and some aren't.
 
 For example, if you set a color and font-family on an element, every element inside it will also be styled with that color and font, unless you've applied different color and font values directly to them.
 
-[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
 
-[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
-
-[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 
 
