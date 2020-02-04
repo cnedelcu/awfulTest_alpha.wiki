@@ -362,7 +362,7 @@ new CSS:
 ***
 
 
-### Box Model
+### [Box Model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
 
 ![](https://www.tutorialrepublic.com/lib/images/css-box-model.jpg)
 
@@ -415,7 +415,7 @@ pseudo elements
 
 pseudoclasees
 
-[box model](https://www.tutorialrepublic.com/css-tutorial/css-box-model.php)
+
 
 [](https://www.tutorialrepublic.com/css-tutorial/css-margin.php)
 
