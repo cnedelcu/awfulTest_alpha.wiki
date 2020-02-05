@@ -112,8 +112,24 @@ shorthand
 ```
 
 ```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+}
 
+.container > div {
+  flex: 1;
+  
+  /*flex-grow, flex-shrink, flex-basis */
+}
+
+
+.container > .search {
+  flex: 2;
+}
 ```
+![](blob:https://imgur.com/324fb0b4-c62a-4c16-8bfa-e9b6a213fb91)
+
 
 What is flexbox
 
