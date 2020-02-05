@@ -1,3 +1,30 @@
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="basic.css">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <nav class="container">
+            <div>Home</div>
+            <div>Search</div>
+            <div>Logout</div>
+        </nav>
+    </body>
+</html>
+```
+index.css
+```css
+.container {
+  border: 5px solid #ffcc5c;
+}
+```
+
+basic.css
+``css
+
+```
+
 What is flexbox
 
 https://www.w3schools.com/css/css3_flexbox.asp
