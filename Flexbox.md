@@ -202,6 +202,18 @@ flex property
 ```
 ![](https://i.imgur.com/7WI7vlM.png)
 
+
+
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+![](https://i.imgur.com/q5QeiMG.png)
+
 What is flexbox
 
 https://www.w3schools.com/css/css3_flexbox.asp
