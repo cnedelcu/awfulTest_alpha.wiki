@@ -240,6 +240,7 @@ flex property
 ```
 
 ![](https://i.imgur.com/MWVxy8Z.png)
+wrap
 
 ```css
 .container {
@@ -256,9 +257,29 @@ flex property
 
 ![](https://i.imgur.com/aNN88np.png)
 
+```
 
 
-What is flexbox
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+}
+
+.home {
+  flex: 1 1 0; /*shorthand*/
+
+  /*
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  */
+}
+
+.logout {
+  flex: 1;
+}
+```
 
 https://www.w3schools.com/css/css3_flexbox.asp
 
