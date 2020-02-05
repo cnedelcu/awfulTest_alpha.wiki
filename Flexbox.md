@@ -257,9 +257,6 @@ wrap
 
 ![](https://i.imgur.com/aNN88np.png)
 
-```
-
-
 ```css
 .container {
   border: 5px solid #ffcc5c;
