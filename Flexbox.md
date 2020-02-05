@@ -155,6 +155,25 @@ flex property
   align-items: center;
 }
 ```
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  height: 100%;
+  align-items: stretch; /*default */
+}
+```
+
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+```
+
+![](https://i.imgur.com/WSgopEz.png)
 
 What is flexbox
 
