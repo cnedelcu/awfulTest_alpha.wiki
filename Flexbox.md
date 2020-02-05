@@ -281,6 +281,8 @@ wrap
 }
 ```
 
+![](https://i.imgur.com/zfbYZgw.png)
+
 https://www.w3schools.com/css/css3_flexbox.asp
 
 https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox
