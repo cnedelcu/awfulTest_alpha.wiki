@@ -254,6 +254,8 @@ flex property
 }
 ```
 
+![](https://i.imgur.com/aNN88np.png)
+
 
 
 What is flexbox
