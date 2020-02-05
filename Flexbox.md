@@ -80,6 +80,8 @@ justify-content: flex-start;
   display: flex;
   justify-content: space-around;
 }
+/* flex-start flex-end center space-around
+space-between space-evenly */
 ```
 
 ![](https://i.imgur.com/kcRIRFi.png)
