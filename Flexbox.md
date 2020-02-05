@@ -45,10 +45,12 @@ html, body {
 .container > div:nth-child(3) {
   background-color: #88d8b0;
 }
+```
+
 
 ![](https://i.imgur.com/aYig3gr.png)
 
-```
+
 
 What is flexbox
 
