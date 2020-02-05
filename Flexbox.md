@@ -110,7 +110,24 @@ shorthand
   /*flex-grow, flex-shrink, flex-basis */
 }
 ```
+flex property
 
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="basic.css">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="home">Home</div>
+            <div class="search">Search</div>
+            <div class="logout">Logout</div>
+            <div>Profile</div>
+        </div>
+    </body>
+</html>
+```
 ```css
 .container {
   border: 5px solid #ffcc5c;
