@@ -291,9 +291,27 @@ wrap
 ```
 ![](https://i.imgur.com/Tyl78VV.png)
 
+
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+}
+
+.item1 {
+  order: 1;
+}
+
+.item2 {
+  order: 0;
+}
+
+.item3 {
+  order: -1;
+}
+```
+![](https://i.imgur.com/WoCPfo7.png)
 ***
-
-
 https://www.w3schools.com/css/css3_flexbox.asp
 
 https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox
