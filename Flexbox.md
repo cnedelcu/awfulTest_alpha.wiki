@@ -50,7 +50,17 @@ html, body {
 
 ![](https://i.imgur.com/aYig3gr.png)
 
+css:
 
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  flex-direction: row; <1-- DEFAULT-->
+}
+```
+
+![](https://i.imgur.com/gdIhpvj.png)
 
 What is flexbox
 
