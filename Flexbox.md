@@ -46,6 +46,8 @@ html, body {
   background-color: #88d8b0;
 }
 
+![](https://i.imgur.com/aYig3gr.png)
+
 ```
 
 What is flexbox
