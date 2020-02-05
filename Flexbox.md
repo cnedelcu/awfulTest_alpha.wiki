@@ -57,7 +57,7 @@ css:
   border: 5px solid #ffcc5c;
   display: flex;
   flex-direction: row; <1-- DEFAULT-->
-  justify-content: flex-start; <1-- DEFAULT-->
+  justify-content: flex-start; /* DEFAULT */
 }
 ```
 
@@ -97,7 +97,23 @@ space-between space-evenly */
 
 ![](https://i.imgur.com/mt6HXqU.png)
 
+shorthand
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+}
 
+.container > div {
+  flex: 1;  /* responsive*/
+  
+  /*flex-grow, flex-shrink, flex-basis */
+}
+```
+
+```css
+
+```
 
 What is flexbox
 
