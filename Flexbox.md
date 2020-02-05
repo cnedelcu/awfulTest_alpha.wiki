@@ -128,7 +128,7 @@ shorthand
   flex: 2;
 }
 ```
-![](blob:https://imgur.com/324fb0b4-c62a-4c16-8bfa-e9b6a213fb91)
+![](https://i.imgur.com/KgZl9VB.png)
 
 
 What is flexbox
