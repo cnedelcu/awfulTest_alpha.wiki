@@ -62,6 +62,16 @@ css:
 
 ![](https://i.imgur.com/gdIhpvj.png)
 
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  flex-direction: column;
+}
+```
+![](https://i.imgur.com/aYig3gr.png)
+
+
 What is flexbox
 
 https://www.w3schools.com/css/css3_flexbox.asp
