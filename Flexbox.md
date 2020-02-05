@@ -277,10 +277,21 @@ wrap
   flex: 1;
 }
 ```
-
-
-
 ![](https://i.imgur.com/zfbYZgw.png)
+
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+}
+
+.item2 {
+  order: 1;
+}
+```
+
+***
+
 
 https://www.w3schools.com/css/css3_flexbox.asp
 
