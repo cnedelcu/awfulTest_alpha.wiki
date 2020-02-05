@@ -21,7 +21,7 @@ index.css
 ```
 
 basic.css
-``css
+```css
 
 ```
 
