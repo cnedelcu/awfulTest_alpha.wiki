@@ -57,6 +57,7 @@ css:
   border: 5px solid #ffcc5c;
   display: flex;
   flex-direction: row; <1-- DEFAULT-->
+  justify-content: flex-start; <1-- DEFAULT-->
 }
 ```
 
@@ -67,9 +68,12 @@ css:
   border: 5px solid #ffcc5c;
   display: flex;
   flex-direction: column;
+justify-content: flex-start;
 }
 ```
 ![](https://i.imgur.com/aYig3gr.png)
+
+
 
 
 What is flexbox
