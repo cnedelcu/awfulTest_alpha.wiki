@@ -184,7 +184,7 @@ flex property
 
 ```
 
-```
+```css
 .container {
   border: 5px solid #ffcc5c;
   display: flex;
@@ -214,6 +214,19 @@ flex property
 ```
 
 ![](https://i.imgur.com/q5QeiMG.png)
+
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  align-items: flex-end;
+}
+```
+![](https://i.imgur.com/qiOkFUM.png)
+
 
 What is flexbox
 
