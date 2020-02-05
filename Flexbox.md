@@ -184,6 +184,24 @@ flex property
 
 ```
 
+```
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+
+.logout {
+  align-self: flex-start;
+}
+
+.home {
+  align-self: flex-end;
+}
+```
+![](https://i.imgur.com/7WI7vlM.png)
+
 What is flexbox
 
 https://www.w3schools.com/css/css3_flexbox.asp
