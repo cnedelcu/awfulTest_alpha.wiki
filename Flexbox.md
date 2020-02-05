@@ -74,7 +74,15 @@ justify-content: flex-start;
 ![](https://i.imgur.com/aYig3gr.png)
 
 
+```css
+.container {
+  border: 5px solid #ffcc5c;
+  display: flex;
+  justify-content: space-around;
+}
+```
 
+![](https://i.imgur.com/kcRIRFi.png)
 
 What is flexbox
 
