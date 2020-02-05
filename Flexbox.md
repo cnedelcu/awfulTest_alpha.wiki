@@ -186,6 +186,12 @@ flex property
 }
 ```
 
+![](https://i.imgur.com/NWMhVFo.png)
+
+```css
+
+```
+
 What is flexbox
 
 https://www.w3schools.com/css/css3_flexbox.asp
