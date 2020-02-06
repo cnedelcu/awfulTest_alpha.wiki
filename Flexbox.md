@@ -10,7 +10,19 @@
 
 [cheatsheet](https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/)
 
+[simple cheatsheet](http://flexbox.malven.co/)
+
+[yoksel cheatsheet](https://yoksel.github.io/flex-cheatsheet/)
+
 [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+[A friendly tutorial for modern CSS layouts](https://internetingishard.com/html-and-css/flexbox/)
+
+[explained tutorialspoin](https://www.tutorialspoint.com/flexbox)
+
+[explained mdn](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
+
+[The Complete CSS Flex Box Tutoria](https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc)
 
 
 ***
@@ -391,17 +403,11 @@ navbar and breakpoints
 
 ![](https://i.imgur.com/J8JrSNY.png)
 ***
-https://www.w3schools.com/css/css3_flexbox.asp
 
-https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox
 
-https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
-https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc
 
-https://internetingishard.com/html-and-css/flexbox/
 
-https://www.tutorialspoint.com/flexbox/index.htm
 
 
 
