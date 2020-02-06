@@ -395,13 +395,10 @@ https://internetingishard.com/html-and-css/flexbox/
 
 https://www.tutorialspoint.com/flexbox/index.htm
 
-https://flexbox.io/
 
 https://yoksel.github.io/flex-cheatsheet/
 
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-
-https://yoksel.github.io/flex-cheatsheet/
 
 http://flexbox.malven.co/
 
