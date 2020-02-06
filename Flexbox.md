@@ -200,6 +200,7 @@ flex property
   align-self: flex-end;
 }
 ```
+
 ![](https://i.imgur.com/7WI7vlM.png)
 
 
@@ -211,6 +212,7 @@ flex property
   justify-content: flex-end;
   height: 100%;
 }
+
 ```
 
 ![](https://i.imgur.com/q5QeiMG.png)
