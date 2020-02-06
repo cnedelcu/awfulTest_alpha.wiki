@@ -4,6 +4,8 @@ Source:
 
 [scrimba](https://scrimba.com/g/gflexbox)
 
+[video](https://www.youtube.com/watch?v=fYq5PXgSsbE)
+
 
 ***
 
@@ -408,4 +410,3 @@ https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/
 
 https://mastery.games/
 
-https://gedd.ski/post/flexbox-inspector/
