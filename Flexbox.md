@@ -1,10 +1,16 @@
-Source: 
+**Sources: **
 
-[game](https://flexboxfroggy.com/)
+[flexfroggy](https://flexboxfroggy.com/)
+
+[felxbox zombies - medium](https://medium.com/@waylonwalker/flexbox-zombies-90a004bdb078)
 
 [scrimba](https://scrimba.com/g/gflexbox)
 
-[video](https://www.youtube.com/watch?v=fYq5PXgSsbE)
+[Web Dev Simplified](https://www.youtube.com/watch?v=fYq5PXgSsbE)
+
+[cheatsheet](https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/)
+
+[A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 
 ***
@@ -398,15 +404,10 @@ https://internetingishard.com/html-and-css/flexbox/
 https://www.tutorialspoint.com/flexbox/index.htm
 
 
-https://yoksel.github.io/flex-cheatsheet/
 
-https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
-http://flexbox.malven.co/
 
-https://www.sketchingwithcss.com/samplechapter/cheatsheet.html
 
-https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/
 
-https://mastery.games/
+
 
