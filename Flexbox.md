@@ -2,11 +2,12 @@ The Flexible Box Module, usually referred to as flexbox, was designed as a one-d
 
 #### So many good sources:
 
+[scrimba write code on the screen cast](https://scrimba.com/g/gflexbox)
+
 [flexfroggy](https://flexboxfroggy.com/)
 
 [felxbox zombies - medium](https://medium.com/@waylonwalker/flexbox-zombies-90a004bdb078)
 
-[scrimba](https://scrimba.com/g/gflexbox)
 
 [Web Dev Simplified](https://www.youtube.com/watch?v=fYq5PXgSsbE)
 
