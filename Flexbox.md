@@ -1,4 +1,6 @@
-Source: https://flexboxfroggy.com/
+Source: 
+[game](https://flexboxfroggy.com/)
+[scrimba](https://scrimba.com/g/gflexbox)
 
 
 ***
