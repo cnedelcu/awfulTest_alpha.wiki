@@ -78,7 +78,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/b7OHPnh.png)
 
-### example of html5 layout made with [css file](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
+## example of html5 layout made with [css file](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
 
 ```html
 <!DOCTYPE html>
