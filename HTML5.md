@@ -475,11 +475,11 @@ You will occasionally need to use superscript and subscript when marking up item
 
 **sources:**
 
- code onscreen while you learn from [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
+* code onscreen while you learn from [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
 
- [w3school](https://www.w3schools.com/html/)
+* [w3school](https://www.w3schools.com/html/)
 
- [mdn](https://developer.mozilla.org/en-US/docs/Learn/HTML)
+* [mdn](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 
 
 
