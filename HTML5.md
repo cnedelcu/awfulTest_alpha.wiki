@@ -151,7 +151,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
                         </div>
 ...
 ```
-### lists (and navbar with the css file)
+## lists (and navbar with the css file)
 ```css
 ...
     <body id="home" class="open-left">
@@ -183,8 +183,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/TdOG1Sr.png)
 
-### headings
-
+## headings
 ```html
 ...
                 <main>
@@ -205,8 +204,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 ![](https://i.imgur.com/vURJ4St.png)
 
 
-### HTML paragraphs and text formatting
-
+## HTML paragraphs and text formatting
 ```html
 ...                
                <main>
@@ -238,8 +236,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/jfDOnCT.png)
 
-#### code format
-
+## code format
 ```html
 ...
 <pre>
@@ -256,10 +253,10 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/Gb4uJhX.png?1)
 
-#### Superscript and subscript
+## Superscript and subscript
 You will occasionally need to use superscript and subscript when marking up items like dates, chemical formulae, and mathematical equations so they have the correct meaning. The \<sup\> and \<sub\> elements handle this job.
 
-### tables
+## tables
 ```html
 ...
                         <!-- Tables-->
@@ -290,7 +287,7 @@ You will occasionally need to use superscript and subscript when marking up item
 
 ![](https://i.imgur.com/R2ZgaZd.png)
 
-#### Spanning  Columns
+## Spanning  Columns
 ```html
 ...
 <table class="styled">
@@ -317,7 +314,7 @@ You will occasionally need to use superscript and subscript when marking up item
 ```
 ![](https://i.imgur.com/ElCStj1.png)
 
-#### rowspan
+## rowspan
 ```html
 ...
 <table class="styled">
@@ -345,7 +342,7 @@ You will occasionally need to use superscript and subscript when marking up item
 
 ![](https://i.imgur.com/o2OIvhe.png)
 
-### table elements
+## table elements
 ```html
 ...
 <table class="styled">
@@ -373,7 +370,7 @@ You will occasionally need to use superscript and subscript when marking up item
 </table>
 ...
 ```
-#### col style
+## col style
 ```html
 ...
 <table class="styled">
@@ -407,7 +404,7 @@ You will occasionally need to use superscript and subscript when marking up item
 ```
 ![](https://i.imgur.com/iCOPk9y.png)
 
-### links
+## links
 ```html
 ...
   <ul>
@@ -418,7 +415,7 @@ You will occasionally need to use superscript and subscript when marking up item
   </ul>
 ...
 ```
-#### add title to link
+## add title to link
 ```html
 
 <p>I'm creating a link to
@@ -428,7 +425,7 @@ You will occasionally need to use superscript and subscript when marking up item
 </p>
 
 ```
-#### link to an element with a specified id within the page 
+## link to an element with a specified id within the page 
 
 ```
 <a href="#1">chapter 2</a> 
@@ -438,7 +435,7 @@ You will occasionally need to use superscript and subscript when marking up item
 <a href="#1">chapter 2</a> 
 
 ```
-### forms and inputs
+## forms and inputs
 ```html
 ...
 <section>
