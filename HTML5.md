@@ -137,8 +137,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/fPUE8l5.png)
 
-### advanced video
-
+## advanced video
 ```html
 ...
                         <div class="responsive-vid">
