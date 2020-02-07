@@ -1,11 +1,7 @@
 ## What is HTML5?
-
 * HTML stands for HyperText Markup Language.
-
 * HTML is the standard markup language for Web pages.
-
 * HTML elements are the building blocks of HTML pages.
-
 * [HTML elements are represented by <> tags.](https://www.w3schools.com/html/html_elements.asp)
 
 ***
