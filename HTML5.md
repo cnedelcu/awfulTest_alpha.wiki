@@ -172,7 +172,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 ...
 ```
 ![](https://i.imgur.com/TdOG1Sr.png)
-## headings
+## Headings
 ```html
 ...
                 <main>
@@ -221,7 +221,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 ```
 ![](https://i.imgur.com/jfDOnCT.png)
 
-## code format
+## Code format
 ```html
 ...
 <pre>
@@ -294,7 +294,7 @@ You will occasionally need to use superscript and subscript when marking up item
 ...
 ```
 ![](https://i.imgur.com/ElCStj1.png)
-## rowspan
+## Rowspan
 ```html
 ...
 <table class="styled">
@@ -320,7 +320,7 @@ You will occasionally need to use superscript and subscript when marking up item
 ...
 ```
 ![](https://i.imgur.com/o2OIvhe.png)
-## table elements
+## Table elements
 ```html
 ...
 <table class="styled">
@@ -348,7 +348,7 @@ You will occasionally need to use superscript and subscript when marking up item
 </table>
 ...
 ```
-## col style
+## Col style
 ```html
 ...
 <table class="styled">
@@ -382,7 +382,7 @@ You will occasionally need to use superscript and subscript when marking up item
 ```
 ![](https://i.imgur.com/iCOPk9y.png)
 
-## links
+## Links
 ```html
 ...
   <ul>
@@ -393,7 +393,7 @@ You will occasionally need to use superscript and subscript when marking up item
   </ul>
 ...
 ```
-## add title to link
+## Add title to link
 ```html
 <p>I'm creating a link to
 <a href="https://www.mozilla.org/en-US/"
@@ -401,13 +401,13 @@ You will occasionally need to use superscript and subscript when marking up item
           mission and how to contribute">the Mozilla homepage</a>.
 </p>
 ```
-## link to an element with a specified id within the page 
+## Link to an element with a specified id within the page 
 ```
 <a href="#1">chapter 2</a> 
 ...
 <a href="#1">chapter 2</a> 
 ```
-## forms and inputs
+## Forms and inputs
 ```html
 ...
 <section>
