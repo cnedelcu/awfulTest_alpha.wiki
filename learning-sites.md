@@ -1,9 +1,9 @@
-[babel](https://babeljs.io/)
+[Babel is a JavaScript compiler](https://babeljs.io/)
 
-[codepen](https://codepen.io/)
+[The best place to build, test, and discover front-end code](https://codepen.io/)
 
 
-[MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
+[freeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
 
 [codecademy](https://www.codecademy.com)
