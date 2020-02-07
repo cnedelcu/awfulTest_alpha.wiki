@@ -10,11 +10,8 @@
 * New multimedia elements: [\<audio\> and \<video\>](https://www.w3schools.com/tags/ref_av_dom.asp).
 * [New attributes of form elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) like number, date, time, calendar, and range. 
 * New graphic elements: [\<svg\>](https://www.w3schools.com/graphics/svg_intro.asp) and [\<canvas\>](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API).
-***
-
-### HTML5 default template with Hello World
+## HTML5 default template with Hello World
 ```html 
-
 <!DOCTYPE html> <!--HTML5 declaration is not an HTML tag; it is an instruction to the web browser about what version of HTML the page is written in-->
 <html>
     <head>  <!--element is a container for metadata (data about data) and is placed between the <html> tag and the <body> tag -->
