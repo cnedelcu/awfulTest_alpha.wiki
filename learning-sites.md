@@ -8,7 +8,7 @@
 
 * [Codepen the best place to build, test, and discover front-end code](https://codepen.io/)
 
-* [freeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
+* [FreeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
 * [Codecademy - Join the Millions Learning to Code with Codecademy](https://www.codecademy.com)
 
