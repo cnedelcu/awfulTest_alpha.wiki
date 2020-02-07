@@ -29,12 +29,9 @@
     </body>
 </html> 
 ```
-
 ## HTML 5 Elements
 more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.asp)
-
 ```html
-
 <!DOCTYPE html>
 <html>
     <head>
@@ -75,11 +72,8 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
     </body>
 </html>
 ```
-
 ![](https://i.imgur.com/b7OHPnh.png)
-
 ## Example of html5 layout made with [css file](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
-
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -114,9 +108,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
     </body>
 </html>
 ```
-
 ![](https://i.imgur.com/6xwQ8VW.png)
-
 ## Embeded video
 ```html
 ...
@@ -134,7 +126,6 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
                 </main>
 ...
 ```
-
 ![](https://i.imgur.com/fPUE8l5.png)
 
 ## Advanced video
@@ -180,9 +171,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
             </header>
 ...
 ```
-
 ![](https://i.imgur.com/TdOG1Sr.png)
-
 ## headings
 ```html
 ...
@@ -200,10 +189,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
                 </main>
 ...
 ```
-
 ![](https://i.imgur.com/vURJ4St.png)
-
-
 ## HTML paragraphs and text formatting
 ```html
 ...                
@@ -233,7 +219,6 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
                 </main>
 ...
 ```
-
 ![](https://i.imgur.com/jfDOnCT.png)
 
 ## code format
@@ -250,12 +235,9 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
  </pre>
 ...
 ```
-
 ![](https://i.imgur.com/Gb4uJhX.png?1)
-
 ## Superscript and subscript
 You will occasionally need to use superscript and subscript when marking up items like dates, chemical formulae, and mathematical equations so they have the correct meaning. The \<sup\> and \<sub\> elements handle this job.
-
 ## tables
 ```html
 ...
@@ -284,7 +266,6 @@ You will occasionally need to use superscript and subscript when marking up item
                         </table>
 ...
 ```
-
 ![](https://i.imgur.com/R2ZgaZd.png)
 
 ## Spanning  Columns
@@ -313,7 +294,6 @@ You will occasionally need to use superscript and subscript when marking up item
 ...
 ```
 ![](https://i.imgur.com/ElCStj1.png)
-
 ## rowspan
 ```html
 ...
@@ -339,9 +319,7 @@ You will occasionally need to use superscript and subscript when marking up item
 </table>
 ...
 ```
-
 ![](https://i.imgur.com/o2OIvhe.png)
-
 ## table elements
 ```html
 ...
@@ -417,23 +395,17 @@ You will occasionally need to use superscript and subscript when marking up item
 ```
 ## add title to link
 ```html
-
 <p>I'm creating a link to
 <a href="https://www.mozilla.org/en-US/"
    title="The best place to find more information about Mozilla's
           mission and how to contribute">the Mozilla homepage</a>.
 </p>
-
 ```
 ## link to an element with a specified id within the page 
-
 ```
 <a href="#1">chapter 2</a> 
-
 ...
-
 <a href="#1">chapter 2</a> 
-
 ```
 ## forms and inputs
 ```html
