@@ -3,8 +3,6 @@
 * HTML is the standard markup language for Web pages.
 * HTML elements are the building blocks of HTML pages.
 * [HTML elements are represented by <> tags.](https://www.w3schools.com/html/html_elements.asp)
-
-***
 ## Some new HTML5 elements are: 
 * [New semantic elements](https://www.w3schools.com/html/html5_new_elements.asp) like \<header\>, \<footer\>, \<article\>, and \<section\>.
 * New multimedia elements: [\<audio\> and \<video\>](https://www.w3schools.com/tags/ref_av_dom.asp).
