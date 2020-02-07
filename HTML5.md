@@ -30,7 +30,7 @@
 </html> 
 ```
 
-### HTML 5 Elements
+## HTML 5 Elements
 more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_elements.asp)
 
 ```html
