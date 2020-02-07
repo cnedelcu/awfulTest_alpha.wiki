@@ -78,7 +78,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/b7OHPnh.png)
 
-## example of html5 layout made with [css file](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
+## Example of html5 layout made with [css file](https://github.com/cnedelcu/testing1234/blob/master/indexcss.md)
 
 ```html
 <!DOCTYPE html>
@@ -117,7 +117,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/6xwQ8VW.png)
 
-## embeded video
+## Embeded video
 ```html
 ...
                 <main>
@@ -137,7 +137,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/fPUE8l5.png)
 
-## advanced video
+## Advanced video
 ```html
 ...
                         <div class="responsive-vid">
@@ -151,7 +151,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
                         </div>
 ...
 ```
-## lists (and navbar with the css file)
+## Lists (and navbar with the css file)
 ```css
 ...
     <body id="home" class="open-left">
