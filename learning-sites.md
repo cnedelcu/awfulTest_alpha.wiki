@@ -1,12 +1,12 @@
-* [Collaborate with over 40 million developers across 195 countries to create the future, together.](https://github.com/)
+* [Github - Collaborate with over 40 million developers across 195 countries to create the future, together.](https://github.com/)
 
 * [Udemy - an online learning and teaching marketplace with over 100000 courses and 24 million students](https://www.udemy.com/)
 
-* [Scrimba: Learn to Code with Interactive Tutorials](https://scrimba.com/)
+* [Scrimba - Learn to Code with Interactive Tutorials](https://scrimba.com/)
 
-* [Babel is a JavaScript compiler](https://babeljs.io/)
+* [Babel - a JavaScript compiler](https://babeljs.io/)
 
-* [The best place to build, test, and discover front-end code](https://codepen.io/)
+* [Codepen the best place to build, test, and discover front-end code](https://codepen.io/)
 
 * [freeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
