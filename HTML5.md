@@ -117,8 +117,7 @@ more about HTML 5 elements [here](https://www.w3schools.com/html/html5_new_eleme
 
 ![](https://i.imgur.com/6xwQ8VW.png)
 
-### embeded video
-
+## embeded video
 ```html
 ...
                 <main>
