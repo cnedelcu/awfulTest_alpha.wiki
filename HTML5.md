@@ -19,14 +19,6 @@ New graphic elements: [\<svg\>](https://www.w3schools.com/graphics/svg_intro.asp
 
 
 ***
-sources:
-
- code onscreen while you learn from [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
-
- [w3school](https://www.w3schools.com/html/)
-
- [mdn](https://developer.mozilla.org/en-US/docs/Learn/HTML)
-
 
 ### HTML5 default template with Hello World
 ```html 
@@ -481,6 +473,13 @@ You will occasionally need to use superscript and subscript when marking up item
 
 [color codes](https://htmlcolorcodes.com/)
 
+**sources:**
+
+ code onscreen while you learn from [Scrimba HTML 5 tutorial](https://scrimba.com/p/pZaVfV/cQr3mfM)
+
+ [w3school](https://www.w3schools.com/html/)
+
+ [mdn](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 
 
 
