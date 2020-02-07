@@ -6,15 +6,10 @@
 
 ***
 ## Some new HTML5 elements are: 
-
 * [New semantic elements](https://www.w3schools.com/html/html5_new_elements.asp) like \<header\>, \<footer\>, \<article\>, and \<section\>.
-
 * New multimedia elements: [\<audio\> and \<video\>](https://www.w3schools.com/tags/ref_av_dom.asp).
-
 * [New attributes of form elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) like number, date, time, calendar, and range. 
-
 * New graphic elements: [\<svg\>](https://www.w3schools.com/graphics/svg_intro.asp) and [\<canvas\>](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API).
-
 ***
 
 ### HTML5 default template with Hello World
