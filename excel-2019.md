@@ -2,6 +2,8 @@
 
 * Decimal separator changes acording to the system language you use.
 
+* Move a Spreadheet
+
 * formula = 
 
 
