@@ -4,6 +4,6 @@
 
 * Move a Spreadheet
 
-* formula = 
+* Formula = 
 
 
