@@ -17,3 +17,5 @@
 * [Egghead - Video tutorials for badass web developers](https://egghead.io/)
 
 * [Digitaldefynd - We’ve helped 725,000 + Learners choose from 65,000 + Courses](https://digitaldefynd.com/)
+
+* [skillshare](https://www.skillshare.com/) 
