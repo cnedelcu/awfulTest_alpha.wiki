@@ -21,3 +21,5 @@
 * [skillshare - Skillshare is a learning platform with online classes taught by the world's best practitioners.](https://www.skillshare.com/) 
 
 * [eduonix](https://www.eduonix.com/)
+
+* [htmldog](https://htmldog.com/)
