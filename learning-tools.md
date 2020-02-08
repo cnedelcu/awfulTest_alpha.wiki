@@ -19,3 +19,5 @@
 * [Digitaldefynd - We’ve helped 725,000 + Learners choose from 65,000 + Courses](https://digitaldefynd.com/)
 
 * [skillshare - Skillshare is a learning platform with online classes taught by the world's best practitioners.](https://www.skillshare.com/) 
+
+* [eduonix](https://www.eduonix.com/)
