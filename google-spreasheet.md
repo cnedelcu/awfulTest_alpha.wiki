@@ -1,0 +1,1 @@
+https://jakemiller.net/wp-content/uploads/2018/04/Translate-in-Google-Sheets.gif?fbclid=IwAR3_KKi5e44pIAUte1XJH6xWwjiQANe_uEtDAw5qF5Gt1dkoTvMYuHzIuN0
