@@ -17,6 +17,10 @@
   * the status bar shows by default  Average - Count - Sum.
 
   * functions
+  
+  * green little triangle tag alert - ignore or disable error background checking 
+
+  * calculation options - manual or atumatic update for formulas
 
  
 
