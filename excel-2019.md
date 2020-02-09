@@ -6,4 +6,6 @@
 
 * Formula = 
 
+copy paste a formula
+
 
