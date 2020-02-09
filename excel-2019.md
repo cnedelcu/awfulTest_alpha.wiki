@@ -6,6 +6,6 @@
 
 * Formula = 
 
-copy paste a formula
+copy paste a formula or use black autofill cross
 
 
