@@ -1,12 +1,12 @@
-https://hackernoon.com/
+## code news
 
+* [hackernoon](https://hackernoon.com/)
 
-https://dev.to/
+* [dev.to](https://dev.to/)
 
+* [thenextweb](https://thenextweb.com/)
 
-https://thenextweb.com/
+* [designmodo](https://.com/)
 
+* [tinkernut](https://www.tinkernut.com/)
 
-https://www.tinkernut.com/
-
-https://designmodo.com/
