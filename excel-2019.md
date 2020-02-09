@@ -20,7 +20,7 @@
   
   * green little triangle tag alert - ignore or disable error background checking 
 
-  * calculation options - manual or atumatic update for formulas
+  * calculation options - manual or automatic update for formulas
 
  
 
