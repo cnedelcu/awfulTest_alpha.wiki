@@ -1,13 +1,17 @@
+##source:
 [easy excel tutorial](https://www.excel-easy.com/)
-
 [Microsoft Excel 2019 Tutorial for Beginners](https://www.youtube.com/watch?v=gXBVdFKsiZ4)
 
-* Decimal separator changes acording to the system language you use.
 
-* Move a Spreadheet
+***
+* Decimal separator changes according to the system language you use. (. or ,)
 
-* Formula 
+* Move a Spreadsheet:
 
-copy paste a formula or use black autofill cross
+* Formula bar: 
+
+use the Copy/Paste tool to copy a formula or use the black autofill cross.
+
+the status bar shows Average - Count - Sum.
 
 
