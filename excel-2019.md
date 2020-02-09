@@ -4,7 +4,7 @@
 
 * Move a Spreadheet
 
-* Formula = 
+* Formula 
 
 copy paste a formula or use black autofill cross
 
