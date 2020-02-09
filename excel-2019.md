@@ -12,6 +12,6 @@
 
   * use the Copy/Paste tool to copy a formula or use the black autofill cross.
 
-  * the status bar showsby default  Average - Count - Sum.
+  * the status bar shows by default  Average - Count - Sum.
 
 
