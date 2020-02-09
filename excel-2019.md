@@ -4,7 +4,7 @@
 
 
 ***
-* Decimal separator changes according to the system language you use. (. or ,)
+* Decimal separator (. or ,) changes according to the system language you use. 
 
 * Move a Spreadsheet:
 
