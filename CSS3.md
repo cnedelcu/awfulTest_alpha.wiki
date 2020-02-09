@@ -547,6 +547,8 @@ https://www.w3schools.com/howto/howto_css_animate_buttons.asp
 
 https://www.w3schools.com/howto/howto_css_parallax.asp
 
+https://dev.to/alvaromontoro/drawing-homer-simpson-using-circles-in-css-4gc1
+
 
 
 
