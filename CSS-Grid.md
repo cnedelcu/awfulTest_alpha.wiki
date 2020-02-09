@@ -697,7 +697,10 @@ auto-fit vs auto- fill
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns
 
+https://css-tricks.com/almanac/properties/g/grid-rows-columns/
+
 https://css-tricks.com/snippets/css/complete-guide-grid/
+
 
 
 made with :heart:
