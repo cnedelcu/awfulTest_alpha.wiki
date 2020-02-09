@@ -10,7 +10,7 @@
 
 * Formula bar: 
 
- * use order of operations
+  * use order of operations
 
   * use the Copy/Paste tool to copy a formula or use the black autofill cross.
 
