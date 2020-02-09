@@ -16,6 +16,8 @@
 
   * the status bar shows by default  Average - Count - Sum.
 
+  * functions
+
  
 
 
