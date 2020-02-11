@@ -632,10 +632,8 @@ named lines
 ```
 
 ![](https://i.imgur.com/epiOUBi.png)
-<h3 id="14">
-633	
-justify-content and align-content
-634	
+<h3 id="14">	
+justify-content and align-content	
 </h3>
 
 
