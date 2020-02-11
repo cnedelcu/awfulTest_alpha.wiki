@@ -686,11 +686,11 @@ auto-fit vs auto- fill
 ![](https://i.imgur.com/SSP4nOZ.png)
 
 
-[grid template columns - MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns)
+[Grid template columns - MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns)
 
-[grid-rows-columns](https://css-tricks.com/almanac/properties/g/grid-rows-columns/)
+[Grid-Rows-Columns](https://css-tricks.com/almanac/properties/g/grid-rows-columns/)
 
-[complete guide-grid from css-tricks](https://css-tricks.com/snippets/css/complete-guide-grid)
+[A Complete Guide to Grid from css-tricks](https://css-tricks.com/snippets/css/complete-guide-grid)
 
 
 
