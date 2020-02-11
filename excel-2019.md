@@ -18,7 +18,7 @@
 
   * the status bar shows by default  Average - Count - Sum and can be edited.
 
-  * [functions](https://interestingengineering.com/top-10-most-useful-excel-formulas), more advanced [functions](https://www.automateexcel.com/formulas-functions/)
+  * [functions](https://interestingengineering.com/top-10-most-useful-excel-formulas), [advanced functions](https://www.automateexcel.com/formulas-functions/)
   
   * little triangle tag alert -  indicate possible errors in a cell's contents  - you can ignore or disable [Error Checking](https://www.lifewire.com/excels-red-and-green-triangle-indicators-3124031)
 
