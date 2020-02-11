@@ -38,7 +38,7 @@ To calculate the specificity of a style, we’ll start at 0 for each rank. We ca
 
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
-##  style sheets 
+##  Style sheets 
 CSS can either be attached as a separate document or embedded in the HTML document itself. There are three methods of including CSS in an HTML document:
 
 **Inline styles** (not recommended) — Using the style attribute in the HTML start tag.
