@@ -1,1 +1,1 @@
-https://techcrunch.com/2019/10/20/facebook-isnt-free-speech-its-algorithmic-amplification-optimized-for-outrage/
+* [Facebook isn't free-speech its algorithmic amplification optimized for outrage](https://techcrunch.com/2019/10/20/facebook-isnt-free-speech-its-algorithmic-amplification-optimized-for-outrage)
