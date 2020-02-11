@@ -3,3 +3,5 @@
 https://rogerdudler.github.io/git-guide/
 
 https://guides.github.com/activities/hello-world/
+
+https://dev.to/duomly/git-cheatsheet-for-beginners-5apl
