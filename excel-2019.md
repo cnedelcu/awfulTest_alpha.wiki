@@ -16,7 +16,7 @@
 
   * the status bar shows by default  Average - Count - Sum and can be edited.
 
-  * [functions](https://www.pcworld.com/article/3302360/excels-top-12-most-popular-formulas-with-examples.html)
+  * [functions](https://interestingengineering.com/top-10-most-useful-excel-formulas)
   
   * green little triangle tag alert - triggers in case you missed a cell - you can ignore or disable error background checking 
 
