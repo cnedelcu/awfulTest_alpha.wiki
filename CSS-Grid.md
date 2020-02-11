@@ -1,13 +1,7 @@
 _CSS Grid Layout is the most powerful layout system available in CSS. It is a 2-dimensional system, meaning it can handle both columns and rows, unlike flexbox which is largely a 1-dimensional system._
 
 
-<a href="#1">HTML code without CSS Grid</a> 
-
- <a href="#3">with CSS Grid for 3 columns and 2 rows</a> | <a href="#4">with CSS Grid for 2 columns and 3 rows</a>  
-
-<a href="#5">CSS Grid with auto responsive</a> | <a href="#6">CSS grid with fractions</a> | <a href="#7">using repeat</a>| <a href="#8">positioning</a>
-
-<a href="#9">responsive height</a> | <a href="#10">template area</a> | <a href="#11">implicit rows</a> | <a href="#12">photo gallery</a> | <a href="#13">named lines</a> | <a href="#14">justify-content and align-content</a>
+<a href="#1">HTML code without CSS Grid</a> | <a href="#3">with CSS Grid for 3 columns and 2 rows</a> | <a href="#4">with CSS Grid for 2 columns and 3 rows</a> | <a href="#5">CSS Grid with auto responsive</a> | <a href="#6">CSS grid with fractions</a> | <a href="#7">using repeat</a> | <a href="#8">positioning</a> | <a href="#9">responsive height</a> | <a href="#10">template area</a> | <a href="#11">implicit rows</a> | <a href="#12">photo gallery</a> | <a href="#13">named lines</a> | <a href="#14">justify-content and align-content</a>
 ***
 
 **Sources:**
