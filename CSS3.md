@@ -159,7 +159,7 @@ Grouping Selectors
 Often several selectors in a style sheet share the same style rules declarations. You can group them into a comma-separated list to minimize the code in your style sheet. It also prevents you from repeating the same style rules over and over again. 
 ***
 
-[CSS color](https://www.tutorialrepublic.com/css-tutorial/css-color.php)
+#### [CSS color](https://www.tutorialrepublic.com/css-tutorial/css-color.php)
 
 Colors in CSS most often specified in the following formats:
 
