@@ -18,7 +18,7 @@
 
   * [functions](https://www.pcworld.com/article/3302360/excels-top-12-most-popular-formulas-with-examples.html)
   
-  * green little triangle tag alert triggers in case you missed a cell - ignore or disable error background checking 
+  * green little triangle tag alert - triggers in case you missed a cell - you can ignore or disable error background checking 
 
   * calculation options - manual or automatic update for formulas
 
