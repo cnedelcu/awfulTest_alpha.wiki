@@ -4,7 +4,7 @@
 
 
 ***
-* Move a Spreadsheet
+* [Simple copy/Move a Spreadsheet](https://www.techrepublic.com/blog/microsoft-office/copy-an-excel-sheet-from-one-workbook-to-another/)
 
 * Decimal separator (. or ,) changes according to the system language you use. 
 
