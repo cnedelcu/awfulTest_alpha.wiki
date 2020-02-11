@@ -2,9 +2,9 @@
 
 CSS describes how HTML elements are to be displayed.
 
-
 ***
 
+## Important concepts: Inheritance, the Cascade, and Specificity
 
 Stylesheets **CASCADE** — at a very simple level this means that the order of CSS rules matter; 
 
