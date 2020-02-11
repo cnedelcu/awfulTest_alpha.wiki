@@ -2,7 +2,6 @@
 
 CSS describes how HTML elements are to be displayed.
 
-***
 
 ## Important concepts: Inheritance, the Cascade, and Specificity
 
