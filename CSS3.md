@@ -38,28 +38,6 @@ To calculate the specificity of a style, we’ll start at 0 for each rank. We ca
 
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
-
-
-
-***
-**sources:**
-
-[the CSS roadmap](https://medium.com/free-code-camp/follow-these-steps-to-become-a-css-superstar-837cd6cb9b1a)
-
-the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
-
-Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simplified
-
-[MDN CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
-
-[w3schools CSS](https://www.w3schools.com/css/css_intro.asp)
-
-code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
-
-[good examples](http://learnlayout.com/), a little outdated
-
-more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
-
 ***
 CSS can either be attached as a separate document or embedded in the HTML document itself. There are three methods of including CSS in an HTML document:
 
@@ -550,6 +528,23 @@ https://www.w3schools.com/howto/howto_css_parallax.asp
 
 https://dev.to/alvaromontoro/drawing-homer-simpson-using-circles-in-css-4gc1
 
+**sources:**
+
+[the CSS roadmap](https://medium.com/free-code-camp/follow-these-steps-to-become-a-css-superstar-837cd6cb9b1a)
+
+the BEST tutorial [republic css/css3](https://www.tutorialrepublic.com/css-tutorial/css-get-started.php)
+
+Best [video tutorial](https://www.youtube.com/watch?v=1PnVor36_40) Web Dev Simplified
+
+[MDN CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks)
+
+[w3schools CSS](https://www.w3schools.com/css/css_intro.asp)
+
+code while learning on [scrimba](https://scrimba.com/g/gintrotocss)
+
+[good examples](http://learnlayout.com/), a little outdated
+
+more advanced [css-tricks almanac](https://css-tricks.com/almanac/)
 
 
 
