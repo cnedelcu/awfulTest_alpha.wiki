@@ -18,7 +18,7 @@
 
   * [functions](https://interestingengineering.com/top-10-most-useful-excel-formulas)
   
-  * green little triangle tag alert - triggers in case you missed a cell - you can ignore or disable error background checking 
+  * little triangle tag alert -  indicate possible errors in a cell's contents  - you can ignore or disable [Error Checking](https://www.lifewire.com/excels-red-and-green-triangle-indicators-3124031)
 
   * calculation options - manual or automatic update for formulas
 
