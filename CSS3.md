@@ -12,7 +12,7 @@ When two rules apply that have equal **SPECIFICITY** the one that comes **last i
 Every selector has its place in the specificity hierarchy. 
 
 
-There are four categories which define the specificity level of a selector:
+There are four categories which define the specificity level of a selectors:
 
 * Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
 
