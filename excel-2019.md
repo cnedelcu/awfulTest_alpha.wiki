@@ -20,7 +20,7 @@
   
   * little triangle tag alert -  indicate possible errors in a cell's contents  - you can ignore or disable [Error Checking](https://www.lifewire.com/excels-red-and-green-triangle-indicators-3124031)
 
-  * calculation options - manual or automatic update for formulas
+  * calculation options - [manual or automatic](https://www.howtoexcelatexcel.com/formulas/setting-excel-to-calculate-manually/) update for formulas
 
  
 
