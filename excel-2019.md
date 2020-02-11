@@ -4,9 +4,9 @@
 
 
 ***
-* Decimal separator (. or ,) changes according to the system language you use. 
-
 * Move a Spreadsheet:
+
+* Decimal separator (. or ,) changes according to the system language you use. 
 
 * Formula bar: 
 
