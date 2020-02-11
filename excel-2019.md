@@ -1,8 +1,9 @@
 ## source:
 
-[easy excel tutorial](https://www.excel-easy.com/)
+* [easy excel tutorial](https://www.excel-easy.com/)
 
-[Microsoft Excel 2019 Tutorial for Beginners](https://www.youtube.com/watch?v=gXBVdFKsiZ4)
+* [Microsoft Excel 2019 Tutorial for Beginners](https://www.youtube.com/watch?v=gXBVdFKsiZ4)
+
 
 
 ***
