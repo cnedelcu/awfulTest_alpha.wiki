@@ -2,30 +2,8 @@ _The Flexible Box Module, usually referred to as flexbox, was designed as a one-
 
 #### So many good sources:
 
-[scrimba write code on the screen cast](https://scrimba.com/g/gflexbox)
-
-[flexfroggy](https://flexboxfroggy.com/)
-
-[felxbox zombies - medium](https://medium.com/@waylonwalker/flexbox-zombies-90a004bdb078)
-
-
-[Web Dev Simplified](https://www.youtube.com/watch?v=fYq5PXgSsbE)
-
-[cheatsheet](https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/)
-
-[simple cheatsheet](http://flexbox.malven.co/)
-
-[yoksel cheatsheet](https://yoksel.github.io/flex-cheatsheet/)
-
-[A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-
-[A friendly tutorial for modern CSS layouts](https://internetingishard.com/html-and-css/flexbox/)
-
-[explained tutorialspoin](https://www.tutorialspoint.com/flexbox)
-
-[explained mdn](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
-
-[The Complete CSS Flex Box Tutorial](https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc)
+[scrimba write code on the screen cast](https://scrimba.com/g/gflexbox) | [flexfroggy](https://flexboxfroggy.com/)
+| [felxbox zombies - medium](https://medium.com/@waylonwalker/flexbox-zombies-90a004bdb078) | [Web Dev Simplified](https://www.youtube.com/watch?v=fYq5PXgSsbE) | [cheatsheet](https://www.freecodecamp.org/news/flexbox-the-ultimate-css-flex-cheatsheet/) | [simple cheatsheet](http://flexbox.malven.co/)|[yoksel cheatsheet](https://yoksel.github.io/flex-cheatsheet/) | [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) | [A friendly tutorial for modern CSS layouts](https://internetingishard.com/html-and-css/flexbox/) | [explained tutorialspoin](https://www.tutorialspoint.com/flexbox) | [explained mdn](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox) | [The Complete CSS Flex Box Tutorial](https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc)
 
 
 ***
