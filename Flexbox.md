@@ -25,7 +25,7 @@ _The Flexible Box Module, usually referred to as flexbox, was designed as a one-
 
 [explained mdn](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
 
-[The Complete CSS Flex Box Tutoria](https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc)
+[The Complete CSS Flex Box Tutorial](https://medium.com/@js_tut/the-complete-css-flex-box-tutorial-d17971950bdc)
 
 
 ***
