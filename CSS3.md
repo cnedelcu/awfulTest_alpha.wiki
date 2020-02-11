@@ -24,7 +24,7 @@ To calculate the specificity of a style, we’ll start at 0 for each rank. We ca
 
 ![](https://i.imgur.com/oT2feb1.png) 
 
-LINK: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
+LINKS: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
 
 [more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
 
