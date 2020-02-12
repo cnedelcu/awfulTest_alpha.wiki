@@ -1,1 +1,1 @@
-https://waitbutwhy.com/2019/09/thinking-ladder.html?utm_source=pocket&utm_medium=email&utm_campaign=pockethits
+* [thinking ladder](https://waitbutwhy.com/2019/09/thinking-ladder.html)
