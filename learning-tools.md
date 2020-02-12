@@ -23,3 +23,5 @@
 * [eduonix](https://www.eduonix.com/)
 
 * [htmldog](https://htmldog.com/)
+
+* [hackr.io](https://hackr.io/)
