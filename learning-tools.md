@@ -14,6 +14,8 @@
 
 * [MIT Computer sceince classes](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
 
+* [theodinproject](https://www.theodinproject.com/)
+
 * [Egghead - Video tutorials for badass web developers](https://egghead.io/)
 
 * [Digitaldefynd - We’ve helped 725,000 + Learners choose from 65,000 + Courses](https://digitaldefynd.com/)
