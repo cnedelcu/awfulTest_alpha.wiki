@@ -12,7 +12,7 @@
 
 * [Codecademy - Join the Millions Learning to Code with Codecademy](https://www.codecademy.com)
 
-* [MIT Computer sceince](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
+* [MIT Computer sceince classes](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
 
 * [Egghead - Video tutorials for badass web developers](https://egghead.io/)
 
