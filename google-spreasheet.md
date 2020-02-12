@@ -1,1 +1,1 @@
-https://jakemiller.net/wp-content/uploads/2018/04/Translate-in-Google-Sheets.gif
+[translation GIF](https://jakemiller.net/wp-content/uploads/2018/04/Translate-in-Google-Sheets.gif)
