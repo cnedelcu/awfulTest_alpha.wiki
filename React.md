@@ -2,7 +2,6 @@ https://egghead.io/lessons/react-redux-the-single-immutable-state-tree
 
 https://dev.to/zhiyueyi/how-to-create-a-simple-react-calendar-with-styled-component-42n6
 
-https://dev.to/zhiyueyi/how-to-create-a-simple-react-calendar-with-styled-component-42n6
 
 ### **React JS** – The Need & Key Benefits ReactJS – the JavaScript library, is an open-source framework, supported by Facebook and a huge community of developers, originally released in 2013. Majorly leveraged to build rich user interfaces of web and mobile applications, ReactJS works on the concept of MVC.
 
