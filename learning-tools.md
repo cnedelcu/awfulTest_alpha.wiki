@@ -33,3 +33,5 @@
 * udacity
 
 *pluralsight
+
+*https://www.kindsonthegenius.com/
