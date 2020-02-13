@@ -27,3 +27,7 @@
 * [htmldog - HTML Tutorials. And Stuff. Everything HTML, CSS, and JavaScript, the most common languages used in making web pages.](https://htmldog.com/)
 
 * [hackr.io - Find the Best Programming Courses & Tutorials](https://hackr.io/)
+
+* code combat
+
+* udacity
