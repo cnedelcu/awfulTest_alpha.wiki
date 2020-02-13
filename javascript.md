@@ -24,7 +24,7 @@ https://www.kindsonthegenius.com/
 </head>
 <body>
     
-    <script> </script>
+    <script>separation of concerns</script>
 </body>
 </html>
 
