@@ -31,3 +31,5 @@
 * code combat
 
 * udacity
+
+*pluralsight
