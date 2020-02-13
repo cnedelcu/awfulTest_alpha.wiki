@@ -32,6 +32,8 @@
 
 * udacity
 
-*pluralsight
+* pluralsight
 
-*https://www.kindsonthegenius.com/
+* https://www.kindsonthegenius.com/
+
+ *https://hackerearth.com/
