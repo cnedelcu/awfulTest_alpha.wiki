@@ -21,3 +21,5 @@
 </html>
 
 ```
+
+hard to understand: Curying, clousers, this keyword, eventloop.
