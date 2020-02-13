@@ -1,4 +1,12 @@
-* source: https://eloquentjavascript.net/
+* source: 
+
+https://eloquentjavascript.net/
+
+javascript.info
+
+code combat
+
+https://www.kindsonthegenius.com/
 
 * use VSC
 
