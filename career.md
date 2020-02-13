@@ -3,3 +3,5 @@
 * portfolio
 * LinkedIn
 * Github 
+* reading documentation
+* StackOverflow
