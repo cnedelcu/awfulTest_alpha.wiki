@@ -1,7 +1,7 @@
-* source: 
+## sources: 
 
 
-Programming with Mosh https://www.youtube.com/watch?v=W6NZfCO5SIk&list=WL&index=2&t=0s
+[Programming with Mosh](https://www.youtube.com/watch?v=W6NZfCO5SIk&list=WL&index=2&t=0s)
 
 
 https://eloquentjavascript.net/
@@ -14,7 +14,7 @@ https://www.kindsonthegenius.com/
 
 * use VSC
 
-* live server plugin
+   * live server plugin
 
 ```html
 
@@ -27,7 +27,7 @@ https://www.kindsonthegenius.com/
     <title>Document</title>
 </head>
 <body>
-    
+    //comment
     <script>separation of concerns</script>
 </body>
 </html>
