@@ -1,7 +1,7 @@
 ## sources: 
 
 
-[Programming with Mosh](https://www.youtube.com/watch?v=W6NZfCO5SIk&list=WL&index=2&t=0s)
+
 
 
 https://eloquentjavascript.net/
