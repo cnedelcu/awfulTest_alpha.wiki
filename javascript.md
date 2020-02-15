@@ -91,5 +91,14 @@ person['name'] ='steve';
 
 object: can contain multiple related variables 
 
+
+array
+
+let color = ['red', 'blu'];
+let color[2] = 'yellow';
+console.log(color[1]);
+
+
+
 hard to understand: Currying, closures, this keyword, event loop.
 
