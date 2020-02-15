@@ -72,4 +72,8 @@ static typing vs dynamic typing
 
 primitives: string, number, boolean, undefined, null (type of object)
 
+
+object: can contain multiple related variables 
+
 hard to understand: Currying, closures, this keyword, event loop.
+
