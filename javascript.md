@@ -98,7 +98,13 @@ let color = ['red', 'blu'];
 let color[2] = 'yellow';
 console.log(color[1]);
 
+function:
 
+function easy(name) {
+console.log('hello' + name);
+}
+
+easy();
 
 hard to understand: Currying, closures, this keyword, event loop.
 
