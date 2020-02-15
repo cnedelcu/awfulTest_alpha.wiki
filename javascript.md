@@ -84,6 +84,9 @@ person.name= 'Mark';
 
 console.log(person.name)
 
+broket notation
+
+person['name'] ='steve';
 
 
 object: can contain multiple related variables 
