@@ -70,6 +70,6 @@ primitives vs reference types
 
 static typing vs dynamic typing
 
-primitives: string, number, boolean, undefined, null
+primitives: string, number, boolean, undefined, null (type of object)
 
 hard to understand: Currying, closures, this keyword, event loop.
