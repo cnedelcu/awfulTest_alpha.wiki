@@ -69,7 +69,10 @@ can't start with a number
 can't contain space or hyphen
 camel notaton
 const if you dont need to reasign a variable
+
 primitives vs reference types
+
+static typing vs dynamic typing
 
 primitives: string, number, boolean, undefined, null
 
