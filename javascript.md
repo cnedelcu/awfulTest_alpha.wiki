@@ -73,6 +73,19 @@ static typing vs dynamic typing
 primitives: string, number, boolean, undefined, null (type of object)
 
 
+dot notation
+
+let person = {
+name='john';
+age=25;
+};
+
+person.name= 'Mark';
+
+console.log(person.name)
+
+
+
 object: can contain multiple related variables 
 
 hard to understand: Currying, closures, this keyword, event loop.
