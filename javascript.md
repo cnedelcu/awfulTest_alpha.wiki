@@ -1,9 +1,5 @@
 ## sources: 
 
-
-
-
-
 https://eloquentjavascript.net/
 
 javascript.info
@@ -62,13 +58,13 @@ console.log('hello world')
 
 * variable
 
-let best practise
+let best practice
 no reserved keywords
 meaningful words
 can't start with a number
 can't contain space or hyphen
-camel notaton
-const if you dont need to reasign a variable
+camel notation
+const if you don't need to reassign a variable
 
 primitives vs reference types
 
@@ -76,4 +72,4 @@ static typing vs dynamic typing
 
 primitives: string, number, boolean, undefined, null
 
-hard to understand: Curying, clousers, this keyword, eventloop.
+hard to understand: Currying, closures, this keyword, event loop.
