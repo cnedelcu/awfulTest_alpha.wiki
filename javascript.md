@@ -59,4 +59,18 @@ index.js
 ```js
 console.log('hello world')
 ```
+
+* variable
+
+let best practise
+no reserved keywords
+meaningful words
+can't start with a number
+can't contain space or hyphen
+camel notaton
+const if you dont need to reasign a variable
+primitives vs reference types
+
+primitives: string, number, boolean, undefined, null
+
 hard to understand: Curying, clousers, this keyword, eventloop.
