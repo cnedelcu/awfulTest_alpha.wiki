@@ -28,7 +28,7 @@ https://www.kindsonthegenius.com/
 </head>
 <body>
     //comment
-    <script>separation of concerns</script>
+    <script>console.log('hello world')</script>
 </body>
 </html>
 
