@@ -16,6 +16,8 @@ https://www.kindsonthegenius.com/
 
    * live server plugin
 
+html with JS
+
 ```html
 
 <!DOCTYPE html>
@@ -33,6 +35,9 @@ https://www.kindsonthegenius.com/
 </html>
 
 ```
+
+separation of concerns
+
 ```html
 
 <!DOCTYPE html>
