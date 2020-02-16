@@ -40,6 +40,7 @@ html with JS
 </html>
 
 ```
+***
 
 separation of concerns
 
