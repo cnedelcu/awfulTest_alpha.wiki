@@ -1,6 +1,6 @@
 ## sources 
 
-Best: [https://javascript.info](javascript.info)
+**Best**: [https://javascript.info](javascript.info)
 
 code combat
 
@@ -20,6 +20,8 @@ Today, JavaScript can execute not only in the browser but also on the server.
 ## good practice
 * use VSC editor
    * live server plugin
+* use Chrome console
+* can I use it
 
 ## HTML with JS
 
