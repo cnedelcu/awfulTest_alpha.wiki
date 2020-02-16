@@ -25,7 +25,7 @@ Today, JavaScript can execute not only in the browser but also on the server.
 
 ## “script” tag
 
-HTML with JS
+HTML with JS (not recommended)
 
 ```html
 <!DOCTYPE html>
@@ -46,7 +46,7 @@ console.log('hello world')
 
 ```
 
-## separation of concerns
+## separation of concerns (recomended)
 HTML
 ```html
 
@@ -58,10 +58,14 @@ HTML
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
 </head>
+<body>
+</body>
+<script src="/path/to/script.js"></script>
 </html>
 ```
 
 **index.js**
+
 ```js
 console.log('hello world')
 ```
