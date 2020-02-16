@@ -47,7 +47,7 @@ console.log('hello world')
 ```
 
 ## separation of concerns
-
+HTML
 ```html
 
 <!DOCTYPE html>
