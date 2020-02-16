@@ -22,7 +22,7 @@ There are four categories which define the specificity level of a selectors:
 
 **INHERITANCE** also needs to be understood in this context — some CSS property values set on parent elements are inherited by their child elements, and some aren't.
 
-To calculate the specificity of a style, we’ll start at 0 for each rank. We can then increment the rank based on the selectors used to target the element. Here’s how our starting point looks:
+***
 
 ![](https://i.imgur.com/oT2feb1.png) 
 
