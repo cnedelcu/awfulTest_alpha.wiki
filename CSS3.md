@@ -26,7 +26,7 @@ There are four categories which define the specificity level of a selectors:
 
 ![](https://i.imgur.com/oT2feb1.png) 
 
-**Learn more about Specifity:**
+## Learn more about Specifity:
 
 [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
 
