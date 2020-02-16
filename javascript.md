@@ -23,11 +23,9 @@ Today, JavaScript can execute not only in the browser but also on the server.
 * use Chrome console
 * can-I-use-it site
 
-### “script” tag
+## “script” tag
 
-
-
-## HTML with JS
+HTML with JS
 
 ```html
 
