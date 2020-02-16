@@ -66,11 +66,6 @@ HTML
 console.log('hello world')
 ```
 
-
-
-
-
-
 * variable
 
 let best practice
