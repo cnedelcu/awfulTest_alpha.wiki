@@ -37,7 +37,7 @@ Best: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 ##  Style sheets 
-CSS can either be attached as a separate document or embedded in the HTML document itself. There are three methods of including CSS in an HTML document:
+CSS can either be attached as a separate document or embedded in the HTML document itself.
 
 **Inline styles** (not recommended) — Using the style attribute in the HTML start tag.
 Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
