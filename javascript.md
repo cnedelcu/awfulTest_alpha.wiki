@@ -1,6 +1,6 @@
 ## sources: 
 
-Best: (javascript.info)[https://javascript.info]
+Best: [https://javascript.info](javascript.info)
 
 code combat
 
