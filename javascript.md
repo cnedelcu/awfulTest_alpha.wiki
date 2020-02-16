@@ -1,4 +1,4 @@
-## sources: 
+## sources 
 
 Best: [https://javascript.info](javascript.info)
 
