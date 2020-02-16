@@ -40,7 +40,6 @@ Today, JavaScript can execute not only in the browser but also on the server.
 </html>
 
 ```
-***
 
 ## separation of concerns
 
