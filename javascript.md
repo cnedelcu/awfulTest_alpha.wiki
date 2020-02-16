@@ -6,7 +6,7 @@ code combat
 
 https://www.kindsonthegenius.com/
 
-***
+## what is javascript
 
 JavaScript was initially created to “make web pages alive”.
 
@@ -14,9 +14,10 @@ The programs in this language are called scripts. They can be written right in a
 
 Scripts are provided and executed as plain text. They don’t need special preparation or compilation to run.
 
+Today, JavaScript can execute not only in the browser but also on the server.
 
-* use VSC
-
+good practice
+* use VSC editor
    * live server plugin
 
 html with JS
