@@ -16,6 +16,10 @@ Scripts are provided and executed as plain text. They don’t need special prepa
 
 Today, JavaScript can execute not only in the browser but also on the server.
 
+
+***
+
+
 good practice
 * use VSC editor
    * live server plugin
