@@ -1,6 +1,6 @@
 ## sources: 
 
-https://eloquentjavascript.net/
+
 
 javascript.info
 
@@ -108,3 +108,7 @@ easy();
 
 hard to understand: Currying, closures, this keyword, event loop.
 
+
+other resurses:
+
+https://eloquentjavascript.net/
