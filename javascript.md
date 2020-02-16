@@ -21,7 +21,11 @@ Today, JavaScript can execute not only in the browser but also on the server.
 * use VSC editor
    * live server plugin
 * use Chrome console
-* can I use it
+* can-I-use-it site
+
+### “script” tag
+
+
 
 ## HTML with JS
 
@@ -37,7 +41,9 @@ Today, JavaScript can execute not only in the browser but also on the server.
 </head>
 <body>
     //comment
-    <script>console.log('hello world')</script>
+<script>
+console.log('hello world')
+</script>
 </body>
 </html>
 
@@ -66,6 +72,11 @@ index.js
 ```js
 console.log('hello world')
 ```
+
+
+
+
+
 
 * variable
 
