@@ -21,7 +21,7 @@ Today, JavaScript can execute not only in the browser but also on the server.
 * use VSC editor
    * live server plugin
 
-### html with JS
+## HTML with JS
 
 ```html
 
