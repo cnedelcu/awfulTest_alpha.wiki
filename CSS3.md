@@ -28,7 +28,7 @@ There are four categories which define the specificity level of a selectors:
 
 ## Learn more about Specifity:
 
-[webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
+Best: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
 
 [more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
 
