@@ -38,8 +38,8 @@ HTML with JS (not recommended)
 </head>
 <body>
     //comment
-<script>
-console.log('hello world')
+    <script>
+      console.log('hello world')
 </script>
 </body>
 </html>
@@ -58,9 +58,9 @@ HTML
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
 </head>
-<body>
-</body>
-<script src="/path/to/script.js"></script>
+   <body>
+      <script src="/path/to/script.js"></script>
+   </body>
 </html>
 ```
 
