@@ -28,7 +28,6 @@ Today, JavaScript can execute not only in the browser but also on the server.
 HTML with JS
 
 ```html
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -59,14 +58,10 @@ console.log('hello world')
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
 </head>
-<body>
-    //comment
-    <script src="index.js">console.log('hello world')</script>
-</body>
 </html>
 ```
 
-index.js
+**index.js**
 ```js
 console.log('hello world')
 ```
