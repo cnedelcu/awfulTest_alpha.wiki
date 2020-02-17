@@ -16,9 +16,6 @@ https://www.kindsonthegenius.com/
 
 * Modern JavaScript can now execute also on the server.
 
-* "use strict"; Strict Mode is a new feature in ECMAScript 5 that allows you to place a program, or a function, in a "strict" operating context. This strict context prevents certain actions from being taken and throws more exceptions.
-
-
 ## good practice
 * use VSC editor
    * live server plugin
@@ -83,6 +80,7 @@ console.log('hello world')
 alert('Hello'); 
 alert('World');
 ```
+* "use strict"; Strict Mode is a new feature in ECMAScript 5 that allows you to place a program, or a function, in a "strict" operating context. This strict context prevents certain actions from being taken and throws more exceptions.
 
 ## variable
 
@@ -100,6 +98,13 @@ static typing vs dynamic typing
 
 primitives: string, number, boolean, undefined, null (type of object)
 
+ ‘ ’ or “ ”
+either quote character is identical except for when escaping 
+
+```js
+alert("It's \"study\" time.");
+alert('It\'s "study" time.');
+```
 
 dot notation
 
