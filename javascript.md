@@ -102,6 +102,14 @@ A variable is a “named storage” for data.
 
 ## Data types
 
+* A variable in JavaScript can contain any data. A variable can at one moment be a string and at another be a number (dynamically typed).
+* The number type represents both integer and floating point numbers
+```js
+let n=1000;
+let f=24.1
+```
+
+
 primitives vs reference types
 
 static typing vs dynamic typing
