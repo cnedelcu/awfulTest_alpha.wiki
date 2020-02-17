@@ -2,9 +2,9 @@
 
 **Best**: [javascript.info](https://javascript.info)
 
-code combat
+[code combat - learn JS by playing games](https://codecombat.com/)
 
-https://www.kindsonthegenius.com/
+[kindsonthegenius documentation](https://www.kindsonthegenius.com/)
 
 ## what is javascript
 
@@ -152,6 +152,15 @@ alert( "6" / "2" ); // 3, strings are converted to numbers
      * Other values become true.
      * "0" and space-only strings like " " are true as a boolean.
 
+## Operators
+* “unary”, “binary”, “operand”
+   * “unary”, “binary”, “operand”
+   * An operator is unary if it has a single operand.
+   * An operator is binary if it has two operands.
+* String concatenation, binary +
+   * the plus operator + sums numbers.
+   * exception if the binary + is applied to strings, it merges/concatenates them
+* Numeric conversion, unary +
 
 ***
 primitives vs reference types
