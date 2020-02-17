@@ -68,7 +68,7 @@ HTML
 ```js
 console.log('hello world')
 ```
-***
+
 ## Code structure
 
 * One-line comments start with two forward slash characters //. 
