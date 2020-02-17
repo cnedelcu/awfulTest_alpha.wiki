@@ -70,10 +70,13 @@ HTML
 console.log('hello world')
 ```
 ***
+## Statements
+
+* One-line comments start with two forward slash characters // 
+* Multiline comments start with a forward slash and an asterisk /* and end with an asterisk and a forward slash */.
 
 
-
-* variable
+## variable
 
 let best practice
 no reserved keywords
