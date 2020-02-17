@@ -109,8 +109,11 @@ let n=1000;
 let f=24.1
 ```
 *  “special numeric values” which also belong to this data type: Infinity, -Infinity and NaN
-* The value null represents the intentional absence of any object value.
+* The value null represents the intentional absence of any object value. The special null value does not belong to any of the types described above.
 * Infinity represents the mathematical Infinity ∞. NaN represents a computational error.
+The special value undefined also stands apart. It makes a type of its own, just like null.
+
+The meaning of undefined is “value is not assigned”.
 * A string in JavaScript must be surrounded by quotes. 
 *  ‘ ’,  “ ” , `  ` - they are identical except for when escaping. 
 ```js
@@ -119,6 +122,7 @@ alert('It\'s "study" time.');
 ```
 * Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
 * The expression inside ${…} is evaluated and the result becomes a part of the string. We can put anything in there
+* The boolean type has only two values: true and false.
 
 primitives vs reference types
 
