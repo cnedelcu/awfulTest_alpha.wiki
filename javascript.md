@@ -1,10 +1,10 @@
 ## sources 
 
-**Best**: [javascript.info](https://javascript.info)
+* **Best**: [javascript.info](https://javascript.info)
 
-[code combat - learn JS by playing games](https://codecombat.com/)
+* [code combat - learn JS by playing games](https://codecombat.com/)
 
-[kindsonthegenius documentation](https://www.kindsonthegenius.com/)
+* [kindsonthegenius documentation](https://www.kindsonthegenius.com/)
 
 ## what is javascript
 
