@@ -90,11 +90,14 @@ A variable is a “named storage” for data.
 
 * variables can't use reserved words
 * variables must be meaningful
+* stay away from abbreviations or short names like
+* Make names maximally descriptive and concise
 * they can't start with a number
 * can't contain space or hyphen
 * the name must contain letters, digits, or the symbols $ and _
 * it's recommended you use camelCase (clientName)
 * const if you don't need to reassign a variable
+* There is a widespread practice to use constants as aliases for difficult-to-remember values that are known prior to execution.
 
 primitives vs reference types
 
