@@ -86,13 +86,15 @@ alert('World');
 
 A variable is a “named storage” for data.
 
-let best practice
-no reserved keywords
-meaningful words
-can't start with a number
-can't contain space or hyphen
-camel notation
-const if you don't need to reassign a variable
+* best practice - use let instead of var.
+
+* variables can't use reserved words
+* variables must be meaningful
+* they can't start with a number
+* can't contain space or hyphen
+* the name must contain letters, digits, or the symbols $ and _
+* it's recommended you use camelCase (clientName)
+* const if you don't need to reassign a variable
 
 primitives vs reference types
 
