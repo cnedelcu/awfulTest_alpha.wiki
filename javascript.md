@@ -99,6 +99,9 @@ A variable is a “named storage” for data.
 * const if you don't need to reassign a variable
 * There is a widespread practice to use constants as aliases for difficult-to-remember values that are known prior to execution.
 
+
+## Data types
+
 primitives vs reference types
 
 static typing vs dynamic typing
