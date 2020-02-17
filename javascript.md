@@ -115,13 +115,13 @@ The special value undefined also stands apart. It makes a type of its own, just 
 
 * The meaning of undefined is “value is not assigned”.
 * A string in JavaScript must be surrounded by quotes. 
-*  ‘ ’,  “ ” , `  ` - they are identical except for when escaping. 
+   *  ‘ ’,  “ ” , `  ` - they are identical except for when escaping. 
 ```js
 alert("It's \"study\" time.");
 alert('It\'s "study" time.');
 ```
-* Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
-* The expression inside ${…} is evaluated and the result becomes a part of the string. We can put anything in there
+   * Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
+   * The expression inside ${…} is evaluated and the result becomes a part of the string. We can put anything in there
 * The boolean type has only two values: true and false.
 * objects represent complex structures.
 * The symbol type is used to create unique identifiers for objects.
