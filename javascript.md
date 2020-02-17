@@ -112,11 +112,12 @@ let f=24.1
 * The value null represents the intentional absence of any object value.
 * Infinity represents the mathematical Infinity ∞. NaN represents a computational error.
 * A string in JavaScript must be surrounded by quotes. 
-*  ‘ ’ or “ ” - they are identical except for when escaping. 
+*  ‘ ’,  “ ” , `  ` - they are identical except for when escaping. 
 ```js
 alert("It's \"study\" time.");
 alert('It\'s "study" time.');
 ```
+* Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
 
 primitives vs reference types
 
