@@ -8,13 +8,13 @@ https://www.kindsonthegenius.com/
 
 ## what is javascript
 
-JavaScript was initially created to “make web pages alive”.
+* JavaScript was initially created to “make web pages alive”.
 
-The programs in this language are called scripts. They can be written right in a web page’s HTML and run automatically as the page loads.
+* The programs in this language are called scripts. They can be written right in a web page’s HTML and run automatically as the page loads.
 
-Scripts are provided and executed as plain text. They don’t need special preparation or compilation to run.
+* Scripts are provided and executed as plain text. They don’t need special preparation or compilation to run.
 
-Today, JavaScript can execute not only in the browser but also on the server.
+* Modern JavaScript can now execute also on the server.
 
 
 ## good practice
