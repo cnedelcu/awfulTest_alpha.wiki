@@ -75,7 +75,11 @@ console.log('hello world')
 * One-line comments start with two forward slash characters //. 
 * Multiline comments start with a forward slash and an asterisk /* and end with an asterisk and a forward slash */.
 * A semicolon may be omitted in most cases when a line break exists.
+* Statements are syntax constructs and commands that perform actions.
 
+```js
+alert('Hello'); alert('World');
+```
 
 ## variable
 
