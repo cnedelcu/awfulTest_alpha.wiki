@@ -108,7 +108,9 @@ A variable is a “named storage” for data.
 let n=1000;
 let f=24.1
 ```
-
+*  “special numeric values” which also belong to this data type: Infinity, -Infinity and NaN
+* The value null represents the intentional absence of any object value.
+* Infinity represents the mathematical Infinity ∞. NaN represents a computational error.
 
 primitives vs reference types
 
