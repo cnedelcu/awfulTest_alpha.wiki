@@ -84,6 +84,8 @@ alert('World');
 
 ## variable
 
+A variable is a “named storage” for data.
+
 let best practice
 no reserved keywords
 meaningful words
