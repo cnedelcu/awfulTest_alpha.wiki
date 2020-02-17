@@ -131,7 +131,29 @@ alert('It\'s "study" time.');
 
 ## Type Conversions
 
+* String conversion happens when we need the string form of a value.
 
+```js
+let value = true;
+alert(typeof value); // boolean
+
+value = String(value); // now value is a string "true"
+alert(typeof value); // string
+```
+* Numeric conversion happens in mathematical functions and expressions automatically.
+   * undefined is NaN as a number, not 0
+
+```js
+alert( "6" / "2" ); // 3, strings are converted to numbers
+```
+      * Number(value) function to explicitly convert a value to a number
+* boolean conversion
+     * Values that are intuitively “empty”, like 0, an empty string, null, undefined, and NaN, become false.
+     * Other values become true.
+     * "0" and space-only strings like " " are true as a boolean.
+
+
+***
 primitives vs reference types
 
 dot notation
