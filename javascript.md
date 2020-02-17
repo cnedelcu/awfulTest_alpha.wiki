@@ -123,6 +123,10 @@ alert('It\'s "study" time.');
 * Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
 * The expression inside ${…} is evaluated and the result becomes a part of the string. We can put anything in there
 * The boolean type has only two values: true and false.
+* objects represent complex structures.
+* The symbol type is used to create unique identifiers for objects.
+* The typeof operator allows us to see which type is stored in a variable.
+  * For null returns "object" – this is an error in the language, it’s not actually an object.
 
 primitives vs reference types
 
