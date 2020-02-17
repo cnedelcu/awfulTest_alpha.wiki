@@ -109,9 +109,9 @@ let n=1000;
 let f=24.1
 ```
 *  “special numeric values” which also belong to this data type: Infinity, -Infinity and NaN
-* The value null represents the intentional absence of any object value. The special null value does not belong to any of the types described above.
 * Infinity represents the mathematical Infinity ∞. NaN represents a computational error.
 The special value undefined also stands apart. It makes a type of its own, just like null.
+* The value null represents the intentional absence of any object value. The special null value does not belong to any of the types described above.
 
 The meaning of undefined is “value is not assigned”.
 * A string in JavaScript must be surrounded by quotes. 
