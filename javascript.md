@@ -72,8 +72,9 @@ console.log('hello world')
 ***
 ## Statements
 
-* One-line comments start with two forward slash characters // 
+* One-line comments start with two forward slash characters //. 
 * Multiline comments start with a forward slash and an asterisk /* and end with an asterisk and a forward slash */.
+* A semicolon may be omitted in most cases when a line break exists.
 
 
 ## variable
