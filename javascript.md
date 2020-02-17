@@ -111,20 +111,21 @@ let f=24.1
 *  “special numeric values” which also belong to this data type: Infinity, -Infinity and NaN
 * The value null represents the intentional absence of any object value.
 * Infinity represents the mathematical Infinity ∞. NaN represents a computational error.
-
-primitives vs reference types
-
-static typing vs dynamic typing
-
-primitives: string, number, boolean, undefined, null (type of object)
-
- ‘ ’ or “ ”
-either quote character is identical except for when escaping 
-
+* A string in JavaScript must be surrounded by quotes. 
+*  ‘ ’ or “ ” - they are identical except for when escaping. 
 ```js
 alert("It's \"study\" time.");
 alert('It\'s "study" time.');
 ```
+
+primitives vs reference types
+
+
+primitives: string, number, boolean, undefined, null (type of object)
+
+
+
+
 
 dot notation
 
