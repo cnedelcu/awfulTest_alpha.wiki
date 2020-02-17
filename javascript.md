@@ -118,14 +118,12 @@ alert("It's \"study\" time.");
 alert('It\'s "study" time.');
 ```
 * Backticks are “extended functionality” quotes. They allow us to embed variables and expressions into a string by wrapping them in ${…}
+* The expression inside ${…} is evaluated and the result becomes a part of the string. We can put anything in there
 
 primitives vs reference types
 
 
 primitives: string, number, boolean, undefined, null (type of object)
-
-
-
 
 
 dot notation
