@@ -113,7 +113,7 @@ let f=24.1
 The special value undefined also stands apart. It makes a type of its own, just like null.
 * The value null represents the intentional absence of any object value. The special null value does not belong to any of the types described above.
 
-The meaning of undefined is “value is not assigned”.
+* The meaning of undefined is “value is not assigned”.
 * A string in JavaScript must be surrounded by quotes. 
 *  ‘ ’,  “ ” , `  ` - they are identical except for when escaping. 
 ```js
