@@ -78,7 +78,8 @@ console.log('hello world')
 * Statements are syntax constructs and commands that perform actions.
 
 ```js
-alert('Hello'); alert('World');
+alert('Hello'); 
+alert('World');
 ```
 
 ## variable
