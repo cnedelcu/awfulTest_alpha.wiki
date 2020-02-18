@@ -1,1 +1,2 @@
 * [thinking ladder](https://waitbutwhy.com/2019/09/thinking-ladder.html)
+* https://stackoverflow.blog/2020/02/10/hello-world-curing-imposter-syndrome-by-embracing-the-suck/?fbclid=IwAR3Xjh_Qh_b31G1MPWwWvr-66G2J-H8JhX0Dr6-CV97ZJQGY2H556Z3G6NE
