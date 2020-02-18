@@ -6,6 +6,10 @@
 
 * [kindsonthegenius documentation](https://www.kindsonthegenius.com/)
 
+* https://sdras.github.io/array-explorer/
+
+
+
 ## what is javascript
 
 * JavaScript was initially created to “make web pages alive”.
