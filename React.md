@@ -4,6 +4,8 @@ https://dev.to/zhiyueyi/how-to-create-a-simple-react-calendar-with-styled-compon
 
 https://medium.com/@awinashjaiswal100/exchange-data-between-any-component-in-react-306f97c4600e
 
+https://react.rocks/
+
 
 ### **React JS** – The Need & Key Benefits ReactJS – the JavaScript library, is an open-source framework, supported by Facebook and a huge community of developers, originally released in 2013. Majorly leveraged to build rich user interfaces of web and mobile applications, ReactJS works on the concept of MVC.
 
