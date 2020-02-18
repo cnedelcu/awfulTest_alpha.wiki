@@ -524,6 +524,9 @@ https://www.w3schools.com/howto/howto_css_parallax.asp
 https://dev.to/alvaromontoro/drawing-homer-simpson-using-circles-in-css-4gc1
 
 **sources:**
+
+https://volere.life/html-css-sass-js/
+
 https://volere.life/html-css-sass-js/
 
 [the CSS roadmap](https://medium.com/free-code-camp/follow-these-steps-to-become-a-css-superstar-837cd6cb9b1a)
