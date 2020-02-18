@@ -8,6 +8,8 @@
 
 * https://sdras.github.io/array-explorer/
 
+* https://jsbin.com/
+
 
 
 ## what is javascript
