@@ -8,6 +8,8 @@ https://react.rocks/
 
 https://onaircode.com/react-toggle-switch-components/?fbclid=IwAR3v99FaVtXMF3dXQBmfPe7b29yxK4udOpOK3HjsSg0PPxQKDDMviR5v504
 
+https://morioh.com/p/af03d3c65fc6
+
 ### **React JS** – The Need & Key Benefits ReactJS – the JavaScript library, is an open-source framework, supported by Facebook and a huge community of developers, originally released in 2013. Majorly leveraged to build rich user interfaces of web and mobile applications, ReactJS works on the concept of MVC.
 
 _It needs just a basic understanding of HTML and JavaScript, that is the prime reason it has gained so much popularity as a front-end web development tool._
