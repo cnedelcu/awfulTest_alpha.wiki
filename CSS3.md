@@ -1,26 +1,25 @@
 ## [CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets.
 
-CSS describes how HTML elements are to be displayed.
+CSS describes how HTML elements are to be displayed on the page.
 
 
 ## Important concepts: Inheritance, the Cascade, and Specificity
 
-Stylesheets **CASCADE** — at simple level this means that the order of CSS rules matter; 
+Stylesheets **CASCADE** — at a simple level this means that the order of CSS rules is important; 
 
-When two rules apply that have equal **SPECIFICITY** the one that comes **last in the CSS** is the one that will be used. Every selector has its place in the specificity hierarchy. 
+When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will win. Selectors have a spot in the specificity hierarchy. 
 
+There are four factors which define the specificity level of selectors:
 
-There are four categories which define the specificity level of a selectors:
+* Inline styles - An inline style is attached directly to the element to be styled. Ex: \<h1 style="color: #000fff;"\>.
 
-* Inline styles - An inline style is attached directly to the element to be styled. Example: \<h1 style="color: #ffffff;"\>.
+* IDs - An ID is a unique identifier for the page elements, ex: #navbar.
 
-* IDs - An ID is a unique identifier for the page elements, such as #navbar.
+* Classes, attributes and pseudo-classes - This category includes .classes, attributes, and pseudo-classes such as :hover, :focus etc.
 
-* Classes, attributes and pseudo-classes - This category includes .classes, [attributes] and pseudo-classes such as :hover, :focus etc.
+* Elements and pseudo-elements - This category has element names and pseudo-elements, such as h1, div, :before and :after.
 
-* Elements and pseudo-elements - This category includes element names and pseudo-elements, such as h1, div, :before and :after.
-
-**INHERITANCE** also needs to be understood in this context — some CSS property values set on parent elements are inherited by their child elements, and some aren't.
+**INHERITANCE** needs to be viewed in the context, some CSS property values set on parent elements are inherited by their child elements but some aren't.
 
 ***
 
