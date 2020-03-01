@@ -3,9 +3,9 @@
 CSS describes the way HTML elements are to be displayed on a web page.
 
 
-## Important concepts: Inheritance, the Cascade, and Specificity
+## Important concepts: Inheritance, Cascade, and Specificity
 
-Stylesheets **CASCADE**  at a low level this means that the order of CSS rules is important; 
+Stylesheets **CASCADE** a basic level in which the order of CSS rules are important; 
 
 When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will have priority. Selectors have a spot in the specificity hierarchy. 
 
