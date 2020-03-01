@@ -41,7 +41,7 @@ Embedded style sheets are defined in the \<head\> section of an HTML document us
 **External style sheets** — Using the \<link\> element, pointing to an external CSS file.
 An external style sheet is perfect when the style is applied to many pages of the website.
 
-**Importing External Style Sheets**: @import rule is different way of loading an external style sheet. The @import statement instructs the browser to load an external style sheet and use its styles.
+**Importing External Style Sheets**: @import rule is a different way of loading an **external** style sheet. 
 
 ***
 HTML file
