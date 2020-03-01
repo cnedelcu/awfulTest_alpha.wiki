@@ -9,7 +9,7 @@ Stylesheets **CASCADE** a basic level in which the order of CSS rules are import
 
 When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will have priority. 
 
-Selectors have a spot in the specificity hierarchy. 
+Selectors always have a place in the specificity hierarchy. 
 
 Four factors define the specificity level of selectors:
 
