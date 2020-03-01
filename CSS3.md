@@ -99,6 +99,7 @@ section {
 The selector specifies which element or elements in the HTML page the CSS rule applies to.
 
 The universal selector, denoted by an asterisk (*), matches every single element on the page.
+
 An element type selector matches all instances of the element in the document with the corresponding element type name.
 
 * The id selector is used to define style rules for a single or unique element. The id selector is defined with a hash sign (#) immediately followed by the id value.
