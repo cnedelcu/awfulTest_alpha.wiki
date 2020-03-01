@@ -5,7 +5,7 @@ CSS describes how HTML elements are to be displayed.
 
 ## Important concepts: Inheritance, the Cascade, and Specificity
 
-Stylesheets **CASCADE** — at a very simple level this means that the order of CSS rules matter; 
+Stylesheets **CASCADE** — at simple level this means that the order of CSS rules matter; 
 
 When two rules apply that have equal **SPECIFICITY** the one that comes **last in the CSS** is the one that will be used. Every selector has its place in the specificity hierarchy. 
 
