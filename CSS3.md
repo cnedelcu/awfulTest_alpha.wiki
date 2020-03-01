@@ -27,13 +27,7 @@ Four factors define the specificity level of selectors:
 
 ## Learn more about Specifity:
 
-Best: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141)
-
-[more about specificity](https://css-tricks.com/specifics-on-css-specificity/)
-
-[CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/)
-
-[video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
+Best: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-specificity--cms-34141) | [more about specificity](https://css-tricks.com/specifics-on-css-specificity/) | [CSS SPECIFICITY EXPLAINED](https://pawelgrzybek.com/css-specificity-explained/) | [video: CSS Specificity Explained | Selectors rules](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 ##  Style sheets 
 CSS can either be attached as a separate document (recommended) or embedded in the HTML document itself.
