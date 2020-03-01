@@ -1,13 +1,13 @@
 ## [CSS](https://www.w3schools.com/whatis/whatis_css.asp) stands for Cascading Style Sheets.
 
-CSS describes how HTML elements are to be displayed on the page.
+CSS describes the way HTML elements are to be displayed on a web page.
 
 
 ## Important concepts: Inheritance, the Cascade, and Specificity
 
-Stylesheets **CASCADE** — at a simple level this means that the order of CSS rules is important; 
+Stylesheets **CASCADE**  at a low level this means that the order of CSS rules is important; 
 
-When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will win. Selectors have a spot in the specificity hierarchy. 
+When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will have priority. Selectors have a spot in the specificity hierarchy. 
 
 Four factors define the specificity level of selectors:
 
@@ -15,11 +15,11 @@ Four factors define the specificity level of selectors:
 
 * IDs - An ID is a unique identifier for the page elements, ex: #navbar.
 
-* Classes, attributes and pseudo-classes - This category includes .classes, attributes, and pseudo-classes such as :hover, :focus etc.
+* Classes, attributes and pseudo-classes - This includes .classes, attributes, and pseudo-classes such as :hover, :focus etc.
 
-* Elements and pseudo-elements - This category has element names and pseudo-elements, such as h1, div, :before and :after.
+* Elements and pseudo-elements - it has element names and pseudo-elements, such as h1, div, :before and :after.
 
-**INHERITANCE** needs to be viewed in the context, some CSS property values set on parent elements are inherited by their child elements but some aren't.
+**INHERITANCE** needs a context, some CSS property values set on parent elements are inherited by their child elements but some aren't.
 
 ***
 
@@ -36,7 +36,7 @@ Best: [webdesign tutsplus](https://webdesign.tutsplus.com/tutorials/what-is-css-
 [video: CSS Specificity Explained | Selectors rules for classes, ids and elements](https://www.youtube.com/watch?v=Wuy-gfo3h00)
 
 ##  Style sheets 
-CSS can either be attached as a separate document or embedded in the HTML document itself.
+CSS can either be attached as a separate document (recommended) or embedded in the HTML document itself.
 
 **Inline styles** (not recommended) — Using the style attribute in the HTML start tag.
 Inline styles are used to apply the unique style rules to an element by putting the CSS rules directly into the start tag. 
