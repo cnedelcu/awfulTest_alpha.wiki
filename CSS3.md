@@ -9,7 +9,7 @@ Stylesheets **CASCADE** — at a simple level this means that the order of CSS r
 
 When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will win. Selectors have a spot in the specificity hierarchy. 
 
-There are four factors which define the specificity level of selectors:
+Four factors define the specificity level of selectors:
 
 * Inline styles - An inline style is attached directly to the element to be styled. Ex: \<h1 style="color: #000fff;"\>.
 
