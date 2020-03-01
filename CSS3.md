@@ -13,13 +13,13 @@ Selectors always have a place in the specificity hierarchy.
 
 Four factors define the specificity level of selectors:
 
-* Inline styles - An inline style is attached directly to the element to be styled. Ex: \<h1 style="color: #000fff;"\>.
+* **Inline styles** - An inline style is attached directly to the element to be styled. Ex: \<h1 style="color: #000fff;"\>.
 
-* IDs - An ID is a unique identifier for the page elements, ex: #navbar.
+* **IDs** - An ID is a unique identifier for the page elements, ex: #navbar.
 
-* Classes, attributes and pseudo-classes - This includes .classes, attributes, and pseudo-classes such as :hover, :focus etc.
+* **Classes, attributes and pseudo-classes** - This includes .classes, attributes, and pseudo-classes such as :hover, :focus etc.
 
-* Elements and pseudo-elements - it has element names and pseudo-elements, such as h1, div, :before and :after.
+* **Elements and pseudo-elements** - it has element names and pseudo-elements, such as h1, div, :before and :after.
 
 **INHERITANCE** needs a context, some CSS property values set on parent elements are inherited by their child elements but some aren't.
 
