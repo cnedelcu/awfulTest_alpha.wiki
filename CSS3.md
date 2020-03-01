@@ -7,7 +7,7 @@ CSS describes the way HTML elements are to be displayed on a web page.
 
 Stylesheets **CASCADE** is a basic level in which the order of CSS rules are important; 
 
-When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will have priority. Selectors always have a place in the specificity hierarchy. 
+When two rules apply that have equal **SPECIFICITY** the one that comes **last** is the one that will have priority. 
 
 Four factors define the specificity level of selectors:
 
