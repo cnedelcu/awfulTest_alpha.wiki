@@ -117,3 +117,6 @@ API
 https://www.howtogeek.com/343877/what-is-an-api/
 
 stateful or stateless
+
+https://www.infoworld.com/article/3271126/what-is-cicd-continuous-integration-and-continuous-delivery-explained.html
+https://semaphoreci.com/cicd
