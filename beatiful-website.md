@@ -7,3 +7,5 @@
 * [species-in-pieces](http://species-in-pieces.com/#)
 
 https://www.dansiepen.io/
+
+https://designmodo.com/slides/
