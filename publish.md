@@ -1,1 +1,0 @@
-https://dev.to/0xbanana/easy-and-free-ways-to-publish-a-website-in-2020-44lo
