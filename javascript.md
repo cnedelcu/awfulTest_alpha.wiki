@@ -1,6 +1,4 @@
 
-* [code combat - learn JS by playing games](https://codecombat.com/)
-
 * [kindsonthegenius documentation](https://www.kindsonthegenius.com/)
 
 * https://sdras.github.io/array-explorer/
@@ -10,8 +8,6 @@
 * https://scotch.io/
 
 * https://repl.it/
-
-
 
 ## what is javascript
 
