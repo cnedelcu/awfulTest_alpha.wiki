@@ -15,8 +15,4 @@
 
 * udacity
 
-* pluralsight
-
 * https://www.kindsonthegenius.com/
-
- *https://hackerearth.com/
