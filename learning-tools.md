@@ -12,7 +12,3 @@
 * [hackr.io - Find the Best Programming Courses & Tutorials](https://hackr.io/)
 
 * code combat
-
-* udacity
-
-* https://www.kindsonthegenius.com/
