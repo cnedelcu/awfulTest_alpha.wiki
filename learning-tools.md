@@ -5,8 +5,6 @@
 
 * [skillshare - Skillshare is a learning platform with online classes taught by the world's best practitioners.](https://www.skillshare.com/) 
 
-* [eduonix - Eduonix is an online learning, training, tutorial platform with many online courses on web development, machine learning, data science, marketing, etc](https://www.eduonix.com/)
-
 * [htmldog - HTML Tutorials. And Stuff. Everything HTML, CSS, and JavaScript, the most common languages used in making web pages.](https://htmldog.com/)
 
 
