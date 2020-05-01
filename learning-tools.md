@@ -1,8 +1,6 @@
 
 * [FreeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
-* [Codecademy - Join the Millions Learning to Code with Codecademy](https://www.codecademy.com)
-
 * [MIT Computer sceince classes](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
 
 * [Digitaldefynd - We’ve helped 725,000 + Learners choose from 65,000 + Courses](https://digitaldefynd.com/)
