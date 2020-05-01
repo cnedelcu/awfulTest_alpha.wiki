@@ -1,8 +1,6 @@
 
 * [FreeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
-* [MIT Computer sceince classes](https://ocw.mit.edu/courses/#electrical-engineering-and-computer-science)
-
 * [Digitaldefynd - We’ve helped 725,000 + Learners choose from 65,000 + Courses](https://digitaldefynd.com/)
 
 * [skillshare - Skillshare is a learning platform with online classes taught by the world's best practitioners.](https://www.skillshare.com/) 
