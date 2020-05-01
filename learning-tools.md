@@ -20,5 +20,3 @@
 * https://www.kindsonthegenius.com/
 
  *https://hackerearth.com/
-
-* https://educative.io
