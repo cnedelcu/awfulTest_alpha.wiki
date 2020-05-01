@@ -1,6 +1,3 @@
-## sources 
-
-* **Best**: [javascript.info](https://javascript.info)
 
 * [code combat - learn JS by playing games](https://codecombat.com/)
 
