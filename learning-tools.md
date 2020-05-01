@@ -1,11 +1,4 @@
 
-
-
-
-* [Udemy - an online learning and teaching marketplace with over 100000 courses and 24 million students](https://www.udemy.com/)
-
-* [Babel - a JavaScript compiler](https://babeljs.io/)
-
 * [FreeCodeCamp - MERN Tutorial free code camp](https://www.youtube.com/watch?time_continue=1&v=7CqJlxBYj-M)
 
 * [Codecademy - Join the Millions Learning to Code with Codecademy](https://www.codecademy.com)
