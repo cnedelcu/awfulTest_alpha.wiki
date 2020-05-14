@@ -1,13 +1,4 @@
 
-* [kindsonthegenius documentation](https://www.kindsonthegenius.com/)
-
-* https://sdras.github.io/array-explorer/
-
-* https://jsbin.com/
-
-* https://scotch.io/
-
-* https://repl.it/
 
 ## what is javascript
 
